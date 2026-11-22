@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-15T13:59:53.990066+00:00",
+  "updated_at": "2026-11-22T13:32:25.016777+00:00",
   "corpus": 6454,
   "processed": 6407,
-  "confirmed": 2015,
-  "coverage": 0.3122094824914782,
-  "processed_match_rate": 0.3141876073045107,
+  "confirmed": 2062,
+  "coverage": 0.31949178803842576,
+  "processed_match_rate": 0.32136725456531917,
   "statuses": {
-    "confirmed": 2015,
-    "review": 4438,
+    "confirmed": 2062,
+    "review": 4391,
     "unmatched": 1
   },
   "not_processed": 47,
@@ -42,10 +42,10 @@
       "reason": "URLError"
     }
   ],
-  "candidates": 165650,
-  "review_expansion_pending": 18,
-  "expanded_reviews": 4340,
-  "review_search_metadata_missing": 80,
+  "candidates": 165694,
+  "review_expansion_pending": 17,
+  "expanded_reviews": 4296,
+  "review_search_metadata_missing": 78,
   "batch": {
     "id": "20261115T003140Z",
     "selected": 1,
@@ -66,26 +66,27 @@
     "candidate_count": 0
   },
   "candidate_statuses": {
-    "confirmed": 2473,
-    "review": 163176,
+    "confirmed": 2521,
+    "review": 163172,
     "invalid": 1
   },
   "review_reasons": {
     "duration outside tolerance": 97,
-    "legacy confidence is not approval": 62,
+    "legacy confidence is not approval": 61,
     "collection title lead; identity not yet verified": 144,
     "collection segment identity requires review": 100,
     "detail review deferred after primary identity confirmed": 881,
     "search duration shorter than original beyond tolerance; detail review deferred": 87285,
-    "no explicit original URL; manual identity review required; collection segment identity requires review": 1885,
-    "no explicit original URL; manual identity review required": 13655,
+    "no explicit original URL; manual identity review required; collection segment identity requires review": 1881,
+    "no explicit original URL; manual identity review required": 13652,
     "no explicit original URL; manual identity review required; duration outside tolerance": 38489,
     "no explicit original URL; manual identity review required; conflicting years; duration outside tolerance; collection segment identity requires review": 567,
     "duration outside tolerance; collection segment identity requires review": 22,
     "description links multiple originals": 11,
     "no explicit original URL; manual identity review required; conflicting years": 197,
+    "media duration mismatch during stream playback": 5,
     "duration outside tolerance; description links multiple originals": 11,
-    "no explicit original URL; manual identity review required; duration outside tolerance; collection segment identity requires review": 17677,
+    "no explicit original URL; manual identity review required; duration outside tolerance; collection segment identity requires review": 17676,
     "no explicit original URL; manual identity review required; conflicting years; duration outside tolerance": 929,
     "conflicting episode; duration outside tolerance": 1,
     "stream playback verification failed; reverted to review": 1,

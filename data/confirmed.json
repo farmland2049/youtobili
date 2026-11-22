@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-15T13:59:54.056308+00:00",
+  "updated_at": "2026-11-22T13:32:25.110698+00:00",
   "entries": {
     "zqmOSMAtadc": {
       "vid": "zqmOSMAtadc",
@@ -506,9 +506,40 @@
     },
     "2pWv7GOvuf0": {
       "vid": "2pWv7GOvuf0",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-09T10:09:11.152481+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1xp4y1q7kW",
+          "status": "confirmed",
+          "page": 1,
+          "title": "【DeepMind】Reinforcement Learning (中英字幕 | David Silver)",
+          "up": "Ruanpee",
+          "duration": 5293,
+          "original_duration": 5293,
+          "cid": 218349277,
+          "aid": 969084574,
+          "segment_title": "RL Course by David Silver - Lecture 1- Introduction to Reinforcement Learning~1",
+          "page_count": 10,
+          "kind": "sub_zh",
+          "views": 23337,
+          "pic": "https://i2.hdslb.com/bfs/archive/6c661fd4dc8cb4cdfedf669363eaab1cebd69288.png",
+          "checked_at": "2026-11-22T13:28:07.138666+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Google DeepMind]《RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning》（5293秒）。B站BV号BV1xp4y1q7kW第1P《【DeepMind】Reinforcement Learning (中英字幕 | David Silver) - P1 RL Course by David Silver - Lecture 1- Introduction to Reinforcement Learning~1》，UP主[Ruanpee]，时长5293秒对齐（相差0秒），CID 218349277。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Google DeepMind]《RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning》（5293秒）。B站BV号BV1xp4y1q7kW第1P《【DeepMind】Reinforcement Learning (中英字幕 | David Silver) - P1 RL Course by David Silver - Lecture 1- Introduction to Reinforcement Learning~1》，UP主[Ruanpee]，时长5293秒对齐（相差0秒），CID 218349277。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-09T10:08:21.084442+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -2649,9 +2680,39 @@
     },
     "ObhK8lUfIlc": {
       "vid": "ObhK8lUfIlc",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-09T10:10:41.997895+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV17E4111736",
+          "status": "confirmed",
+          "reason": "no explicit original URL; manual identity review required",
+          "page": 1,
+          "title": "GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CS",
+          "up": "从零开始的人工智能",
+          "duration": 3933,
+          "original_duration": 3933,
+          "cid": 125496054,
+          "aid": 73361874,
+          "segment_title": "GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CS",
+          "page_count": 1,
+          "kind": "original",
+          "views": 76,
+          "pic": "https://i1.hdslb.com/bfs/archive/a1fcf74ed934f1dc55dff62fd5ee10c7b4598271.jpg",
+          "checked_at": "2026-11-22T13:28:07.137647+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[max4warn]《GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CSGO》（3933秒）。B站BV号BV17E4111736第1P《GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CS》，UP主[从零开始的人工智能]，时长3933秒对齐（相差0秒），CID 125496054。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[max4warn]《GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CSGO》（3933秒）。B站BV号BV17E4111736第1P《GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CS》，UP主[从零开始的人工智能]，时长3933秒对齐（相差0秒），CID 125496054。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-09T10:10:31.913044+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -4998,9 +5059,40 @@
     },
     "WUvTyaaNkzM": {
       "vid": "WUvTyaaNkzM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-09T14:28:28.070401+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1AW411y7FB",
+          "status": "confirmed",
+          "page": 1,
+          "title": "微积分本质 Essence of calculus",
+          "up": "meission",
+          "duration": 1025,
+          "original_duration": 1025,
+          "cid": 55293673,
+          "aid": 31628642,
+          "segment_title": "Essence of calculus, chapter 1",
+          "page_count": 11,
+          "kind": "original",
+          "views": 5145,
+          "pic": "https://i1.hdslb.com/bfs/archive/02e3db46efa8eac7242ebb17171472507968aebd.jpg",
+          "checked_at": "2026-11-22T13:28:07.144787+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[3Blue1Brown]《The essence of calculus》（1025秒）。B站BV号BV1AW411y7FB第1P《微积分本质 Essence of calculus - P1 Essence of calculus, chapter 1》，UP主[meission]，时长1025秒对齐（相差0秒），CID 55293673。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[3Blue1Brown]《The essence of calculus》（1025秒）。B站BV号BV1AW411y7FB第1P《微积分本质 Essence of calculus - P1 Essence of calculus, chapter 1》，UP主[meission]，时长1025秒对齐（相差0秒），CID 55293673。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-09T14:27:31.440080+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -6796,9 +6888,40 @@
     },
     "LIb3L4vKZ7U": {
       "vid": "LIb3L4vKZ7U",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-04T14:18:28.335187+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1fs41187is",
+          "status": "confirmed",
+          "page": 5,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 4347,
+          "original_duration": 4347,
+          "cid": 122809137,
+          "aid": 7918281,
+          "segment_title": "Andrei Alexandrescu - std::allocator...",
+          "page_count": 105,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248171+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Andrei Alexandrescu “std::allocator...”》（4347秒）。B站BV号BV1fs41187is第5P《CppCon 2015 共105P - P5 Andrei Alexandrescu - std::allocator...》，UP主[rSkip]，时长4347秒对齐（相差0秒），CID 122809137。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Andrei Alexandrescu “std::allocator...”》（4347秒）。B站BV号BV1fs41187is第5P《CppCon 2015 共105P - P5 Andrei Alexandrescu - std::allocator...》，UP主[rSkip]，时长4347秒对齐（相差0秒），CID 122809137。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-09T11:47:39.659821+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -10204,9 +10327,40 @@
     },
     "zBkNBP00wJE": {
       "vid": "zBkNBP00wJE",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-09T14:23:59.428891+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1bs411t7Y9",
+          "status": "confirmed",
+          "page": 4,
+          "title": "CppCon 2016 共112P",
+          "up": "rSkip",
+          "duration": 4791,
+          "original_duration": 4792,
+          "cid": 10420424,
+          "aid": 6381767,
+          "segment_title": "Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17",
+          "page_count": 110,
+          "kind": "original",
+          "views": 9387,
+          "pic": "https://i0.hdslb.com/bfs/archive/932f046063900a0413c81bfec94fdeab43a35150.jpg",
+          "checked_at": "2026-11-22T13:11:35.250854+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2016: Jason Turner “Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17”》（4792秒）。B站BV号BV1bs411t7Y9第4P《CppCon 2016 共112P - P4 Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17》，UP主[rSkip]，时长4791秒对齐（相差1秒），CID 10420424。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2016: Jason Turner “Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17”》（4792秒）。B站BV号BV1bs411t7Y9第4P《CppCon 2016 共112P - P4 Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17》，UP主[rSkip]，时长4791秒对齐（相差1秒），CID 10420424。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-09T14:23:35.271397+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -17140,9 +17294,40 @@
     },
     "YnWhqhNdYyk": {
       "vid": "YnWhqhNdYyk",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T00:09:19.104363+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1fs41187is",
+          "status": "confirmed",
+          "page": 49,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 3612,
+          "original_duration": 3611,
+          "cid": 122817009,
+          "aid": 7918281,
+          "segment_title": "Kate Gregory - Stop Teaching C",
+          "page_count": 105,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248934+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Kate Gregory “Stop Teaching C\"》（3611秒）。B站BV号BV1fs41187is第49P《CppCon 2015 共105P - P49 Kate Gregory - Stop Teaching C》，UP主[rSkip]，时长3612秒对齐（相差1秒），CID 122817009。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Kate Gregory “Stop Teaching C\"》（3611秒）。B站BV号BV1fs41187is第49P《CppCon 2015 共105P - P49 Kate Gregory - Stop Teaching C》，UP主[rSkip]，时长3612秒对齐（相差1秒），CID 122817009。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T00:09:07.422230+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -18232,9 +18417,40 @@
     },
     "uOSnQM1Zu4w": {
       "vid": "uOSnQM1Zu4w",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T05:56:50.819098+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV12QJaziE5U",
+          "status": "confirmed",
+          "page": 10,
+          "title": "【20集】电网运行规则-中英字幕",
+          "up": "知识搬运工-Coding",
+          "duration": 1026,
+          "original_duration": 1026,
+          "cid": 30061496210,
+          "aid": 114540486395324,
+          "segment_title": "What Is A Black Start Of The Power Grid？",
+          "page_count": 12,
+          "kind": "sub_zh",
+          "views": 5879,
+          "pic": "https://i0.hdslb.com/bfs/archive/c202d45022248facb5fba3bad20ba9256b3e5e7b.jpg",
+          "checked_at": "2026-11-22T13:28:07.144467+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Practical Engineering]《What Is A Black Start Of The Power Grid?》（1026秒）。B站BV号BV12QJaziE5U第10P《【20集】电网运行规则-中英字幕 - P10 What Is A Black Start Of The Power Grid？》，UP主[知识搬运工-Coding]，时长1026秒对齐（相差0秒），CID 30061496210。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Practical Engineering]《What Is A Black Start Of The Power Grid?》（1026秒）。B站BV号BV12QJaziE5U第10P《【20集】电网运行规则-中英字幕 - P10 What Is A Black Start Of The Power Grid？》，UP主[知识搬运工-Coding]，时长1026秒对齐（相差0秒），CID 30061496210。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T05:56:32.433588+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -19971,9 +20187,40 @@
     },
     "HeQX2HjkcNo": {
       "vid": "HeQX2HjkcNo",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T00:33:07.848850+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1a6m8BWEjR",
+          "status": "confirmed",
+          "page": 8,
+          "title": "Veritasium【中英⚡数学轶闻录|Math】",
+          "up": "常青藤中英字幕课程",
+          "duration": 2040,
+          "original_duration": 2040,
+          "cid": 34642724603,
+          "aid": 115696017086338,
+          "segment_title": "P8 Math's Fundamental Flaw",
+          "page_count": 22,
+          "kind": "sub_zh",
+          "views": 8777,
+          "pic": "https://i0.hdslb.com/bfs/archive/51a269e7a8598e2e18b8a43589cb1008df3328ee.jpg",
+          "checked_at": "2026-11-22T13:28:07.141431+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Veritasium]《Math's Fundamental Flaw》（2040秒）。B站BV号BV1a6m8BWEjR第8P《Veritasium【中英⚡数学轶闻录|Math】 - P8 P8 Math's Fundamental Flaw》，UP主[常青藤中英字幕课程]，时长2040秒对齐（相差0秒），CID 34642724603。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Veritasium]《Math's Fundamental Flaw》（2040秒）。B站BV号BV1a6m8BWEjR第8P《Veritasium【中英⚡数学轶闻录|Math】 - P8 P8 Math's Fundamental Flaw》，UP主[常青藤中英字幕课程]，时长2040秒对齐（相差0秒），CID 34642724603。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T00:32:26.188237+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -21666,9 +21913,40 @@
     },
     "FJJTYQYB1JQ": {
       "vid": "FJJTYQYB1JQ",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T00:50:46.368588+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 2,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 5395,
+          "original_duration": 5395,
+          "cid": 119285275,
+          "aid": 68115675,
+          "segment_title": "02. Andrei Alexandrescu - Speed Is Found In The Minds of People",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249285+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019》（5395秒）。B站BV号BV1pJ411w7kh第2P《CppCon 2019 共P163 - P2 02. Andrei Alexandrescu - Speed Is Found In The Minds of People》，UP主[rSkip]，时长5395秒对齐（相差0秒），CID 119285275。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019》（5395秒）。B站BV号BV1pJ411w7kh第2P《CppCon 2019 共P163 - P2 02. Andrei Alexandrescu - Speed Is Found In The Minds of People》，UP主[rSkip]，时长5395秒对齐（相差0秒），CID 119285275。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T00:50:40.579454+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -28672,9 +28950,40 @@
     },
     "vvZA9n3e5pc": {
       "vid": "vvZA9n3e5pc",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T03:25:54.399685+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Ln4y1X7ps",
+          "status": "confirmed",
+          "page": 14,
+          "title": "【Stanford Seminar】 YTB斯坦福研讨会 合集",
+          "up": "Sean_Alexandra",
+          "duration": 5162,
+          "original_duration": 5162,
+          "cid": 1595143852,
+          "aid": 1055802387,
+          "segment_title": "2020.03.05 The Soul of a New Machine_ Rethinking the Computer",
+          "page_count": 29,
+          "kind": "original",
+          "views": 1501,
+          "pic": "https://i2.hdslb.com/bfs/archive/7bcb387f41dc5af3476fb254d667e3f092b93e4d.jpg",
+          "checked_at": "2026-11-22T13:28:07.146506+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Stanford Online]《Stanford Seminar - The Soul of a New Machine: Rethinking the Computer》（5162秒）。B站BV号BV1Ln4y1X7ps第14P《【Stanford Seminar】 YTB斯坦福研讨会 合集 - P14 2020.03.05 The Soul of a New Machine_ Rethinking the Computer》，UP主[Sean_Alexandra]，时长5162秒对齐（相差0秒），CID 1595143852。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Stanford Online]《Stanford Seminar - The Soul of a New Machine: Rethinking the Computer》（5162秒）。B站BV号BV1Ln4y1X7ps第14P《【Stanford Seminar】 YTB斯坦福研讨会 合集 - P14 2020.03.05 The Soul of a New Machine_ Rethinking the Computer》，UP主[Sean_Alexandra]，时长5162秒对齐（相差0秒），CID 1595143852。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T03:25:36.711328+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -29139,9 +29448,40 @@
     },
     "7G4ipM2qjfw": {
       "vid": "7G4ipM2qjfw",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T03:30:26.545534+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV12QJaziE5U",
+          "status": "confirmed",
+          "page": 5,
+          "title": "【20集】电网运行规则-中英字幕",
+          "up": "知识搬运工-Coding",
+          "duration": 1128,
+          "original_duration": 1128,
+          "cid": 30061036483,
+          "aid": 114540486395324,
+          "segment_title": "Connecting Solar to the Grid is Harder Than You Think",
+          "page_count": 12,
+          "kind": "sub_zh",
+          "views": 5879,
+          "pic": "https://i0.hdslb.com/bfs/archive/c202d45022248facb5fba3bad20ba9256b3e5e7b.jpg",
+          "checked_at": "2026-11-22T13:28:07.144310+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Practical Engineering]《Connecting Solar to the Grid is Harder Than You Think》（1128秒）。B站BV号BV12QJaziE5U第5P《【20集】电网运行规则-中英字幕 - P5 Connecting Solar to the Grid is Harder Than You Think》，UP主[知识搬运工-Coding]，时长1128秒对齐（相差0秒），CID 30061036483。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Practical Engineering]《Connecting Solar to the Grid is Harder Than You Think》（1128秒）。B站BV号BV12QJaziE5U第5P《【20集】电网运行规则-中英字幕 - P5 Connecting Solar to the Grid is Harder Than You Think》，UP主[知识搬运工-Coding]，时长1128秒对齐（相差0秒），CID 30061036483。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T03:30:04.146407+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -32479,9 +32819,40 @@
     },
     "36GT2zI8lVA": {
       "vid": "36GT2zI8lVA",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T06:06:18.568093+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "status": "confirmed",
+          "page": 1,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 453,
+          "original_duration": 453,
+          "cid": 1544792524,
+          "aid": 1304714974,
+          "segment_title": "Richard Feynman. Why. (240 X 320)",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142067+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[firewalker]《Richard Feynman. Why.》（453秒）。B站BV号BV1rM4m1r7Ku第1P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P1 Richard Feynman. Why. (240 X 320)》，UP主[MathCraftHorizon]，时长453秒对齐（相差0秒），CID 1544792524。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[firewalker]《Richard Feynman. Why.》（453秒）。B站BV号BV1rM4m1r7Ku第1P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P1 Richard Feynman. Why. (240 X 320)》，UP主[MathCraftHorizon]，时长453秒对齐（相差0秒），CID 1544792524。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T06:05:51.851438+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -37433,9 +37804,40 @@
     },
     "HdHlfiOAJyE": {
       "vid": "HdHlfiOAJyE",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T09:35:22.115592+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1vD4y1d7HT",
+          "status": "confirmed",
+          "page": 1,
+          "title": "【MIT公开课】15.401 金融理论 I · 2008年秋（完结 · 中英字幕 · 机翻）",
+          "up": "鬼谷良师",
+          "duration": 4033,
+          "original_duration": 4033,
+          "cid": 247010219,
+          "aid": 712492970,
+          "segment_title": "Ses 1 Introduction and Course Overview",
+          "page_count": 20,
+          "kind": "sub_zh",
+          "views": 13408,
+          "pic": "https://i2.hdslb.com/bfs/archive/ba1a9e4b326df7f603ca17c5e8d330c53706fa0f.jpg",
+          "checked_at": "2026-11-22T13:28:07.140817+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Ses 1: Introduction and Course Overview》（4033秒）。B站BV号BV1vD4y1d7HT第1P《【MIT公开课】15.401 金融理论 I · 2008年秋（完结 · 中英字幕 · 机翻） - P1 Ses 1 Introduction and Course Overview》，UP主[鬼谷良师]，时长4033秒对齐（相差0秒），CID 247010219。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Ses 1: Introduction and Course Overview》（4033秒）。B站BV号BV1vD4y1d7HT第1P《【MIT公开课】15.401 金融理论 I · 2008年秋（完结 · 中英字幕 · 机翻） - P1 Ses 1 Introduction and Course Overview》，UP主[鬼谷良师]，时长4033秒对齐（相差0秒），CID 247010219。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T09:34:46.941270+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -38249,9 +38651,39 @@
     },
     "MBT1OK6VAIU": {
       "vid": "MBT1OK6VAIU",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T09:44:35.940431+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1n64y1u7RJ",
+          "status": "confirmed",
+          "page": 1,
+          "title": "David Crane 2011@GDC Classic Game Postmortem 'Pitfall!' 拆解《探宝奇兵》",
+          "up": "玩儿完儿",
+          "duration": 3632,
+          "original_duration": 3612,
+          "cid": 175014418,
+          "aid": 582636486,
+          "segment_title": "David Crane 2011@GDC Classic Game Postmortem 'Pitfall!'",
+          "page_count": 1,
+          "kind": "original",
+          "views": 96,
+          "pic": "https://i1.hdslb.com/bfs/archive/236f1a02eef91245a585c493365c3b99de6e7c52.jpg",
+          "checked_at": "2026-11-22T13:11:35.252753+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "reason": "no explicit original URL; manual identity review required",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[GameSpot]《Pitfall Classic Postmortem With David Crane Panel at GDC 2011 (Atari 2600)》（3612秒）。B站BV号BV1n64y1u7RJ第1P《David Crane 2011@GDC Classic Game Postmortem 'Pitfall!' 拆解《探宝奇兵》》，UP主[玩儿完儿]，时长3632秒对齐（相差20秒），CID 175014418。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[GameSpot]《Pitfall Classic Postmortem With David Crane Panel at GDC 2011 (Atari 2600)》（3612秒）。B站BV号BV1n64y1u7RJ第1P《David Crane 2011@GDC Classic Game Postmortem 'Pitfall!' 拆解《探宝奇兵》》，UP主[玩儿完儿]，时长3632秒对齐（相差20秒），CID 175014418。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T09:44:11.544298+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -40931,9 +41363,40 @@
     },
     "xe-f4gokRBs": {
       "vid": "xe-f4gokRBs",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T10:24:42.617800+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "status": "confirmed",
+          "page": 167,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 399,
+          "original_duration": 399,
+          "cid": 385496098,
+          "aid": 804666671,
+          "segment_title": "2013-03-23 Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86",
+          "page_count": 253,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.140064+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86》（399秒）。B站BV号BV1jy4y1L7gM第167P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P167 2013-03-23 Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86》，UP主[圣诞节南瓜灯]，时长399秒对齐（相差0秒），CID 385496098。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86》（399秒）。B站BV号BV1jy4y1L7gM第167P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P167 2013-03-23 Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86》，UP主[圣诞节南瓜灯]，时长399秒对齐（相差0秒），CID 385496098。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T10:24:08.734211+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -42135,9 +42598,40 @@
     },
     "ARYP83yNAWk": {
       "vid": "ARYP83yNAWk",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:19:48.780472+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 5,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 5592,
+          "original_duration": 5592,
+          "cid": 119283086,
+          "aid": 68115675,
+          "segment_title": "05. Herb Sutter - De-fragmenting C++- Making Exceptions and RTTI More Affordable",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249625+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《De-fragmenting C++: Making Exceptions and RTTI More Affordable and Usable - Herb Sutter  CppCon 2019》（5592秒）。B站BV号BV1pJ411w7kh第5P《CppCon 2019 共P163 - P5 05. Herb Sutter - De-fragmenting C++- Making Exceptions and RTTI More Affordable》，UP主[rSkip]，时长5592秒对齐（相差0秒），CID 119283086。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《De-fragmenting C++: Making Exceptions and RTTI More Affordable and Usable - Herb Sutter  CppCon 2019》（5592秒）。B站BV号BV1pJ411w7kh第5P《CppCon 2019 共P163 - P5 05. Herb Sutter - De-fragmenting C++- Making Exceptions and RTTI More Affordable》，UP主[rSkip]，时长5592秒对齐（相差0秒），CID 119283086。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T11:19:48.397540+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -46114,9 +46608,40 @@
     },
     "k6U-i4gXkLM": {
       "vid": "k6U-i4gXkLM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:42:18.999980+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Rd3R6kE4r",
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Lec 1 | MIT 6.00 Introduction to Computer Science and Programming, Fall 2008》（3210秒）。B站BV号BV1Rd3R6kE4r第2P《【MIT本科课程】计算机科学与编程导论 6.00（Python入门·2008秋·全21讲·中英双语字幕） - P2 1. 课程导论：什么是计算》，UP主[兴趣使然的现代人]，时长3210秒对齐（相差0秒），CID 40539851485。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "page": 2,
+          "title": "【MIT本科课程】计算机科学与编程导论 6.00（Python入门·2008秋·全21讲·中英双语字幕）",
+          "up": "兴趣使然的现代人",
+          "duration": 3210,
+          "original_duration": 3210,
+          "cid": 40539851485,
+          "aid": 117027054294643,
+          "segment_title": "1. 课程导论：什么是计算",
+          "page_count": 22,
+          "kind": "sub_zh",
+          "views": 770,
+          "pic": "https://i2.hdslb.com/bfs/archive/08646c798f4d2c95b14d2c7593bf411074e6473b.jpg",
+          "checked_at": "2026-11-22T13:28:07.138460+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Lec 1 | MIT 6.00 Introduction to Computer Science and Programming, Fall 2008》（3210秒）。B站BV号BV1Rd3R6kE4r第2P《【MIT本科课程】计算机科学与编程导论 6.00（Python入门·2008秋·全21讲·中英双语字幕） - P2 1. 课程导论：什么是计算》，UP主[兴趣使然的现代人]，时长3210秒对齐（相差0秒），CID 40539851485。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T11:42:16.970329+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -47400,9 +47925,40 @@
     },
     "uY-u1qyRM5w": {
       "vid": "uY-u1qyRM5w",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:43:55.958785+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "status": "confirmed",
+          "page": 20,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 4681,
+          "original_duration": 4681,
+          "cid": 1544796718,
+          "aid": 1304714974,
+          "segment_title": "Richard Feynman Lecture -- Los Alamos From Below (720 X 1280)",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142473+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[The Quagmire]《Richard Feynman Lecture -- \"Los Alamos From Below\"》（4681秒）。B站BV号BV1rM4m1r7Ku第20P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P20 Richard Feynman Lecture -- Los Alamos From Below (720 X 1280)》，UP主[MathCraftHorizon]，时长4681秒对齐（相差0秒），CID 1544796718。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[The Quagmire]《Richard Feynman Lecture -- \"Los Alamos From Below\"》（4681秒）。B站BV号BV1rM4m1r7Ku第20P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P20 Richard Feynman Lecture -- Los Alamos From Below (720 X 1280)》，UP主[MathCraftHorizon]，时长4681秒对齐（相差0秒），CID 1544796718。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T11:43:54.993555+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -49093,9 +49649,40 @@
     },
     "4P_kbF0EbZM": {
       "vid": "4P_kbF0EbZM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:47:05.474224+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 107,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3617,
+          "original_duration": 3617,
+          "cid": 123504180,
+          "aid": 68115675,
+          "segment_title": "107. Stephan T. Lavavej - Floating-Point ＜charconv＞: Making Your Code 10x Faster",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:28:07.130850+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《Stephan T. Lavavej “Floating-Point ＜charconv＞: Making Your Code 10x Faster With C++17's Final Boss”》（3617秒）。B站BV号BV1pJ411w7kh第107P《CppCon 2019 共P163 - P107 107. Stephan T. Lavavej - Floating-Point ＜charconv＞: Making Your Code 10x Faster》，UP主[rSkip]，时长3617秒对齐（相差0秒），CID 123504180。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《Stephan T. Lavavej “Floating-Point ＜charconv＞: Making Your Code 10x Faster With C++17's Final Boss”》（3617秒）。B站BV号BV1pJ411w7kh第107P《CppCon 2019 共P163 - P107 107. Stephan T. Lavavej - Floating-Point ＜charconv＞: Making Your Code 10x Faster》，UP主[rSkip]，时长3617秒对齐（相差0秒），CID 123504180。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T11:47:04.733812+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -58257,9 +58844,40 @@
     },
     "x1v2tX4_dkQ": {
       "vid": "x1v2tX4_dkQ",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:24:06.722983+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1EW411m7WC",
+          "status": "confirmed",
+          "page": 7,
+          "title": "Introduction to Cryptography by Christof Paar",
+          "up": "xiaojiuwo",
+          "duration": 5450,
+          "original_duration": 5450,
+          "cid": 57425055,
+          "aid": 32818771,
+          "segment_title": "Lecture 7- Introduction to Galois Fields for the AES by Christof Paar",
+          "page_count": 25,
+          "kind": "original",
+          "views": 5574,
+          "pic": "https://i0.hdslb.com/bfs/archive/20364b713ec9f94c7b2eec93a7f2cffbdae06218.jpg",
+          "checked_at": "2026-11-22T13:28:07.144638+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Introduction to Cryptography by Christof Paar]《Lecture 7: Introduction to Galois Fields for the AES by Christof Paar》（5450秒）。B站BV号BV1EW411m7WC第7P《Introduction to Cryptography by Christof Paar - P7 Lecture 7- Introduction to Galois Fields for the AES by Christof Paar》，UP主[xiaojiuwo]，时长5450秒对齐（相差0秒），CID 57425055。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Introduction to Cryptography by Christof Paar]《Lecture 7: Introduction to Galois Fields for the AES by Christof Paar》（5450秒）。B站BV号BV1EW411m7WC第7P《Introduction to Cryptography by Christof Paar - P7 Lecture 7- Introduction to Galois Fields for the AES by Christof Paar》，UP主[xiaojiuwo]，时长5450秒对齐（相差0秒），CID 57425055。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T16:24:04.264409+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -60642,9 +61260,40 @@
     },
     "BCiZc0n6COY": {
       "vid": "BCiZc0n6COY",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:29:57.495918+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rs411T71e",
+          "status": "confirmed",
+          "page": 2,
+          "title": "Information Theory, Pattern Recognition, and Neural Networks, MacKay, Cambridge",
+          "up": "兔少校",
+          "duration": 3711,
+          "original_duration": 3711,
+          "cid": 50757309,
+          "aid": 29232522,
+          "segment_title": "01, Introduction to Information Theory",
+          "page_count": 17,
+          "kind": "original",
+          "views": 10157,
+          "pic": "https://i0.hdslb.com/bfs/archive/8d625545732527be28258549e42a415585dadd87.jpg",
+          "checked_at": "2026-11-22T13:28:07.141011+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Jakob Foerster]《Lecture 1: Introduction to Information Theory》（3711秒）。B站BV号BV1rs411T71e第2P《Information Theory, Pattern Recognition, and Neural Networks, MacKay, Cambridge - P2 01, Introduction to Information Theory》，UP主[兔少校]，时长3711秒对齐（相差0秒），CID 50757309。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Jakob Foerster]《Lecture 1: Introduction to Information Theory》（3711秒）。B站BV号BV1rs411T71e第2P《Information Theory, Pattern Recognition, and Neural Networks, MacKay, Cambridge - P2 01, Introduction to Information Theory》，UP主[兔少校]，时长3711秒对齐（相差0秒），CID 50757309。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T16:29:53.489787+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -63320,6 +63969,33 @@
           "pic": "https://i0.hdslb.com/bfs/archive/6ae86ad9ff017f36b9b6c967da29fc7d453ef202.jpg",
           "checked_at": "2026-11-07T05:27:54.403497+00:00",
           "availability": "available"
+        },
+        {
+          "bvid": "BV1Nb411T7Fu",
+          "status": "confirmed",
+          "page": 1,
+          "title": "如何用傅里叶级数绘制出任意图像来?双语",
+          "up": "遇见数学",
+          "duration": 1535,
+          "original_duration": 1535,
+          "cid": 86223745,
+          "aid": 49238862,
+          "segment_title": "Epicycles, complex Fourier series and Homer Simpson's orbit",
+          "page_count": 1,
+          "kind": "sub_zh",
+          "views": 49266,
+          "pic": "https://i0.hdslb.com/bfs/archive/c941eebe29da3a511095138f942f426cf98133b8.jpg",
+          "checked_at": "2026-11-22T13:11:35.251900+00:00",
+          "availability": "available",
+          "flags": [],
+          "reason": "explicit source URL, segment and duration verified",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Mathologer]《Epicycles, complex Fourier series and Homer Simpson's orbit》（1535秒）。B站BV号BV1Nb411T7Fu第1P《如何用傅里叶级数绘制出任意图像来?双语》，UP主[遇见数学]，时长1535秒对齐（相差0秒），CID 86223745。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Mathologer]《Epicycles, complex Fourier series and Homer Simpson's orbit》（1535秒）。B站BV号BV1Nb411T7Fu第1P《如何用傅里叶级数绘制出任意图像来?双语》，UP主[遇见数学]，时长1535秒对齐（相差0秒），CID 86223745。元数据与时长高度一致。未做逐帧比较。"
+          ]
         }
       ]
     },
@@ -63394,9 +64070,40 @@
     },
     "RtWbpyjJqrU": {
       "vid": "RtWbpyjJqrU",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:35:51.032434+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "status": "confirmed",
+          "page": 192,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 386,
+          "original_duration": 386,
+          "cid": 385500911,
+          "aid": 804666671,
+          "segment_title": "2012-08-08 Slow Motion Flipping Cat Physics _ Smarter Every Day 58",
+          "page_count": 253,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.140594+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《Slow Motion Flipping Cat Physics | Smarter Every Day 58》（386秒）。B站BV号BV1jy4y1L7gM第192P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P192 2012-08-08 Slow Motion Flipping Cat Physics _ Smarter Every Day 58》，UP主[圣诞节南瓜灯]，时长386秒对齐（相差0秒），CID 385500911。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《Slow Motion Flipping Cat Physics | Smarter Every Day 58》（386秒）。B站BV号BV1jy4y1L7gM第192P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P192 2012-08-08 Slow Motion Flipping Cat Physics _ Smarter Every Day 58》，UP主[圣诞节南瓜灯]，时长386秒对齐（相差0秒），CID 385500911。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T16:35:47.938038+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -70944,9 +71651,40 @@
     },
     "OL6-x0modwY": {
       "vid": "OL6-x0modwY",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-07T01:32:46.822426+00:00",
-      "candidates": []
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "status": "confirmed",
+          "page": 31,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 63,
+          "original_duration": 63,
+          "cid": 1544801995,
+          "aid": 1304714974,
+          "segment_title": "The Scientific Method-Richard Feynman (240 X 320)",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142670+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Sképseis]《The Scientific Method-Richard Feynman》（63秒）。B站BV号BV1rM4m1r7Ku第31P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P31 The Scientific Method-Richard Feynman (240 X 320)》，UP主[MathCraftHorizon]，时长63秒对齐（相差0秒），CID 1544801995。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Sképseis]《The Scientific Method-Richard Feynman》（63秒）。B站BV号BV1rM4m1r7Ku第31P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P31 The Scientific Method-Richard Feynman (240 X 320)》，UP主[MathCraftHorizon]，时长63秒对齐（相差0秒），CID 1544801995。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ]
     },
     "Ocq3NeudsVk": {
       "vid": "Ocq3NeudsVk",
@@ -71713,9 +72451,40 @@
     },
     "TneLO5TdW_M": {
       "vid": "TneLO5TdW_M",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T17:04:28.165544+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Am4y197RX",
+          "status": "confirmed",
+          "page": 1,
+          "title": "为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users",
+          "up": "信号再生中",
+          "duration": 3254,
+          "original_duration": 3254,
+          "cid": 468260641,
+          "aid": 677530842,
+          "segment_title": "Rick Reed - WhatsApp_ Half a billion unsuspecting FreeBSD users",
+          "page_count": 2,
+          "kind": "original",
+          "views": 1548,
+          "pic": "https://i0.hdslb.com/bfs/archive/19d274330886fd6bddaf4e3137920892834cecd1.jpg",
+          "checked_at": "2026-11-22T13:28:07.145775+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[iX]《Rick Reed - WhatsApp: Half a billion unsuspecting FreeBSD users》（3254秒）。B站BV号BV1Am4y197RX第1P《为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users - P1 Rick Reed - WhatsApp_ Half a billion unsuspecting FreeBSD users》，UP主[信号再生中]，时长3254秒对齐（相差0秒），CID 468260641。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[iX]《Rick Reed - WhatsApp: Half a billion unsuspecting FreeBSD users》（3254秒）。B站BV号BV1Am4y197RX第1P《为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users - P1 Rick Reed - WhatsApp_ Half a billion unsuspecting FreeBSD users》，UP主[信号再生中]，时长3254秒对齐（相差0秒），CID 468260641。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T17:04:27.779148+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -78107,9 +78876,40 @@
     },
     "AnZ0uTOerUI": {
       "vid": "AnZ0uTOerUI",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T17:38:12.464954+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV12z4y1y7rA",
+          "status": "confirmed",
+          "page": 35,
+          "title": "GOTO · 软件架构（Software Architecture · GOTO Conference）",
+          "up": "GrayJunZi",
+          "duration": 2659,
+          "original_duration": 2659,
+          "cid": 258021482,
+          "aid": 585350148,
+          "segment_title": "35. GOTO 2018 • Unconditional Code • Michael Feathers",
+          "page_count": 54,
+          "kind": "original",
+          "views": 2111,
+          "pic": "https://i0.hdslb.com/bfs/archive/3d504e517e8dc52d2589a0560e5ac566b5643d3f.png",
+          "checked_at": "2026-11-22T13:28:07.145626+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[GOTO Conferences]《Unconditional Code • Michael Feathers • GOTO 2018》（2659秒）。B站BV号BV12z4y1y7rA第35P《GOTO · 软件架构（Software Architecture · GOTO Conference） - P35 35. GOTO 2018 • Unconditional Code • Michael Feathers》，UP主[GrayJunZi]，时长2659秒对齐（相差0秒），CID 258021482。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[GOTO Conferences]《Unconditional Code • Michael Feathers • GOTO 2018》（2659秒）。B站BV号BV12z4y1y7rA第35P《GOTO · 软件架构（Software Architecture · GOTO Conference） - P35 35. GOTO 2018 • Unconditional Code • Michael Feathers》，UP主[GrayJunZi]，时长2659秒对齐（相差0秒），CID 258021482。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T17:38:09.330501+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -80151,9 +80951,40 @@
     },
     "JZE3_0qvrMg": {
       "vid": "JZE3_0qvrMg",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T17:50:23.790285+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 33,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3241,
+          "original_duration": 3241,
+          "cid": 120934859,
+          "aid": 68115675,
+          "segment_title": "33. Matt Kulukundis - Abseil's Open Source Hashtables 2 Years In",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249944+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《Abseil's Open Source Hashtables: 2 Years In - Matt Kulukundis - CppCon 2019》（3241秒）。B站BV号BV1pJ411w7kh第33P《CppCon 2019 共P163 - P33 33. Matt Kulukundis - Abseil's Open Source Hashtables 2 Years In》，UP主[rSkip]，时长3241秒对齐（相差0秒），CID 120934859。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《Abseil's Open Source Hashtables: 2 Years In - Matt Kulukundis - CppCon 2019》（3241秒）。B站BV号BV1pJ411w7kh第33P《CppCon 2019 共P163 - P33 33. Matt Kulukundis - Abseil's Open Source Hashtables 2 Years In》，UP主[rSkip]，时长3241秒对齐（相差0秒），CID 120934859。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T17:50:19.390342+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -82860,9 +83691,40 @@
     },
     "TrC6ROeV4GI": {
       "vid": "TrC6ROeV4GI",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T18:05:57.683154+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1kW41117uw",
+          "status": "confirmed",
+          "page": 131,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3616,
+          "original_duration": 3616,
+          "cid": 63852408,
+          "aid": 33525243,
+          "segment_title": "141. H. Wright - Large-Scale Changes at Google: Lessons From 5 Yrs of Migrations",
+          "page_count": 147,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251163+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018:H. Wright “Large-Scale Changes at Google: Lessons Learned From 5 Yrs of Mass Migrations”》（3616秒）。B站BV号BV1kW41117uw第131P《CppCon 2018 共147P - P131 141. H. Wright - Large-Scale Changes at Google: Lessons From 5 Yrs of Migrations》，UP主[rSkip]，时长3616秒对齐（相差0秒），CID 63852408。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018:H. Wright “Large-Scale Changes at Google: Lessons Learned From 5 Yrs of Mass Migrations”》（3616秒）。B站BV号BV1kW41117uw第131P《CppCon 2018 共147P - P131 141. H. Wright - Large-Scale Changes at Google: Lessons From 5 Yrs of Migrations》，UP主[rSkip]，时长3616秒对齐（相差0秒），CID 63852408。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T18:05:53.620753+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -83482,9 +84344,40 @@
     },
     "WjTrfoiB0MQ": {
       "vid": "WjTrfoiB0MQ",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T18:09:27.658273+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1fs41187is",
+          "status": "confirmed",
+          "page": 4,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 4055,
+          "original_duration": 4055,
+          "cid": 122808938,
+          "aid": 7918281,
+          "segment_title": "Andrei Alexandrescu - Declarative Control Flow",
+          "page_count": 105,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248632+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Andrei Alexandrescu “Declarative Control Flow\"》（4055秒）。B站BV号BV1fs41187is第4P《CppCon 2015 共105P - P4 Andrei Alexandrescu - Declarative Control Flow》，UP主[rSkip]，时长4055秒对齐（相差0秒），CID 122808938。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2015: Andrei Alexandrescu “Declarative Control Flow\"》（4055秒）。B站BV号BV1fs41187is第4P《CppCon 2015 共105P - P4 Andrei Alexandrescu - Declarative Control Flow》，UP主[rSkip]，时长4055秒对齐（相差0秒），CID 122808938。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T18:09:15.981613+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -83659,9 +84552,40 @@
     },
     "XRAP3lBivYM": {
       "vid": "XRAP3lBivYM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T18:11:18.188404+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 104,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 2170,
+          "original_duration": 2170,
+          "cid": 123503930,
+          "aid": 68115675,
+          "segment_title": "104. Emery Berger - Mesh: Automatically Compacting Your C++ Application's Memory",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.250258+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2019: Emery Berger “Mesh: Automatically Compacting Your C++ Application's Memory”》（2170秒）。B站BV号BV1pJ411w7kh第104P《CppCon 2019 共P163 - P104 104. Emery Berger - Mesh: Automatically Compacting Your C++ Application's Memory》，UP主[rSkip]，时长2170秒对齐（相差0秒），CID 123503930。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2019: Emery Berger “Mesh: Automatically Compacting Your C++ Application's Memory”》（2170秒）。B站BV号BV1pJ411w7kh第104P《CppCon 2019 共P163 - P104 104. Emery Berger - Mesh: Automatically Compacting Your C++ Application's Memory》，UP主[rSkip]，时长2170秒对齐（相差0秒），CID 123503930。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T18:11:13.795916+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -89170,9 +90094,40 @@
     },
     "v19cu2hj2Ms": {
       "vid": "v19cu2hj2Ms",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T18:49:33.934104+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1F5Tm69ECP",
+          "page": 9,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Clickspring]《The Antikythera Mechanism Episode 9 - Making The Epicyclic Pin and Slot Gearing》（1038秒）。B站BV号BV1F5Tm69ECP第9P《安提基特拉机械 Antikythera Mechanism 复刻 - P9 09 制造外齿轮机构中的销齿与槽齿结构》，UP主[爱在一毛钱]，时长1038秒对齐（相差0秒），CID 39685195204。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "安提基特拉机械 Antikythera Mechanism 复刻",
+          "up": "爱在一毛钱",
+          "duration": 1038,
+          "original_duration": 1038,
+          "cid": 39685195204,
+          "aid": 116868694148691,
+          "segment_title": "09 制造外齿轮机构中的销齿与槽齿结构",
+          "page_count": 15,
+          "kind": "original",
+          "views": 914,
+          "pic": "https://i0.hdslb.com/bfs/archive/ba62acfcd7193b25d5d9898b8b0281f1b052266a.jpg",
+          "checked_at": "2026-11-22T13:11:35.252412+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Clickspring]《The Antikythera Mechanism Episode 9 - Making The Epicyclic Pin and Slot Gearing》（1038秒）。B站BV号BV1F5Tm69ECP第9P《安提基特拉机械 Antikythera Mechanism 复刻 - P9 09 制造外齿轮机构中的销齿与槽齿结构》，UP主[爱在一毛钱]，时长1038秒对齐（相差0秒），CID 39685195204。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T18:49:26.701352+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -91268,9 +92223,40 @@
     },
     "K8gV05nS7mc": {
       "vid": "K8gV05nS7mc",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:07:14.245263+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1n54y1D74u",
+          "status": "confirmed",
+          "page": 41,
+          "title": "[天文物理]PBS Space Time频道科普视频",
+          "up": "莉莉丝官方账号",
+          "duration": 814,
+          "original_duration": 814,
+          "cid": 191179038,
+          "aid": 840696958,
+          "segment_title": "Did Time Start at the Big Bang",
+          "page_count": 240,
+          "kind": "original",
+          "views": 4229,
+          "pic": "https://i0.hdslb.com/bfs/archive/dfe802862affcd462482ef69245a2a8957f910ac.jpg",
+          "checked_at": "2026-11-22T13:28:07.145171+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[PBS Space Time]《Did Time Start at the Big Bang?》（814秒）。B站BV号BV1n54y1D74u第41P《[天文物理]PBS Space Time频道科普视频 - P41 Did Time Start at the Big Bang》，UP主[莉莉丝官方账号]，时长814秒对齐（相差0秒），CID 191179038。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[PBS Space Time]《Did Time Start at the Big Bang?》（814秒）。B站BV号BV1n54y1D74u第41P《[天文物理]PBS Space Time频道科普视频 - P41 Did Time Start at the Big Bang》，UP主[莉莉丝官方账号]，时长814秒对齐（相差0秒），CID 191179038。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T19:07:05.255205+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -92193,9 +93179,40 @@
     },
     "ao2Jfm35XeE": {
       "vid": "ao2Jfm35XeE",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:15:49.202580+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV136m8BsEdZ",
+          "status": "confirmed",
+          "page": 5,
+          "title": "Veritasium【中英⚡物理轶闻录|Physics】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1129,
+          "original_duration": 1129,
+          "cid": 34642726710,
+          "aid": 115696017218443,
+          "segment_title": "P5 The Snowflake Myth",
+          "page_count": 35,
+          "kind": "sub_zh",
+          "views": 6965,
+          "pic": "https://i0.hdslb.com/bfs/archive/536264fe3c2f1dc7fce96fa7cb25fcc6305e29b2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143390+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Veritasium]《The Snowflake Myth》（1129秒）。B站BV号BV136m8BsEdZ第5P《Veritasium【中英⚡物理轶闻录|Physics】 - P5 P5 The Snowflake Myth》，UP主[常青藤中英字幕课程]，时长1129秒对齐（相差0秒），CID 34642726710。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Veritasium]《The Snowflake Myth》（1129秒）。B站BV号BV136m8BsEdZ第5P《Veritasium【中英⚡物理轶闻录|Physics】 - P5 P5 The Snowflake Myth》，UP主[常青藤中英字幕课程]，时长1129秒对齐（相差0秒），CID 34642726710。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T19:15:44.813582+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -96177,9 +97194,40 @@
     },
     "9ZDkItO-0a4": {
       "vid": "9ZDkItO-0a4",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:58:09.038452+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Nt411A7AD",
+          "status": "confirmed",
+          "page": 36,
+          "title": "【合集】SpaceX精选短片",
+          "up": "SpaceX-Starship",
+          "duration": 97,
+          "original_duration": 97,
+          "cid": 106574844,
+          "aid": 61261408,
+          "segment_title": "11-Grasshopper 744m Test _ Single Camera (Hexacopter)",
+          "page_count": 46,
+          "kind": "original",
+          "views": 6495,
+          "pic": "https://i2.hdslb.com/bfs/archive/f730859edf0a6a730186d4e3126597dec0a350e2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143759+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SpaceX]《Grasshopper 744m Test | Single Camera (Hexacopter)》（97秒）。B站BV号BV1Nt411A7AD第36P《【合集】SpaceX精选短片 - P36 11-Grasshopper 744m Test _ Single Camera (Hexacopter)》，UP主[SpaceX-Starship]，时长97秒对齐（相差0秒），CID 106574844。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SpaceX]《Grasshopper 744m Test | Single Camera (Hexacopter)》（97秒）。B站BV号BV1Nt411A7AD第36P《【合集】SpaceX精选短片 - P36 11-Grasshopper 744m Test _ Single Camera (Hexacopter)》，UP主[SpaceX-Starship]，时长97秒对齐（相差0秒），CID 106574844。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T19:57:40.100235+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -99380,9 +100428,40 @@
     },
     "L6A1Lt0kvMA": {
       "vid": "L6A1Lt0kvMA",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T20:37:17.810071+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "status": "confirmed",
+          "page": 123,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 514,
+          "original_duration": 514,
+          "cid": 385486149,
+          "aid": 804666671,
+          "segment_title": "2015-01-19 Facebook Freebooting - Smarter Every Day 128",
+          "page_count": 253,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.139599+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《Facebook Freebooting - Smarter Every Day 128》（514秒）。B站BV号BV1jy4y1L7gM第123P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P123 2015-01-19 Facebook Freebooting - Smarter Every Day 128》，UP主[圣诞节南瓜灯]，时长514秒对齐（相差0秒），CID 385486149。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《Facebook Freebooting - Smarter Every Day 128》（514秒）。B站BV号BV1jy4y1L7gM第123P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P123 2015-01-19 Facebook Freebooting - Smarter Every Day 128》，UP主[圣诞节南瓜灯]，时长514秒对齐（相差0秒），CID 385486149。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T20:37:12.617729+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -100994,9 +102073,40 @@
     },
     "QM3W36COnE4": {
       "vid": "QM3W36COnE4",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T20:53:46.055789+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1kW41117uw",
+          "status": "confirmed",
+          "page": 147,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3288,
+          "original_duration": 3288,
+          "cid": 59204705,
+          "aid": 33525243,
+          "segment_title": "__. Hana Dusíková - Regular Expressions",
+          "page_count": 147,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251457+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018: Hana Dusíková “Compile Time Regular Expressions”》（3288秒）。B站BV号BV1kW41117uw第147P《CppCon 2018 共147P - P147 __. Hana Dusíková - Regular Expressions》，UP主[rSkip]，时长3288秒对齐（相差0秒），CID 59204705。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018: Hana Dusíková “Compile Time Regular Expressions”》（3288秒）。B站BV号BV1kW41117uw第147P《CppCon 2018 共147P - P147 __. Hana Dusíková - Regular Expressions》，UP主[rSkip]，时长3288秒对齐（相差0秒），CID 59204705。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T20:53:35.628995+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -102130,9 +103240,40 @@
     },
     "UTqZNujQOlA": {
       "vid": "UTqZNujQOlA",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T21:13:33.517400+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Jb411N7hH",
+          "status": "confirmed",
+          "page": 3,
+          "title": "JAI 一种新的游戏编程语言（55p） Jonathan Blow",
+          "up": "小島秀髪",
+          "duration": 7638,
+          "original_duration": 7638,
+          "cid": 60808428,
+          "aid": 34711246,
+          "segment_title": "3 Demo_ Base language, compile-time execution",
+          "page_count": 53,
+          "kind": "original",
+          "views": 6397,
+          "pic": "https://i0.hdslb.com/bfs/archive/22afbc59d3e9a5fdd79691329f22b622229007fa.png",
+          "checked_at": "2026-11-22T13:28:07.143964+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Jonathan Blow]《Demo: Base language, compile-time execution》（7638秒）。B站BV号BV1Jb411N7hH第3P《JAI 一种新的游戏编程语言（55p） Jonathan Blow - P3 3 Demo_ Base language, compile-time execution》，UP主[小島秀髪]，时长7638秒对齐（相差0秒），CID 60808428。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Jonathan Blow]《Demo: Base language, compile-time execution》（7638秒）。B站BV号BV1Jb411N7hH第3P《JAI 一种新的游戏编程语言（55p） Jonathan Blow - P3 3 Demo_ Base language, compile-time execution》，UP主[小島秀髪]，时长7638秒对齐（相差0秒），CID 60808428。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-10T21:13:29.343451+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -103503,9 +104644,40 @@
     },
     "YrtANPtnhyg": {
       "vid": "YrtANPtnhyg",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T11:56:56.418545+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1x4411b766",
+          "status": "confirmed",
+          "page": 48,
+          "title": "最受欢迎的TED演讲",
+          "up": "Robinnvip",
+          "duration": 920,
+          "original_duration": 920,
+          "cid": 88700142,
+          "aid": 50665050,
+          "segment_title": "The thrilling potential of SixthSense technology - Pranav Mistry",
+          "page_count": 56,
+          "kind": "original",
+          "views": 3841,
+          "pic": "https://i1.hdslb.com/bfs/archive/6deaf86bb9a803f733cb39ad19a07c55424f41b2.jpg",
+          "checked_at": "2026-11-22T13:28:07.145399+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[TED]《The thrilling potential of SixthSense technology | Pranav Mistry》（920秒）。B站BV号BV1x4411b766第48P《最受欢迎的TED演讲 - P48 The thrilling potential of SixthSense technology - Pranav Mistry》，UP主[Robinnvip]，时长920秒对齐（相差0秒），CID 88700142。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[TED]《The thrilling potential of SixthSense technology | Pranav Mistry》（920秒）。B站BV号BV1x4411b766第48P《最受欢迎的TED演讲 - P48 The thrilling potential of SixthSense technology - Pranav Mistry》，UP主[Robinnvip]，时长920秒对齐（相差0秒），CID 88700142。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T11:56:34.287034+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -105071,9 +106243,40 @@
     },
     "ciGQCP6HgqI": {
       "vid": "ciGQCP6HgqI",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T12:14:11.192142+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Jb411N7hH",
+          "status": "confirmed",
+          "page": 15,
+          "title": "JAI 一种新的游戏编程语言（55p） Jonathan Blow",
+          "up": "小島秀髪",
+          "duration": 3700,
+          "original_duration": 3700,
+          "cid": 60808592,
+          "aid": 34711246,
+          "segment_title": "15 Demo_ Implicit Context",
+          "page_count": 53,
+          "kind": "original",
+          "views": 6397,
+          "pic": "https://i0.hdslb.com/bfs/archive/22afbc59d3e9a5fdd79691329f22b622229007fa.png",
+          "checked_at": "2026-11-22T13:28:07.144156+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Jonathan Blow]《Demo: Implicit Context》（3700秒）。B站BV号BV1Jb411N7hH第15P《JAI 一种新的游戏编程语言（55p） Jonathan Blow - P15 15 Demo_ Implicit Context》，UP主[小島秀髪]，时长3700秒对齐（相差0秒），CID 60808592。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Jonathan Blow]《Demo: Implicit Context》（3700秒）。B站BV号BV1Jb411N7hH第15P《JAI 一种新的游戏编程语言（55p） Jonathan Blow - P15 15 Demo_ Implicit Context》，UP主[小島秀髪]，时长3700秒对齐（相差0秒），CID 60808592。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T12:14:08.794285+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -111284,9 +112487,40 @@
     },
     "vSSkDos2hzo": {
       "vid": "vSSkDos2hzo",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T14:29:10.366901+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1TqNyzeEmk",
+          "status": "confirmed",
+          "page": 21,
+          "title": "Kurzgesagt 简而言之英文科普动画英字中英字全集",
+          "up": "阿鑫啊那个小阿鑫",
+          "duration": 788,
+          "original_duration": 788,
+          "cid": 30615471182,
+          "aid": 114719717331650,
+          "segment_title": "202. We Need to Rethink Exercise (Updated Version)",
+          "page_count": 123,
+          "kind": "sub_zh",
+          "views": 7273,
+          "pic": "https://i0.hdslb.com/bfs/archive/c237def7ce0604b0a479724b0b4b25daa0602fa1.png",
+          "checked_at": "2026-11-22T13:28:07.142966+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Kurzgesagt – In a Nutshell]《We Need to Rethink Exercise (Updated Version)》（788秒）。B站BV号BV1TqNyzeEmk第21P《Kurzgesagt 简而言之英文科普动画英字中英字全集 - P21 202. We Need to Rethink Exercise (Updated Version)》，UP主[阿鑫啊那个小阿鑫]，时长788秒对齐（相差0秒），CID 30615471182。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Kurzgesagt – In a Nutshell]《We Need to Rethink Exercise (Updated Version)》（788秒）。B站BV号BV1TqNyzeEmk第21P《Kurzgesagt 简而言之英文科普动画英字中英字全集 - P21 202. We Need to Rethink Exercise (Updated Version)》，UP主[阿鑫啊那个小阿鑫]，时长788秒对齐（相差0秒），CID 30615471182。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T14:28:56.861109+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -113417,9 +114651,40 @@
     },
     "1_FXVjf46T8": {
       "vid": "1_FXVjf46T8",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T15:09:13.950462+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Nt411A7AD",
+          "status": "confirmed",
+          "page": 30,
+          "title": "【合集】SpaceX精选短片",
+          "up": "SpaceX-Starship",
+          "duration": 128,
+          "original_duration": 128,
+          "cid": 106574459,
+          "aid": 61261408,
+          "segment_title": "17-SpaceX Pad Abort Test",
+          "page_count": 46,
+          "kind": "original",
+          "views": 6495,
+          "pic": "https://i2.hdslb.com/bfs/archive/f730859edf0a6a730186d4e3126597dec0a350e2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143579+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SpaceX]《SpaceX Pad Abort Test》（128秒）。B站BV号BV1Nt411A7AD第30P《【合集】SpaceX精选短片 - P30 17-SpaceX Pad Abort Test》，UP主[SpaceX-Starship]，时长128秒对齐（相差0秒），CID 106574459。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SpaceX]《SpaceX Pad Abort Test》（128秒）。B站BV号BV1Nt411A7AD第30P《【合集】SpaceX精选短片 - P30 17-SpaceX Pad Abort Test》，UP主[SpaceX-Starship]，时长128秒对齐（相差0秒），CID 106574459。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T15:08:45.885884+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -113579,9 +114844,40 @@
     },
     "24q80ReMyq0": {
       "vid": "24q80ReMyq0",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": null,
-      "candidates": []
+      "candidates": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "status": "confirmed",
+          "page": 88,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 520,
+          "original_duration": 520,
+          "cid": 385476999,
+          "aid": 804666671,
+          "segment_title": "2016-12-29 Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165",
+          "page_count": 253,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.139118+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165》（520秒）。B站BV号BV1jy4y1L7gM第88P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P88 2016-12-29 Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165》，UP主[圣诞节南瓜灯]，时长520秒对齐（相差0秒），CID 385476999。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165》（520秒）。B站BV号BV1jy4y1L7gM第88P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P88 2016-12-29 Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165》，UP主[圣诞节南瓜灯]，时长520秒对齐（相差0秒），CID 385476999。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ]
     },
     "24srQXX81Oc": {
       "vid": "24srQXX81Oc",
@@ -115350,9 +116646,40 @@
     },
     "7DTlWPgX6zs": {
       "vid": "7DTlWPgX6zs",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T15:51:25.659339+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1kW41117uw",
+          "status": "confirmed",
+          "page": 71,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3598,
+          "original_duration": 3598,
+          "cid": 60916533,
+          "aid": 33525243,
+          "segment_title": "71. Nicolai Josuttis - The Nightmare of Initialization in C++",
+          "page_count": 147,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251757+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018: Nicolai Josuttis “The Nightmare of Initialization in C++”》（3598秒）。B站BV号BV1kW41117uw第71P《CppCon 2018 共147P - P71 71. Nicolai Josuttis - The Nightmare of Initialization in C++》，UP主[rSkip]，时长3598秒对齐（相差0秒），CID 60916533。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《CppCon 2018: Nicolai Josuttis “The Nightmare of Initialization in C++”》（3598秒）。B站BV号BV1kW41117uw第71P《CppCon 2018 共147P - P71 71. Nicolai Josuttis - The Nightmare of Initialization in C++》，UP主[rSkip]，时长3598秒对齐（相差0秒），CID 60916533。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T15:51:06.145207+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -126338,9 +127665,40 @@
     },
     "VogqOscJYvk": {
       "vid": "VogqOscJYvk",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T20:24:36.491495+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "status": "confirmed",
+          "page": 47,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3939,
+          "original_duration": 3939,
+          "cid": 121287833,
+          "aid": 68115675,
+          "segment_title": "47. Olivier Giroux - The One-Decade Task: Putting std::atomic in CUDA",
+          "page_count": 163,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.250568+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[CppCon]《The One-Decade Task: Putting std::atomic in CUDA. - Olivier Giroux - CppCon 2019》（3939秒）。B站BV号BV1pJ411w7kh第47P《CppCon 2019 共P163 - P47 47. Olivier Giroux - The One-Decade Task: Putting std::atomic in CUDA》，UP主[rSkip]，时长3939秒对齐（相差0秒），CID 121287833。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[CppCon]《The One-Decade Task: Putting std::atomic in CUDA. - Olivier Giroux - CppCon 2019》（3939秒）。B站BV号BV1pJ411w7kh第47P《CppCon 2019 共P163 - P47 47. Olivier Giroux - The One-Decade Task: Putting std::atomic in CUDA》，UP主[rSkip]，时长3939秒对齐（相差0秒），CID 121287833。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-11T20:24:34.005544+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -128066,9 +129424,40 @@
     },
     "ZbFM3rn4ldo": {
       "vid": "ZbFM3rn4ldo",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-12T10:12:29.364122+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "status": "confirmed",
+          "page": 3,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 104,
+          "original_duration": 104,
+          "cid": 1544792630,
+          "aid": 1304714974,
+          "segment_title": "Richard Feynman The Beauty of the Flower (240 X 320)",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142273+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[FreeScienceLectures]《Richard Feynman: The Beauty of the Flower》（104秒）。B站BV号BV1rM4m1r7Ku第3P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P3 Richard Feynman The Beauty of the Flower (240 X 320)》，UP主[MathCraftHorizon]，时长104秒对齐（相差0秒），CID 1544792630。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[FreeScienceLectures]《Richard Feynman: The Beauty of the Flower》（104秒）。B站BV号BV1rM4m1r7Ku第3P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P3 Richard Feynman The Beauty of the Flower (240 X 320)》，UP主[MathCraftHorizon]，时长104秒对齐（相差0秒），CID 1544792630。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-12T10:11:38.732327+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -128399,9 +129788,39 @@
     },
     "_LjN3UclYzU": {
       "vid": "_LjN3UclYzU",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-12T10:22:51.869343+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV15LaX6REUr",
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Krasniye]《The Missile Knows Where it is (Remix)》（98秒）。B站BV号BV15LaX6REUr第1P《The missile knows where it is》，UP主[SomaLab]，时长101秒对齐（相差3秒），CID 42319151513。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "reason": "no explicit original URL; manual identity review required",
+          "page": 1,
+          "title": "The missile knows where it is",
+          "up": "SomaLab",
+          "duration": 101,
+          "original_duration": 98,
+          "cid": 42319151513,
+          "aid": 117356005163461,
+          "segment_title": "The missile knows where it is",
+          "page_count": 1,
+          "kind": "original",
+          "views": 268,
+          "pic": "https://i2.hdslb.com/bfs/archive/8e9ed71dbbf31a4b8a7a9ef2dd672b79be498ab6.jpg",
+          "checked_at": "2026-11-22T13:11:35.252594+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-22T13:11:43.042149+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Krasniye]《The Missile Knows Where it is (Remix)》（98秒）。B站BV号BV15LaX6REUr第1P《The missile knows where it is》，UP主[SomaLab]，时长101秒对齐（相差3秒），CID 42319151513。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-12T10:22:17.672427+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -128742,9 +130161,40 @@
     },
     "_o-HcG8QxPc": {
       "vid": "_o-HcG8QxPc",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-12T10:30:28.060981+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Am4y197RX",
+          "status": "confirmed",
+          "page": 2,
+          "title": "为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users",
+          "up": "信号再生中",
+          "duration": 2862,
+          "original_duration": 2862,
+          "cid": 468282756,
+          "aid": 677530842,
+          "segment_title": "Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin",
+          "page_count": 2,
+          "kind": "original",
+          "views": 1548,
+          "pic": "https://i0.hdslb.com/bfs/archive/19d274330886fd6bddaf4e3137920892834cecd1.jpg",
+          "checked_at": "2026-11-22T13:28:07.145909+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[EuroBSDCon]《Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin》（2862秒）。B站BV号BV1Am4y197RX第2P《为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users - P2 Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin》，UP主[信号再生中]，时长2862秒对齐（相差0秒），CID 468282756。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[EuroBSDCon]《Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin》（2862秒）。B站BV号BV1Am4y197RX第2P《为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users - P2 Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin》，UP主[信号再生中]，时长2862秒对齐（相差0秒），CID 468282756。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-12T10:30:21.933432+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -135535,9 +136985,40 @@
     },
     "qf7ws2DF-zk": {
       "vid": "qf7ws2DF-zk",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-12T15:10:02.053260+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1a6m8BWEjR",
+          "status": "confirmed",
+          "page": 15,
+          "title": "Veritasium【中英⚡数学轶闻录|Math】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1414,
+          "original_duration": 1414,
+          "cid": 34643118886,
+          "aid": 115696017086338,
+          "segment_title": "P15 Why Democracy Is Mathematically Impossible",
+          "page_count": 22,
+          "kind": "sub_zh",
+          "views": 8777,
+          "pic": "https://i0.hdslb.com/bfs/archive/51a269e7a8598e2e18b8a43589cb1008df3328ee.jpg",
+          "checked_at": "2026-11-22T13:28:07.141822+00:00",
+          "availability": "available",
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "manual_review": {
+            "at": "2026-11-22T13:28:14.829739+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Veritasium]《Why Democracy Is Mathematically Impossible》（1414秒）。B站BV号BV1a6m8BWEjR第15P《Veritasium【中英⚡数学轶闻录|Math】 - P15 P15 Why Democracy Is Mathematically Impossible》，UP主[常青藤中英字幕课程]，时长1414秒对齐（相差0秒），CID 34643118886。元数据与时长高度一致。未做逐帧比较。"
+          },
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Veritasium]《Why Democracy Is Mathematically Impossible》（1414秒）。B站BV号BV1a6m8BWEjR第15P《Veritasium【中英⚡数学轶闻录|Math】 - P15 P15 Why Democracy Is Mathematically Impossible》，UP主[常青藤中英字幕课程]，时长1414秒对齐（相差0秒），CID 34643118886。元数据与时长高度一致。未做逐帧比较。"
+          ]
+        }
+      ],
       "searched_at": "2026-11-12T15:09:49.847703+00:00",
       "search_session_version": 2,
       "search_queries": [

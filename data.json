@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-15T13:59:54.019361+00:00",
+  "built_at": "2026-11-22T13:32:25.061424+00:00",
   "stats": {
     "corpus": 6454,
     "processed": 6407,
-    "confirmed": 2015,
-    "coverage": 0.3122094824914782,
-    "processed_match_rate": 0.3141876073045107
+    "confirmed": 2062,
+    "coverage": 0.31949178803842576,
+    "processed_match_rate": 0.32136725456531917
   },
   "areas": [
     {
@@ -2231,6 +2231,41 @@
           "views": 564,
           "pic": "https://i2.hdslb.com/bfs/archive/752b2def2b30cbef8869e391f35d7a0e3d39e777.jpg",
           "checked_at": "2026-11-07T05:27:34.249270+00:00"
+        }
+      ]
+    },
+    {
+      "id": "LIb3L4vKZ7U",
+      "title": "CppCon 2015: Andrei Alexandrescu “std::allocator...”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=LIb3L4vKZ7U",
+      "summary": "Andrei Alexandrescu's CppCon 2015 talk argues that std::allocator is badly designed. He proposes building high-performance allocators from small composable, templated pieces.",
+      "why": "HN repeatedly recommends it as an entertaining, mind-opening talk on allocator design and composable generic programming.",
+      "score": 14.5,
+      "tags": [
+        "c++",
+        "std::allocator",
+        "composable allocators",
+        "andrei alexandrescu",
+        "templates",
+        "cppcon"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "software-performance"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1fs41187is",
+          "page": 5,
+          "cid": 122809137,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 4347,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248171+00:00"
         }
       ]
     },
@@ -4856,6 +4891,42 @@
       ]
     },
     {
+      "id": "zBkNBP00wJE",
+      "title": "CppCon 2016: Jason Turner “Rich Code for Tiny Computers: A Simple Commodore 64 Game in C++17”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=zBkNBP00wJE",
+      "summary": "Jason Turner's CppCon 2016 talk builds a simple Commodore 64 game using C++17, showing how constexpr and const let a modern compiler produce tight 6502 code. He walks through assembly output to show abstractions being optimized away.",
+      "why": "A perennial favorite, recommended as proof that expressive modern C++ can compile to efficient code even on tiny retro hardware.",
+      "score": 11.0,
+      "tags": [
+        "c++17",
+        "commodore 64",
+        "constexpr",
+        "6502",
+        "compiler optimization",
+        "retro games"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "demoscene-retrocomputing",
+        "compilers-interpreters"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1bs411t7Y9",
+          "page": 4,
+          "cid": 10420424,
+          "title": "CppCon 2016 共112P",
+          "up": "rSkip",
+          "duration": 4791,
+          "kind": "original",
+          "views": 9387,
+          "pic": "https://i0.hdslb.com/bfs/archive/932f046063900a0413c81bfec94fdeab43a35150.jpg",
+          "checked_at": "2026-11-22T13:11:35.250854+00:00"
+        }
+      ]
+    },
+    {
       "id": "7rNY7xKyGCQ",
       "title": "Dr. Michael Greger | How Not To Die | Talks at Google",
       "author": "Talks at Google",
@@ -5140,6 +5211,40 @@
           "views": 6397,
           "pic": "https://i0.hdslb.com/bfs/archive/22afbc59d3e9a5fdd79691329f22b622229007fa.png",
           "checked_at": "2026-11-13T21:58:21.854991+00:00"
+        }
+      ]
+    },
+    {
+      "id": "WUvTyaaNkzM",
+      "title": "The essence of calculus",
+      "author": "3Blue1Brown",
+      "source_url": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+      "summary": "The first video of 3Blue1Brown's Essence of Calculus series, which builds toward integrals, derivatives, and the fundamental theorem of calculus from a simple geometry question. It aims to make viewers feel they could have invented calculus themselves.",
+      "why": "A staple recommendation for anyone learning math, praised for visual intuition that makes memorized formulas make sense.",
+      "score": 10.5,
+      "tags": [
+        "calculus",
+        "derivatives",
+        "integrals",
+        "visual math",
+        "3blue1brown"
+      ],
+      "categories": [
+        "pure-mathematics",
+        "recreational-math"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1AW411y7FB",
+          "page": 1,
+          "cid": 55293673,
+          "title": "微积分本质 Essence of calculus",
+          "up": "meission",
+          "duration": 1025,
+          "kind": "original",
+          "views": 5145,
+          "pic": "https://i1.hdslb.com/bfs/archive/02e3db46efa8eac7242ebb17171472507968aebd.jpg",
+          "checked_at": "2026-11-22T13:28:07.144787+00:00"
         }
       ]
     },
@@ -5513,6 +5618,40 @@
           "views": 620,
           "pic": "https://i0.hdslb.com/bfs/archive/8d8501112806af6c6f2fb3439cd28c1acf1a42f2.jpg",
           "checked_at": "2026-11-15T13:34:18.861442+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2pWv7GOvuf0",
+      "title": "RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning",
+      "author": "Google DeepMind",
+      "source_url": "https://www.youtube.com/watch?v=2pWv7GOvuf0",
+      "summary": "The first lecture of David Silver's reinforcement learning course, introducing the field and its basic concepts. The course follows the Sutton and Barto textbook.",
+      "why": "Frequently recommended as an excellent, clear introductory RL course from the lead of AlphaGo, pairing well with Sutton and Barto.",
+      "score": 10.0,
+      "tags": [
+        "reinforcement learning",
+        "david silver",
+        "deepmind",
+        "sutton and barto",
+        "machine learning"
+      ],
+      "categories": [
+        "machine-learning",
+        "university-lectures"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1xp4y1q7kW",
+          "page": 1,
+          "cid": 218349277,
+          "title": "【DeepMind】Reinforcement Learning (中英字幕 | David Silver)",
+          "up": "Ruanpee",
+          "duration": 5293,
+          "kind": "sub_zh",
+          "views": 23337,
+          "pic": "https://i2.hdslb.com/bfs/archive/6c661fd4dc8cb4cdfedf669363eaab1cebd69288.png",
+          "checked_at": "2026-11-22T13:28:07.138666+00:00"
         }
       ]
     },
@@ -8138,6 +8277,40 @@
       ]
     },
     {
+      "id": "YnWhqhNdYyk",
+      "title": "CppCon 2015: Kate Gregory “Stop Teaching C\"",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=YnWhqhNdYyk",
+      "summary": "Kate Gregory argues at CppCon 2015 that C++ should be taught without starting from C: no char* strings, printf or raw arrays at first, with references before pointers.",
+      "why": "HN people cite it constantly in C versus C++ debates as the case for teaching modern C++ idioms rather than C first.",
+      "score": 8.5,
+      "tags": [
+        "c++",
+        "modern c++",
+        "pedagogy",
+        "cppcon",
+        "kate gregory"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "education-learning"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1fs41187is",
+          "page": 49,
+          "cid": 122817009,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 3612,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248934+00:00"
+        }
+      ]
+    },
+    {
       "id": "fD2briZ6fB0",
       "title": "Incels | ContraPoints",
       "author": "ContraPoints",
@@ -9676,6 +9849,41 @@
       ]
     },
     {
+      "id": "HeQX2HjkcNo",
+      "title": "Math's Fundamental Flaw",
+      "author": "Veritasium",
+      "source_url": "https://www.youtube.com/watch?v=HeQX2HjkcNo",
+      "summary": "Veritasium's explainer on Godel's incompleteness theorems and the limits of mathematical proof, tracing set theory, Hilbert's program and the road to Turing and modern computing.",
+      "why": "HN commenters recommend it as a clear, accessible introduction to incompleteness and the self-referential proof idea.",
+      "score": 7.5,
+      "tags": [
+        "godel",
+        "incompleteness",
+        "mathematical logic",
+        "halting problem",
+        "veritasium"
+      ],
+      "categories": [
+        "logic-formal-methods",
+        "computational-theory",
+        "recreational-math"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1a6m8BWEjR",
+          "page": 8,
+          "cid": 34642724603,
+          "title": "Veritasium【中英⚡数学轶闻录|Math】",
+          "up": "常青藤中英字幕课程",
+          "duration": 2040,
+          "kind": "sub_zh",
+          "views": 8777,
+          "pic": "https://i0.hdslb.com/bfs/archive/51a269e7a8598e2e18b8a43589cb1008df3328ee.jpg",
+          "checked_at": "2026-11-22T13:28:07.141431+00:00"
+        }
+      ]
+    },
+    {
       "id": "Q2UnOryQiIY",
       "title": "Nina Teicholz - 'Vegetable Oils: The Unknown Story'",
       "author": "Low Carb Down Under",
@@ -11154,6 +11362,41 @@
           "views": 23,
           "pic": "https://i1.hdslb.com/bfs/archive/a5760c5a9802481965baba8e0ba9ed0d258c5027.jpg",
           "checked_at": "2026-11-07T05:27:38.349321+00:00"
+        }
+      ]
+    },
+    {
+      "id": "FJJTYQYB1JQ",
+      "title": "Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=FJJTYQYB1JQ",
+      "summary": "Andrei Alexandrescu's CppCon 2019 talk revisits sorting, showing how branchless tricks, hybrid strategies and a cost metric can speed up std::sort-style algorithms on modern hardware.",
+      "why": "HN recommends it as an entertaining talk that starts simple and goes deep on practical performance optimization.",
+      "score": 7.0,
+      "tags": [
+        "sorting algorithms",
+        "c++",
+        "branch misprediction",
+        "optimization",
+        "cppcon"
+      ],
+      "categories": [
+        "algorithms-data-structures",
+        "software-performance",
+        "systems-programming-languages"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 2,
+          "cid": 119285275,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 5395,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249285+00:00"
         }
       ]
     },
@@ -15218,6 +15461,42 @@
       ]
     },
     {
+      "id": "vvZA9n3e5pc",
+      "title": "Stanford Seminar - The Soul of a New Machine: Rethinking the Computer",
+      "author": "Stanford Online",
+      "source_url": "https://www.youtube.com/watch?v=vvZA9n3e5pc",
+      "summary": "Bryan Cantrill of Oxide Computer Company gives a Stanford EE380 talk on rethinking the server. He argues that hyperscaler-style rack-scale machines with open firmware, RISC-V and Rust should be available to everyone, not just the giants.",
+      "why": "HN points to it as the founders' own explanation of what Oxide is building and why, a frequent link whenever Oxide comes up.",
+      "score": 6.0,
+      "tags": [
+        "oxide computer",
+        "bryan cantrill",
+        "servers",
+        "open firmware",
+        "rust",
+        "datacenter"
+      ],
+      "categories": [
+        "computer-architecture",
+        "cloud-devops-sre",
+        "systems-programming-languages"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Ln4y1X7ps",
+          "page": 14,
+          "cid": 1595143852,
+          "title": "【Stanford Seminar】 YTB斯坦福研讨会 合集",
+          "up": "Sean_Alexandra",
+          "duration": 5162,
+          "kind": "original",
+          "views": 1501,
+          "pic": "https://i2.hdslb.com/bfs/archive/7bcb387f41dc5af3476fb254d667e3f092b93e4d.jpg",
+          "checked_at": "2026-11-22T13:28:07.146506+00:00"
+        }
+      ]
+    },
+    {
       "id": "vzfy4EKwG_Y",
       "title": "\"Outperforming Imperative with Pure Functional Languages\" by Richard Feldman",
       "author": "Strange Loop Conference",
@@ -15582,6 +15861,40 @@
           "views": 311,
           "pic": "https://i0.hdslb.com/bfs/archive/87d0724d0a30c5b20892578ba0e7999e418d8c13.jpg",
           "checked_at": "2026-11-07T05:27:34.427201+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7G4ipM2qjfw",
+      "title": "Connecting Solar to the Grid is Harder Than You Think",
+      "author": "Practical Engineering",
+      "source_url": "https://www.youtube.com/watch?v=7G4ipM2qjfw",
+      "summary": "Practical Engineering explains why connecting solar and other inverter-based generation to the grid is hard. It covers grid stability, load balancing and the behind-the-scenes engineering challenges of renewables.",
+      "why": "HN people link it as the go-to explainer for grid and inverter stability, especially in threads about blackouts and distributed solar.",
+      "score": 5.5,
+      "tags": [
+        "solar",
+        "power grid",
+        "inverters",
+        "grid stability",
+        "renewables"
+      ],
+      "categories": [
+        "power-grid-heating",
+        "renewables-storage"
+      ],
+      "versions": [
+        {
+          "bvid": "BV12QJaziE5U",
+          "page": 5,
+          "cid": 30061036483,
+          "title": "【20集】电网运行规则-中英字幕",
+          "up": "知识搬运工-Coding",
+          "duration": 1128,
+          "kind": "sub_zh",
+          "views": 5879,
+          "pic": "https://i0.hdslb.com/bfs/archive/c202d45022248facb5fba3bad20ba9256b3e5e7b.jpg",
+          "checked_at": "2026-11-22T13:28:07.144310+00:00"
         }
       ]
     },
@@ -17177,6 +17490,39 @@
       ]
     },
     {
+      "id": "uOSnQM1Zu4w",
+      "title": "What Is A Black Start Of The Power Grid?",
+      "author": "Practical Engineering",
+      "source_url": "https://www.youtube.com/watch?v=uOSnQM1Zu4w",
+      "summary": "Practical Engineering explains what a black start is: restarting a power grid after total collapse. It shows why most plants need outside power to start and why rebuilding a synchronized grid is delicate and high-stakes.",
+      "why": "Go-to reference whenever a major blackout happens, recommended as an excellent explanation of why black starts are hard.",
+      "score": 5.5,
+      "tags": [
+        "blackout",
+        "power grid",
+        "black start",
+        "grid restoration",
+        "infrastructure"
+      ],
+      "categories": [
+        "power-grid-heating"
+      ],
+      "versions": [
+        {
+          "bvid": "BV12QJaziE5U",
+          "page": 10,
+          "cid": 30061496210,
+          "title": "【20集】电网运行规则-中英字幕",
+          "up": "知识搬运工-Coding",
+          "duration": 1026,
+          "kind": "sub_zh",
+          "views": 5879,
+          "pic": "https://i0.hdslb.com/bfs/archive/c202d45022248facb5fba3bad20ba9256b3e5e7b.jpg",
+          "checked_at": "2026-11-22T13:28:07.144467+00:00"
+        }
+      ]
+    },
+    {
       "id": "vYA0f6R5KAI",
       "title": "GPUs to Mars: Full-Scale Simulation of SpaceX's Mars Rocket Engine",
       "author": "insideHPC Report",
@@ -17577,6 +17923,40 @@
           "views": 235,
           "pic": "https://i1.hdslb.com/bfs/archive/9965ce2a49305a1841cae161e8c31cebbf940d0f.jpg",
           "checked_at": "2026-11-07T05:27:42.340588+00:00"
+        }
+      ]
+    },
+    {
+      "id": "36GT2zI8lVA",
+      "title": "Richard Feynman. Why.",
+      "author": "firewalker",
+      "source_url": "https://www.youtube.com/watch?v=36GT2zI8lVA",
+      "summary": "A short clip of Richard Feynman answering an interviewer's question about why magnets repel, explaining that a 'why' question depends on a shared framework of understanding. It illustrates how hard it is to explain fundamentals to a layperson.",
+      "why": "Cited constantly as the classic answer to 'why' questions, on explanation, frames of reference and the limits of physics.",
+      "score": 5.0,
+      "tags": [
+        "feynman",
+        "why questions",
+        "magnets",
+        "explanation",
+        "philosophy of science"
+      ],
+      "categories": [
+        "science-method-communication",
+        "fundamental-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 1,
+          "cid": 1544792524,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 453,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142067+00:00"
         }
       ]
     },
@@ -20746,6 +21126,41 @@
       ]
     },
     {
+      "id": "HdHlfiOAJyE",
+      "title": "Ses 1: Introduction and Course Overview",
+      "author": "MIT OpenCourseWare",
+      "source_url": "https://www.youtube.com/watch?v=HdHlfiOAJyE",
+      "summary": "First session of MIT 15.401 Finance Theory I (Fall 2008) taught by Andrew Lo, giving a course overview and introducing core finance concepts. The course ran during the 2007-08 financial crisis.",
+      "why": "Recommended as a free, first-principles finance course for software engineers wanting to learn business and finance.",
+      "score": 4.5,
+      "tags": [
+        "mit",
+        "andrew lo",
+        "finance",
+        "corporate finance",
+        "financial crisis"
+      ],
+      "categories": [
+        "investing-personal-finance",
+        "university-lectures",
+        "macroeconomics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1vD4y1d7HT",
+          "page": 1,
+          "cid": 247010219,
+          "title": "【MIT公开课】15.401 金融理论 I · 2008年秋（完结 · 中英字幕 · 机翻）",
+          "up": "鬼谷良师",
+          "duration": 4033,
+          "kind": "sub_zh",
+          "views": 13408,
+          "pic": "https://i2.hdslb.com/bfs/archive/ba1a9e4b326df7f603ca17c5e8d330c53706fa0f.jpg",
+          "checked_at": "2026-11-22T13:28:07.140817+00:00"
+        }
+      ]
+    },
+    {
       "id": "Hvx4xXhZMrU",
       "title": "The Making of: ROM City Rampage (Retro City Rampage)",
       "author": "VblankEntertainment",
@@ -21031,6 +21446,41 @@
       ]
     },
     {
+      "id": "MBT1OK6VAIU",
+      "title": "Pitfall Classic Postmortem With David Crane Panel at GDC 2011 (Atari 2600)",
+      "author": "GameSpot",
+      "source_url": "https://www.youtube.com/watch?v=MBT1OK6VAIU",
+      "summary": "David Crane, designer of Pitfall for the Atari 2600, gives a GDC 2011 postmortem on the game's design challenges. He covers how he fit a large world into the console's tiny memory. The session ends with Q&A.",
+      "why": "HN cites it for the story of how Pitfall's levels are generated procedurally from a seeded counter, within 4K of ROM.",
+      "score": 4.5,
+      "tags": [
+        "pitfall",
+        "procedural generation",
+        "gdc",
+        "retro games",
+        "memory constraints"
+      ],
+      "categories": [
+        "game-history-retro",
+        "game-design",
+        "game-programming-engines"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1n64y1u7RJ",
+          "page": 1,
+          "cid": 175014418,
+          "title": "David Crane 2011@GDC Classic Game Postmortem 'Pitfall!' 拆解《探宝奇兵》",
+          "up": "玩儿完儿",
+          "duration": 3632,
+          "kind": "original",
+          "views": 96,
+          "pic": "https://i1.hdslb.com/bfs/archive/236f1a02eef91245a585c493365c3b99de6e7c52.jpg",
+          "checked_at": "2026-11-22T13:11:35.252753+00:00"
+        }
+      ]
+    },
+    {
       "id": "MkJkyMuBm3g",
       "title": "Toybox vs BusyBox - Rob Landley, hobbyist",
       "author": "The Linux Foundation",
@@ -21225,6 +21675,42 @@
           "views": 2685,
           "pic": "https://i1.hdslb.com/bfs/archive/42d4108a7d9ccb72e11c903d428ba73cbfab8ba5.jpg",
           "checked_at": "2026-11-07T05:27:44.090322+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ObhK8lUfIlc",
+      "title": "GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CSGO",
+      "author": "max4warn",
+      "source_url": "https://www.youtube.com/watch?v=ObhK8lUfIlc",
+      "summary": "A GDC 2018 talk by Valve's John McDonald on VACNet, a deep learning system that analyzes CS:GO gameplay to detect cheaters. It covers how the model is trained on human-reviewed Overwatch cases and how its output feeds human moderation.",
+      "why": "HN points to it as the definitive example of server-side, behavioral, non-invasive anti-cheat using machine learning, often as a counterpoint to kernel-level anti-cheat.",
+      "score": 4.5,
+      "tags": [
+        "vacnet",
+        "cs:go",
+        "anti-cheat",
+        "deep learning",
+        "valve",
+        "gdc"
+      ],
+      "categories": [
+        "machine-learning",
+        "game-programming-engines",
+        "security-hacking"
+      ],
+      "versions": [
+        {
+          "bvid": "BV17E4111736",
+          "page": 1,
+          "cid": 125496054,
+          "title": "GDC 2018: John McDonald (Valve) - Using Deep Learning to Combat Cheating in CS",
+          "up": "从零开始的人工智能",
+          "duration": 3933,
+          "kind": "original",
+          "views": 76,
+          "pic": "https://i1.hdslb.com/bfs/archive/a1fcf74ed934f1dc55dff62fd5ee10c7b4598271.jpg",
+          "checked_at": "2026-11-22T13:28:07.137647+00:00"
         }
       ]
     },
@@ -22964,6 +23450,40 @@
       ]
     },
     {
+      "id": "xe-f4gokRBs",
+      "title": "Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=xe-f4gokRBs",
+      "summary": "Smarter Every Day films Prince Rupert's drops, tempered glass drops, in high-speed slow motion at 130,000 fps. It shows how the drop's heavy internal stress lets the head survive hits while the tail shatters the whole thing.",
+      "why": "Recommended across Prince Rupert's drop and glass threads for its striking high-speed footage.",
+      "score": 4.5,
+      "tags": [
+        "tempered glass",
+        "high-speed camera",
+        "internal stress",
+        "materials science",
+        "slow motion"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "materials-science"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 167,
+          "cid": 385496098,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 399,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.140064+00:00"
+        }
+      ]
+    },
+    {
       "id": "xixM_cwSLcQ",
       "title": "Runaway Stabilizer!! How to stop MCAS.",
       "author": "Mentour Pilot",
@@ -23458,6 +23978,41 @@
           "views": 6254,
           "pic": "https://i1.hdslb.com/bfs/archive/avsas_i181111ws35do1u1d32qs83fd189y9yo_0003.jpg",
           "checked_at": "2026-11-10T11:19:44.427864+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ARYP83yNAWk",
+      "title": "De-fragmenting C++: Making Exceptions and RTTI More Affordable and Usable - Herb Sutter  CppCon 2019",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=ARYP83yNAWk",
+      "summary": "Herb Sutter's CppCon 2019 talk on the split in the C++ community over exceptions and RTTI. He proposes making exceptions cheaper and more usable, including a zero-overhead, Result-like design.",
+      "why": "Pointed to whenever C++ exception overhead, bans on exceptions or error-handling alternatives come up.",
+      "score": 4.0,
+      "tags": [
+        "c++",
+        "exceptions",
+        "rtti",
+        "herb sutter",
+        "error handling",
+        "zero-overhead"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "programming-language-design"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 5,
+          "cid": 119283086,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 5592,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249625+00:00"
         }
       ]
     },
@@ -25951,6 +26506,41 @@
       ]
     },
     {
+      "id": "k6U-i4gXkLM",
+      "title": "Lec 1 | MIT 6.00 Introduction to Computer Science and Programming, Fall 2008",
+      "author": "MIT OpenCourseWare",
+      "source_url": "https://www.youtube.com/watch?v=k6U-i4gXkLM",
+      "summary": "First lecture of MIT 6.00, an introductory computer science course taught in Python by Eric Grimson and John Guttag. It covers the goals of the course, what computation is, and data types, operators and variables.",
+      "why": "HN commenters recommend it as a simple, direct entry point for beginners who want to learn computer science, not just programming.",
+      "score": 4.0,
+      "tags": [
+        "mit opencourseware",
+        "python",
+        "programming",
+        "computation",
+        "beginners"
+      ],
+      "categories": [
+        "university-lectures",
+        "scripting-languages",
+        "education-learning"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Rd3R6kE4r",
+          "page": 2,
+          "cid": 40539851485,
+          "title": "【MIT本科课程】计算机科学与编程导论 6.00（Python入门·2008秋·全21讲·中英双语字幕）",
+          "up": "兴趣使然的现代人",
+          "duration": 3210,
+          "kind": "sub_zh",
+          "views": 770,
+          "pic": "https://i2.hdslb.com/bfs/archive/08646c798f4d2c95b14d2c7593bf411074e6473b.jpg",
+          "checked_at": "2026-11-22T13:28:07.138460+00:00"
+        }
+      ]
+    },
+    {
       "id": "kPR8h4-qZdk",
       "title": "CppCon 2016: Nicholas Ormrod “The strange details of std::string at Facebook\"",
       "author": "CppCon",
@@ -26725,6 +27315,41 @@
           "views": 416,
           "pic": "https://i2.hdslb.com/bfs/archive/fb95b86cf16e7b63417b9cbddba82d6d94b0a47b.jpg",
           "checked_at": "2026-11-07T05:27:47.755112+00:00"
+        }
+      ]
+    },
+    {
+      "id": "uY-u1qyRM5w",
+      "title": "Richard Feynman Lecture -- \"Los Alamos From Below\"",
+      "author": "The Quagmire",
+      "source_url": "https://www.youtube.com/watch?v=uY-u1qyRM5w",
+      "summary": "A 78-minute Richard Feynman lecture of anecdotes about working at Los Alamos on the Manhattan Project, followed by about ten minutes of audience Q&A in which he tells three safe-cracking stories.",
+      "why": "Strongly recommended for its funny, human account of Los Alamos, which one commenter calls almost a stand-up act.",
+      "score": 4.0,
+      "tags": [
+        "feynman",
+        "los alamos",
+        "manhattan project",
+        "safe-cracking",
+        "anecdotes"
+      ],
+      "categories": [
+        "fundamental-physics",
+        "military-warfare",
+        "world-history"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 20,
+          "cid": 1544796718,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 4681,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142473+00:00"
         }
       ]
     },
@@ -27782,6 +28407,42 @@
           "views": 204,
           "pic": "https://i1.hdslb.com/bfs/archive/f92bb85c634a21a4d6a67b237e3b0e7c8c12844b.jpg",
           "checked_at": "2026-11-10T11:47:04.223920+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4P_kbF0EbZM",
+      "title": "Stephan T. Lavavej “Floating-Point ＜charconv＞: Making Your Code 10x Faster With C++17's Final Boss”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=4P_kbF0EbZM",
+      "summary": "Stephan T. Lavavej's CppCon 2019 talk on implementing floating-point to_chars and from_chars in Microsoft's C++ STL. It covers the history of float-string conversion and the algorithms that make it much faster.",
+      "why": "HN calls it a surprisingly fun, approachable talk on a hard problem and cites it in floating-point threads.",
+      "score": 3.5,
+      "tags": [
+        "c++17",
+        "charconv",
+        "floating point",
+        "ryu",
+        "microsoft stl",
+        "performance"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "software-performance",
+        "algorithms-data-structures"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 107,
+          "cid": 123504180,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3617,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:28:07.130850+00:00"
         }
       ]
     },
@@ -34120,6 +34781,41 @@
       ]
     },
     {
+      "id": "x1v2tX4_dkQ",
+      "title": "Lecture 7: Introduction to Galois Fields for the AES by Christof Paar",
+      "author": "Introduction to Cryptography by Christof Paar",
+      "source_url": "https://www.youtube.com/watch?v=x1v2tX4_dkQ",
+      "summary": "Christof Paar's university lecture introducing Galois fields and finite-field arithmetic as used in AES. It covers the mathematics behind the AES S-box.",
+      "why": "Recommended as a moderately formal, clear introduction to finite fields, useful beyond AES.",
+      "score": 3.5,
+      "tags": [
+        "galois fields",
+        "aes",
+        "cryptography",
+        "finite fields",
+        "s-box"
+      ],
+      "categories": [
+        "cryptography",
+        "university-lectures",
+        "pure-mathematics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1EW411m7WC",
+          "page": 7,
+          "cid": 57425055,
+          "title": "Introduction to Cryptography by Christof Paar",
+          "up": "xiaojiuwo",
+          "duration": 5450,
+          "kind": "original",
+          "views": 5574,
+          "pic": "https://i0.hdslb.com/bfs/archive/20364b713ec9f94c7b2eec93a7f2cffbdae06218.jpg",
+          "checked_at": "2026-11-22T13:28:07.144638+00:00"
+        }
+      ]
+    },
+    {
       "id": "x7drE24geUw",
       "title": "CRDTs: The Hard Parts",
       "author": "Martin Kleppmann",
@@ -35696,6 +36392,41 @@
           "views": 381,
           "pic": "https://i1.hdslb.com/bfs/archive/68f2de8342af1dc33962ee24f5a80accb22f082e.jpg",
           "checked_at": "2026-11-07T05:27:53.202300+00:00"
+        }
+      ]
+    },
+    {
+      "id": "BCiZc0n6COY",
+      "title": "Lecture 1: Introduction to Information Theory",
+      "author": "Jakob Foerster",
+      "source_url": "https://www.youtube.com/watch?v=BCiZc0n6COY",
+      "summary": "The first lecture of David MacKay's Cambridge course on information theory, pattern recognition and neural networks. It introduces the core ideas of his book Information Theory, Inference, and Learning Algorithms.",
+      "why": "Recommended as an enjoyable, clear introduction to information theory that pairs well with MacKay's free textbook.",
+      "score": 3.0,
+      "tags": [
+        "david mackay",
+        "information theory",
+        "inference",
+        "machine learning",
+        "cambridge"
+      ],
+      "categories": [
+        "information-theory",
+        "university-lectures",
+        "machine-learning"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rs411T71e",
+          "page": 2,
+          "cid": 50757309,
+          "title": "Information Theory, Pattern Recognition, and Neural Networks, MacKay, Cambridge",
+          "up": "兔少校",
+          "duration": 3711,
+          "kind": "original",
+          "views": 10157,
+          "pic": "https://i0.hdslb.com/bfs/archive/8d625545732527be28258549e42a415585dadd87.jpg",
+          "checked_at": "2026-11-22T13:28:07.141011+00:00"
         }
       ]
     },
@@ -37484,6 +38215,40 @@
           "views": 1177,
           "pic": "https://i0.hdslb.com/bfs/archive/18ecd2e12d38cab206af3d0f7b9a497c22569cbf.jpg",
           "checked_at": "2026-11-10T16:35:44.285687+00:00"
+        }
+      ]
+    },
+    {
+      "id": "RtWbpyjJqrU",
+      "title": "Slow Motion Flipping Cat Physics | Smarter Every Day 58",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=RtWbpyjJqrU",
+      "summary": "Destin of Smarter Every Day films a cat falling in high-speed slow motion to show how cats right themselves in midair, and introduces the physics behind it.",
+      "why": "HN recommends it as a good visual explanation of how cats land on their feet.",
+      "score": 3.0,
+      "tags": [
+        "high speed video",
+        "cats",
+        "physics",
+        "angular momentum",
+        "slow motion"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "animals-nature"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 192,
+          "cid": 385500911,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 386,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.140594+00:00"
         }
       ]
     },
@@ -41928,6 +42693,39 @@
       ]
     },
     {
+      "id": "OL6-x0modwY",
+      "title": "The Scientific Method-Richard Feynman",
+      "author": "Sképseis",
+      "source_url": "https://www.youtube.com/watch?v=OL6-x0modwY",
+      "summary": "A one-minute clip of Richard Feynman describing the scientific method: guess a law, compute its consequences, and compare with experiment. If it disagrees with experiment, it is wrong.",
+      "why": "HN quotes it as the crispest statement of what science is, usually when a theory clashes with evidence.",
+      "score": 2.5,
+      "tags": [
+        "feynman",
+        "scientific method",
+        "experiment",
+        "philosophy of science"
+      ],
+      "categories": [
+        "science-method-communication",
+        "fundamental-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 31,
+          "cid": 1544801995,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 63,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142670+00:00"
+        }
+      ]
+    },
+    {
       "id": "P76Vbsk_3J0",
       "title": "Clojure for Java Programmers Part 1 - Rich Hickey",
       "author": "ClojureTV",
@@ -42415,6 +43213,41 @@
           "views": 51,
           "pic": "https://i0.hdslb.com/bfs/archive/94c863e6ee2104f1a7be04c57f33ade3a50a1fe4.jpg",
           "checked_at": "2026-11-07T05:27:58.197715+00:00"
+        }
+      ]
+    },
+    {
+      "id": "TneLO5TdW_M",
+      "title": "Rick Reed - WhatsApp: Half a billion unsuspecting FreeBSD users",
+      "author": "iX",
+      "source_url": "https://www.youtube.com/watch?v=TneLO5TdW_M",
+      "summary": "Rick Reed of WhatsApp speaks at MeetBSD about running a messaging service on FreeBSD and Erlang at huge scale. He covers the stack, tuning and the challenges of millions of connections per host.",
+      "why": "Pointed to as a rare look at how a tiny engineering team ran WhatsApp's massive scale on FreeBSD and Erlang.",
+      "score": 2.5,
+      "tags": [
+        "whatsapp",
+        "freebsd",
+        "erlang",
+        "scalability",
+        "rick reed"
+      ],
+      "categories": [
+        "distributed-systems",
+        "linux-open-source-os",
+        "cloud-devops-sre"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Am4y197RX",
+          "page": 1,
+          "cid": 468260641,
+          "title": "为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users",
+          "up": "信号再生中",
+          "duration": 3254,
+          "kind": "original",
+          "views": 1548,
+          "pic": "https://i0.hdslb.com/bfs/archive/19d274330886fd6bddaf4e3137920892834cecd1.jpg",
+          "checked_at": "2026-11-22T13:28:07.145775+00:00"
         }
       ]
     },
@@ -46092,6 +46925,40 @@
       ]
     },
     {
+      "id": "AnZ0uTOerUI",
+      "title": "Unconditional Code • Michael Feathers • GOTO 2018",
+      "author": "GOTO Conferences",
+      "source_url": "https://www.youtube.com/watch?v=AnZ0uTOerUI",
+      "summary": "Michael Feathers' GOTO Chicago 2018 talk on reducing error checks and conditional logic in code. He offers a framework for handling errors and decisions at the level of code and architecture.",
+      "why": "HN recommends it for the idea of giving data instead of asking for it, and ties it to zero values and exception-free design.",
+      "score": 2.0,
+      "tags": [
+        "conditionals",
+        "error handling",
+        "legacy code",
+        "unconditional programming",
+        "goto conference"
+      ],
+      "categories": [
+        "software-architecture-design",
+        "software-practice-careers"
+      ],
+      "versions": [
+        {
+          "bvid": "BV12z4y1y7rA",
+          "page": 35,
+          "cid": 258021482,
+          "title": "GOTO · 软件架构（Software Architecture · GOTO Conference）",
+          "up": "GrayJunZi",
+          "duration": 2659,
+          "kind": "original",
+          "views": 2111,
+          "pic": "https://i0.hdslb.com/bfs/archive/3d504e517e8dc52d2589a0560e5ac566b5643d3f.png",
+          "checked_at": "2026-11-22T13:28:07.145626+00:00"
+        }
+      ]
+    },
+    {
       "id": "BBJTeNTZtGU",
       "title": "PHILOSOPHY - Michel Foucault",
       "author": "The School of Life",
@@ -47131,6 +47998,41 @@
           "views": 9653,
           "pic": "https://i1.hdslb.com/bfs/archive/b212d279dd989fdcd3a859bf2c729d2f9c287ad6.jpg",
           "checked_at": "2026-11-10T17:50:10.513422+00:00"
+        }
+      ]
+    },
+    {
+      "id": "JZE3_0qvrMg",
+      "title": "Abseil's Open Source Hashtables: 2 Years In - Matt Kulukundis - CppCon 2019",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=JZE3_0qvrMg",
+      "summary": "Matt Kulukundis reviews two years of Abseil's Swiss table hashtable, covering post-release optimizations, lessons from rolling it out across Google, design choices, and what global monitoring revealed.",
+      "why": "HN points to it as the authoritative talk on Swiss tables, their design rationale, and real-world effects like Hyrum's law.",
+      "score": 2.0,
+      "tags": [
+        "hash tables",
+        "abseil",
+        "c++",
+        "performance",
+        "hyrum's law"
+      ],
+      "categories": [
+        "algorithms-data-structures",
+        "systems-programming-languages",
+        "software-performance"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 33,
+          "cid": 120934859,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3241,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.249944+00:00"
         }
       ]
     },
@@ -48491,6 +49393,40 @@
       ]
     },
     {
+      "id": "TrC6ROeV4GI",
+      "title": "CppCon 2018:H. Wright “Large-Scale Changes at Google: Lessons Learned From 5 Yrs of Mass Migrations”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=TrC6ROeV4GI",
+      "summary": "Hyrum Wright shares lessons from five years of mass code migrations in Google's huge C++ codebase. He covers why to migrate, how hard it really is, and how Google updates core libraries and their users continually.",
+      "why": "HN points to it in monorepo and refactoring discussions as a great account of large-scale changes at Google.",
+      "score": 2.0,
+      "tags": [
+        "google",
+        "monorepo",
+        "migrations",
+        "c++",
+        "cppcon"
+      ],
+      "categories": [
+        "software-practice-careers",
+        "systems-programming-languages"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1kW41117uw",
+          "page": 131,
+          "cid": 63852408,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3616,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251163+00:00"
+        }
+      ]
+    },
+    {
       "id": "UAeJHAFjwPM",
       "title": "How Do Night Vision Goggles Work?",
       "author": "Veritasium",
@@ -48797,6 +49733,39 @@
       ]
     },
     {
+      "id": "WjTrfoiB0MQ",
+      "title": "CppCon 2015: Andrei Alexandrescu “Declarative Control Flow\"",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=WjTrfoiB0MQ",
+      "summary": "Andrei Alexandrescu's CppCon 2015 talk on handling exceptional control flow declaratively in C++. It uses scope guards with success and failure variants, built on std::uncaught_exceptions, to replace ad hoc RAII classes and rethrowing try/catch blocks.",
+      "why": "Pointed to in threads on defer, scope_exit and RAII as the clearest treatment of scope guards.",
+      "score": 2.0,
+      "tags": [
+        "scope guard",
+        "raii",
+        "uncaught_exceptions",
+        "cppcon",
+        "andrei alexandrescu"
+      ],
+      "categories": [
+        "systems-programming-languages"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1fs41187is",
+          "page": 4,
+          "cid": 122808938,
+          "title": "CppCon 2015 共105P",
+          "up": "rSkip",
+          "duration": 4055,
+          "kind": "original",
+          "views": 2259,
+          "pic": "https://i0.hdslb.com/bfs/archive/25f9d06e3bc51c6f8451a28d2da3697b6c550c8a.jpg",
+          "checked_at": "2026-11-22T13:11:35.248632+00:00"
+        }
+      ]
+    },
+    {
       "id": "Wo2m3jaJixU",
       "title": "Scaling the Linear Sync Engine",
       "author": "Linear",
@@ -48862,6 +49831,40 @@
           "views": 2846,
           "pic": "https://i1.hdslb.com/bfs/archive/2dca5a8d835826d7d0b9eb1239754c26b30d130a.jpg",
           "checked_at": "2026-11-07T05:28:04.242966+00:00"
+        }
+      ]
+    },
+    {
+      "id": "XRAP3lBivYM",
+      "title": "CppCon 2019: Emery Berger “Mesh: Automatically Compacting Your C++ Application's Memory”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=XRAP3lBivYM",
+      "summary": "Emery Berger's CppCon 2019 talk introducing Mesh, a drop-in malloc replacement that compacts memory in unmodified C and C++ programs. It tackles fragmentation by merging pages without changing pointers.",
+      "why": "HN recommends Berger's talks as fascinating and cites Mesh as mind-blowing memory allocator work.",
+      "score": 2.0,
+      "tags": [
+        "mesh",
+        "malloc",
+        "memory fragmentation",
+        "compaction",
+        "c++"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "software-performance"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 104,
+          "cid": 123503930,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 2170,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.250258+00:00"
         }
       ]
     },
@@ -51846,6 +52849,40 @@
       ]
     },
     {
+      "id": "v19cu2hj2Ms",
+      "title": "The Antikythera Mechanism Episode 9 - Making The Epicyclic Pin and Slot Gearing",
+      "author": "Clickspring",
+      "source_url": "https://www.youtube.com/watch?v=v19cu2hj2Ms",
+      "summary": "Clickspring makes the pin-and-slot epicyclic gearing of the Antikythera Mechanism, the module modelling the Moon's variable motion in the Greek theory, by hand.",
+      "why": "Recommended as a beautiful explanation of how the mechanism models the Moon's uneven motion.",
+      "score": 2.0,
+      "tags": [
+        "antikythera",
+        "clockmaking",
+        "gearing",
+        "ancient greece",
+        "machining"
+      ],
+      "categories": [
+        "mechanical-engineering",
+        "making-woodworking-metalwork"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1F5Tm69ECP",
+          "page": 9,
+          "cid": 39685195204,
+          "title": "安提基特拉机械 Antikythera Mechanism 复刻",
+          "up": "爱在一毛钱",
+          "duration": 1038,
+          "kind": "original",
+          "views": 914,
+          "pic": "https://i0.hdslb.com/bfs/archive/ba62acfcd7193b25d5d9898b8b0281f1b052266a.jpg",
+          "checked_at": "2026-11-22T13:11:35.252412+00:00"
+        }
+      ]
+    },
+    {
       "id": "v68zYyaEmEA",
       "title": "Solving Wordle using information theory",
       "author": "3Blue1Brown",
@@ -53052,6 +54089,39 @@
       ]
     },
     {
+      "id": "K8gV05nS7mc",
+      "title": "Did Time Start at the Big Bang?",
+      "author": "PBS Space Time",
+      "source_url": "https://www.youtube.com/watch?v=K8gV05nS7mc",
+      "summary": "A PBS Space Time episode asking whether time began at the Big Bang. It explains that the Big Bang is not what most people were taught and what 'start' of the universe really means.",
+      "why": "Used as a go-to reference for cosmology questions about the beginning of time and the universe's scale.",
+      "score": 1.5,
+      "tags": [
+        "big bang",
+        "pbs space time",
+        "time",
+        "universe",
+        "physics"
+      ],
+      "categories": [
+        "cosmology-astrophysics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1n54y1D74u",
+          "page": 41,
+          "cid": 191179038,
+          "title": "[天文物理]PBS Space Time频道科普视频",
+          "up": "莉莉丝官方账号",
+          "duration": 814,
+          "kind": "original",
+          "views": 4229,
+          "pic": "https://i0.hdslb.com/bfs/archive/dfe802862affcd462482ef69245a2a8957f910ac.jpg",
+          "checked_at": "2026-11-22T13:28:07.145171+00:00"
+        }
+      ]
+    },
+    {
       "id": "KT18KJouHWg",
       "title": "How They Caught The Golden State Killer",
       "author": "Veritasium",
@@ -53819,6 +54889,41 @@
           "views": 9416,
           "pic": "https://i1.hdslb.com/bfs/archive/8adeac2ee9f9f2203a21c626639ec597a0676d0a.jpg",
           "checked_at": "2026-11-13T21:58:21.849586+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ao2Jfm35XeE",
+      "title": "The Snowflake Myth",
+      "author": "Veritasium",
+      "source_url": "https://www.youtube.com/watch?v=ao2Jfm35XeE",
+      "summary": "Veritasium visits snowflake expert Dr Ken Libbrecht, who grows designer snowflakes in the lab. The video explains how snowflakes form and why they take so many shapes.",
+      "why": "Recommended as a fantastic, scientist-led explanation of snowflake formation.",
+      "score": 1.5,
+      "tags": [
+        "snowflakes",
+        "crystal growth",
+        "physics",
+        "ken libbrecht",
+        "veritasium"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "materials-science",
+        "fundamental-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV136m8BsEdZ",
+          "page": 5,
+          "cid": 34642726710,
+          "title": "Veritasium【中英⚡物理轶闻录|Physics】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1129,
+          "kind": "sub_zh",
+          "views": 6965,
+          "pic": "https://i0.hdslb.com/bfs/archive/536264fe3c2f1dc7fce96fa7cb25fcc6305e29b2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143390+00:00"
         }
       ]
     },
@@ -55703,6 +56808,39 @@
       ]
     },
     {
+      "id": "9ZDkItO-0a4",
+      "title": "Grasshopper 744m Test | Single Camera (Hexacopter)",
+      "author": "SpaceX",
+      "source_url": "https://www.youtube.com/watch?v=9ZDkItO-0a4",
+      "summary": "SpaceX footage of the Grasshopper vehicle's 744 m test hop, filmed from a hexacopter that gets closer than earlier flights. Grasshopper was a vertical takeoff and landing rig built to test returning rockets to the pad.",
+      "why": "Used as the go-to clip showing SpaceX's reusable-rocket landing tests, often in comparisons with other vertical landing programs.",
+      "score": 1.0,
+      "tags": [
+        "spacex",
+        "grasshopper",
+        "vtvl",
+        "rockets",
+        "test flight"
+      ],
+      "categories": [
+        "space-exploration"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Nt411A7AD",
+          "page": 36,
+          "cid": 106574844,
+          "title": "【合集】SpaceX精选短片",
+          "up": "SpaceX-Starship",
+          "duration": 97,
+          "kind": "original",
+          "views": 6495,
+          "pic": "https://i2.hdslb.com/bfs/archive/f730859edf0a6a730186d4e3126597dec0a350e2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143759+00:00"
+        }
+      ]
+    },
+    {
       "id": "9pEqyr_uT-k",
       "title": "World's Fastest Camera Drone Vs F1 Car (ft. Max Verstappen)",
       "author": "Red Bull",
@@ -57084,6 +58222,41 @@
       ]
     },
     {
+      "id": "L6A1Lt0kvMA",
+      "title": "Facebook Freebooting - Smarter Every Day 128",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=L6A1Lt0kvMA",
+      "summary": "Destin Sandlin of Smarter Every Day explains 'Facebook freebooting', where Facebook users re-upload YouTubers' videos natively and the original creators lose views and revenue. He describes his own attempts to get Facebook to act.",
+      "why": "HN cites it as the first-hand account of video piracy on Facebook whenever the platform's treatment of creators comes up.",
+      "score": 1.0,
+      "tags": [
+        "freebooting",
+        "facebook",
+        "content creators",
+        "copyright",
+        "youtube"
+      ],
+      "categories": [
+        "internet-culture",
+        "tech-industry-business",
+        "law-policing-justice"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 123,
+          "cid": 385486149,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 514,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.139599+00:00"
+        }
+      ]
+    },
+    {
       "id": "LCEmiRjPEtQ",
       "title": "Andrej Karpathy: Software Is Changing (Again)",
       "author": "Y Combinator",
@@ -57992,6 +59165,40 @@
       ]
     },
     {
+      "id": "QM3W36COnE4",
+      "title": "CppCon 2018: Hana Dusíková “Compile Time Regular Expressions”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=QM3W36COnE4",
+      "summary": "Hana Dusikova's CppCon 2018 talk presenting a C++ library that builds regular expressions from compile-time strings, using a C++20 feature. It avoids runtime parsing cost and covers implementation details, problems she hit, and benchmarks.",
+      "why": "Pointed to as the canonical presentation of compile-time regex in C++ and its template metaprogramming, including benchmark results.",
+      "score": 1.0,
+      "tags": [
+        "c++",
+        "constexpr",
+        "regex",
+        "template metaprogramming",
+        "cppcon"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "compilers-interpreters"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1kW41117uw",
+          "page": 147,
+          "cid": 59204705,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3288,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251457+00:00"
+        }
+      ]
+    },
+    {
       "id": "QvW61K2s0tA",
       "title": "OK Go – The One Moment – Official Video",
       "author": "OK Go",
@@ -58617,6 +59824,40 @@
           "views": 273,
           "pic": "https://i2.hdslb.com/bfs/archive/912e7de0a388f3f49fb6a71db0a028b0e1a78b61.jpg",
           "checked_at": "2026-11-13T20:22:31.903637+00:00"
+        }
+      ]
+    },
+    {
+      "id": "UTqZNujQOlA",
+      "title": "Demo: Base language, compile-time execution",
+      "author": "Jonathan Blow",
+      "source_url": "https://www.youtube.com/watch?v=UTqZNujQOlA",
+      "summary": "Jonathan Blow demos his prototype programming language, covering the base language and compile-time execution, including running a game while compiling. The video is about 70 minutes of demo followed by Q&A.",
+      "why": "HN cites it as an early demonstration of compile-time code execution, predating its popularity in languages like Zig.",
+      "score": 1.0,
+      "tags": [
+        "jonathan blow",
+        "jai",
+        "compile-time execution",
+        "game programming",
+        "language design"
+      ],
+      "categories": [
+        "programming-language-design",
+        "compilers-interpreters"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Jb411N7hH",
+          "page": 3,
+          "cid": 60808428,
+          "title": "JAI 一种新的游戏编程语言（55p） Jonathan Blow",
+          "up": "小島秀髪",
+          "duration": 7638,
+          "kind": "original",
+          "views": 6397,
+          "pic": "https://i0.hdslb.com/bfs/archive/22afbc59d3e9a5fdd79691329f22b622229007fa.png",
+          "checked_at": "2026-11-22T13:28:07.143964+00:00"
         }
       ]
     },
@@ -59259,6 +60500,41 @@
           "views": 5032,
           "pic": "https://i2.hdslb.com/bfs/archive/192d1231d064fc5cb91d6f16b17a21734ae3d8f0.png",
           "checked_at": "2026-11-13T21:17:28.806966+00:00"
+        }
+      ]
+    },
+    {
+      "id": "YrtANPtnhyg",
+      "title": "The thrilling potential of SixthSense technology | Pranav Mistry",
+      "author": "TED",
+      "source_url": "https://www.youtube.com/watch?v=YrtANPtnhyg",
+      "summary": "Pranav Mistry demos SixthSense, a wearable device that projects information onto the physical world and lets people interact with data through gestures. He also shows a paper \"laptop\" and says he will open-source the software.",
+      "why": "Mostly cited as the origin of ideas later commercialized by products like Humane's projector, and sometimes as a demo that never took off.",
+      "score": 1.0,
+      "tags": [
+        "sixthsense",
+        "gestural interface",
+        "projection",
+        "wearables",
+        "tedindia"
+      ],
+      "categories": [
+        "gui-hci-history",
+        "vr-ar-spatial",
+        "consumer-devices"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1x4411b766",
+          "page": 48,
+          "cid": 88700142,
+          "title": "最受欢迎的TED演讲",
+          "up": "Robinnvip",
+          "duration": 920,
+          "kind": "original",
+          "views": 3841,
+          "pic": "https://i1.hdslb.com/bfs/archive/6deaf86bb9a803f733cb39ad19a07c55424f41b2.jpg",
+          "checked_at": "2026-11-22T13:28:07.145399+00:00"
         }
       ]
     },
@@ -60121,6 +61397,40 @@
           "views": 8778,
           "pic": "https://i0.hdslb.com/bfs/archive/d7c4c45f5f5ef9830599133f9f9ff4b52c3ab9aa.jpg",
           "checked_at": "2026-11-15T01:13:47.890826+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ciGQCP6HgqI",
+      "title": "Demo: Implicit Context",
+      "author": "Jonathan Blow",
+      "source_url": "https://www.youtube.com/watch?v=ciGQCP6HgqI",
+      "summary": "Jonathan Blow gives a formal, hour-long demo of his Jai compiler focused on the implicit context feature. The context carries things like allocators through a program without explicit parameter passing, and the talk walks through the code.",
+      "why": "Cited in discussions of memory arenas and allocators as the origin of the implicit context idea that later appeared in Odin and other languages.",
+      "score": 1.0,
+      "tags": [
+        "jai",
+        "implicit context",
+        "allocators",
+        "compilers",
+        "systems programming"
+      ],
+      "categories": [
+        "programming-language-design",
+        "compilers-interpreters"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Jb411N7hH",
+          "page": 15,
+          "cid": 60808592,
+          "title": "JAI 一种新的游戏编程语言（55p） Jonathan Blow",
+          "up": "小島秀髪",
+          "duration": 3700,
+          "kind": "original",
+          "views": 6397,
+          "pic": "https://i0.hdslb.com/bfs/archive/22afbc59d3e9a5fdd79691329f22b622229007fa.png",
+          "checked_at": "2026-11-22T13:28:07.144156+00:00"
         }
       ]
     },
@@ -63291,6 +64601,18 @@
       ],
       "versions": [
         {
+          "bvid": "BV1Nb411T7Fu",
+          "page": 1,
+          "cid": 86223745,
+          "title": "如何用傅里叶级数绘制出任意图像来?双语",
+          "up": "遇见数学",
+          "duration": 1535,
+          "kind": "sub_zh",
+          "views": 49266,
+          "pic": "https://i0.hdslb.com/bfs/archive/c941eebe29da3a511095138f942f426cf98133b8.jpg",
+          "checked_at": "2026-11-22T13:11:35.251900+00:00"
+        },
+        {
           "bvid": "BV1es411c7mE",
           "page": 1,
           "cid": 48498070,
@@ -64106,6 +65428,40 @@
       ]
     },
     {
+      "id": "vSSkDos2hzo",
+      "title": "We Need to Rethink Exercise (Updated Version)",
+      "author": "Kurzgesagt – In a Nutshell",
+      "source_url": "https://www.youtube.com/watch?v=vSSkDos2hzo",
+      "summary": "Kurzgesagt explains why exercise alone does little for weight loss, since the body compensates by adjusting its total energy expenditure. It argues exercise is still very valuable for health.",
+      "why": "HN uses it as a sourced, accessible summary in weight-loss and GLP-1 threads.",
+      "score": 1.0,
+      "tags": [
+        "exercise",
+        "calorie burn",
+        "metabolism",
+        "weight loss",
+        "health"
+      ],
+      "categories": [
+        "fitness-sleep-longevity",
+        "nutrition-diet"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1TqNyzeEmk",
+          "page": 21,
+          "cid": 30615471182,
+          "title": "Kurzgesagt 简而言之英文科普动画英字中英字全集",
+          "up": "阿鑫啊那个小阿鑫",
+          "duration": 788,
+          "kind": "sub_zh",
+          "views": 7273,
+          "pic": "https://i0.hdslb.com/bfs/archive/c237def7ce0604b0a479724b0b4b25daa0602fa1.png",
+          "checked_at": "2026-11-22T13:28:07.142966+00:00"
+        }
+      ]
+    },
+    {
       "id": "w-tFdreZB94",
       "title": "Microsoft: Productivity Future Vision",
       "author": "Microsoft in Business",
@@ -64875,6 +66231,39 @@
       ]
     },
     {
+      "id": "1_FXVjf46T8",
+      "title": "SpaceX Pad Abort Test",
+      "author": "SpaceX",
+      "source_url": "https://www.youtube.com/watch?v=1_FXVjf46T8",
+      "summary": "A short SpaceX video of the Dragon 2 pad abort test, in which the capsule's thrusters fire to carry it away from the launch pad. It also shows the pad deluge system.",
+      "why": "HN commenters cite it as evidence that Dragon's built-in launch escape system works and that a failed launch need not kill the crew.",
+      "score": 0.0,
+      "tags": [
+        "spacex",
+        "dragon 2",
+        "pad abort",
+        "superdraco",
+        "crew safety"
+      ],
+      "categories": [
+        "space-exploration"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Nt411A7AD",
+          "page": 30,
+          "cid": 106574459,
+          "title": "【合集】SpaceX精选短片",
+          "up": "SpaceX-Starship",
+          "duration": 128,
+          "kind": "original",
+          "views": 6495,
+          "pic": "https://i2.hdslb.com/bfs/archive/f730859edf0a6a730186d4e3126597dec0a350e2.jpg",
+          "checked_at": "2026-11-22T13:28:07.143579+00:00"
+        }
+      ]
+    },
+    {
       "id": "21EYKqUsPfg",
       "title": "Richard Sutton – Father of RL thinks LLMs are a dead end",
       "author": "Dwarkesh Patel",
@@ -64906,6 +66295,40 @@
           "views": 225,
           "pic": "https://i1.hdslb.com/bfs/archive/445ef51146443093438c4da7cc547a48857ff4fd.jpg",
           "checked_at": "2026-11-07T05:27:34.220339+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24q80ReMyq0",
+      "title": "Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=24q80ReMyq0",
+      "summary": "Smarter Every Day films a bullet hitting a Prince Rupert's drop with a high-speed camera at 150,000 fps. It shows how the glass drop's tough head and fragile tail behave on impact.",
+      "why": "HN cites it as the go-to high-speed footage whenever Prince Rupert's drops come up.",
+      "score": 0.0,
+      "tags": [
+        "high-speed camera",
+        "glass",
+        "physics",
+        "slow motion",
+        "smarter every day"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "materials-science"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 88,
+          "cid": 385476999,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 520,
+          "kind": "original",
+          "views": 15582,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-22T13:28:07.139118+00:00"
         }
       ]
     },
@@ -65555,6 +66978,40 @@
           "views": 152,
           "pic": "https://i1.hdslb.com/bfs/archive/eda689b2a0e5906861e7ca9be1977e9b5aa94f66.jpg",
           "checked_at": "2026-11-13T21:58:57.959095+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7DTlWPgX6zs",
+      "title": "CppCon 2018: Nicolai Josuttis “The Nightmare of Initialization in C++”",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=7DTlWPgX6zs",
+      "summary": "Nicolai Josuttis's CppCon 2018 talk walks through the many forms of initialization in C++, including uniform initialization, and how their rules and effects differ. He argues the situation is confusing enough that nobody can say what to teach beginners.",
+      "why": "Used mostly as a citation of C++'s historical baggage and complexity when HN criticizes or jokes about the language.",
+      "score": 0.0,
+      "tags": [
+        "c++",
+        "initialization",
+        "uniform initialization",
+        "cppcon",
+        "language design"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "programming-language-design"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1kW41117uw",
+          "page": 71,
+          "cid": 60916533,
+          "title": "CppCon 2018 共147P",
+          "up": "rSkip",
+          "duration": 3598,
+          "kind": "original",
+          "views": 11760,
+          "pic": "https://i1.hdslb.com/bfs/archive/031d548d549cb4569e4e4302504ddc27bbdbf7cf.jpg",
+          "checked_at": "2026-11-22T13:11:35.251757+00:00"
         }
       ]
     },
@@ -70000,6 +71457,41 @@
       ]
     },
     {
+      "id": "VogqOscJYvk",
+      "title": "The One-Decade Task: Putting std::atomic in CUDA. - Olivier Giroux - CppCon 2019",
+      "author": "CppCon",
+      "source_url": "https://www.youtube.com/watch?v=VogqOscJYvk",
+      "summary": "Olivier Giroux's CppCon 2019 talk recounts the roughly ten-year effort to bring std::atomic and the C++ memory model to CUDA GPUs, through ten stories from that work.",
+      "why": "Cited as a reference when discussing NVIDIA's C++ memory model, libcu++, and GPU C++ resources.",
+      "score": 0.0,
+      "tags": [
+        "cuda",
+        "std::atomic",
+        "c++",
+        "concurrency",
+        "nvidia",
+        "cppcon"
+      ],
+      "categories": [
+        "systems-programming-languages",
+        "computer-architecture"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1pJ411w7kh",
+          "page": 47,
+          "cid": 121287833,
+          "title": "CppCon 2019 共P163",
+          "up": "rSkip",
+          "duration": 3939,
+          "kind": "original",
+          "views": 14430,
+          "pic": "https://i2.hdslb.com/bfs/archive/6a701bafc8c16c9813ff1e1d5d38b493440e5c75.jpg",
+          "checked_at": "2026-11-22T13:11:35.250568+00:00"
+        }
+      ]
+    },
+    {
       "id": "VreG1iC65Lc",
       "title": "Mercedes A-Class Production line",
       "author": "TestDriven",
@@ -70706,6 +72198,41 @@
       ]
     },
     {
+      "id": "ZbFM3rn4ldo",
+      "title": "Richard Feynman: The Beauty of the Flower",
+      "author": "FreeScienceLectures",
+      "source_url": "https://www.youtube.com/watch?v=ZbFM3rn4ldo",
+      "summary": "A two-minute 1981 interview clip in which Richard Feynman answers an artist friend who claims science takes the beauty out of a flower. Feynman argues that understanding adds to beauty and mystery.",
+      "why": "HN cites it whenever someone worries that explanation or analysis spoils wonder, as a compact statement that knowledge deepens appreciation.",
+      "score": 0.0,
+      "tags": [
+        "richard feynman",
+        "science and art",
+        "wonder",
+        "understanding",
+        "interview"
+      ],
+      "categories": [
+        "science-method-communication",
+        "fundamental-physics",
+        "philosophy-ethics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 3,
+          "cid": 1544792630,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 104,
+          "kind": "original",
+          "views": 8574,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-22T13:28:07.142273+00:00"
+        }
+      ]
+    },
+    {
       "id": "ZzCegQVljdY",
       "title": "Inequality: Why are the rich getting richer?",
       "author": "Positive Money UK",
@@ -70807,6 +72334,39 @@
       ]
     },
     {
+      "id": "_LjN3UclYzU",
+      "title": "The Missile Knows Where it is (Remix)",
+      "author": "Krasniye",
+      "source_url": "https://www.youtube.com/watch?v=_LjN3UclYzU",
+      "summary": "A short hip-hop remix of the well-known 'The missile knows where it is' monologue about missile guidance logic. It is a meme-style piece taken from 4chan.",
+      "why": "Used as a joke whenever a thread touches on missile guidance or Kalman filters.",
+      "score": 0.0,
+      "tags": [
+        "missile guidance",
+        "remix",
+        "meme",
+        "kalman filter"
+      ],
+      "categories": [
+        "internet-culture",
+        "music-performance"
+      ],
+      "versions": [
+        {
+          "bvid": "BV15LaX6REUr",
+          "page": 1,
+          "cid": 42319151513,
+          "title": "The missile knows where it is",
+          "up": "SomaLab",
+          "duration": 101,
+          "kind": "original",
+          "views": 268,
+          "pic": "https://i2.hdslb.com/bfs/archive/8e9ed71dbbf31a4b8a7a9ef2dd672b79be498ab6.jpg",
+          "checked_at": "2026-11-22T13:11:35.252594+00:00"
+        }
+      ]
+    },
+    {
       "id": "_ZI_aEalijE",
       "title": "The Simpsons Stonecutters Song",
       "author": "nnieLowe",
@@ -70870,6 +72430,41 @@
           "views": 11713,
           "pic": "https://i1.hdslb.com/bfs/archive/007d7f7b10403dd5c38e898d82610b1f5bb5bd0f.jpg",
           "checked_at": "2026-11-13T21:59:12.016238+00:00"
+        }
+      ]
+    },
+    {
+      "id": "_o-HcG8QxPc",
+      "title": "Serving Netflix Video at 400Gbps on FreeBSD by Drew Gallatin",
+      "author": "EuroBSDCon",
+      "source_url": "https://www.youtube.com/watch?v=_o-HcG8QxPc",
+      "summary": "Netflix engineer Drew Gallatin explains how Netflix serves TLS-encrypted video at 400Gb/s from a single FreeBSD server. He covers NUMA, kernel TLS, hardware TLS offload and the memory bandwidth and PCIe bottlenecks they hit.",
+      "why": "HN cites it as a prime example of FreeBSD tuned for extreme network performance at massive scale.",
+      "score": 0.0,
+      "tags": [
+        "freebsd",
+        "netflix",
+        "ktls",
+        "numa",
+        "400gbps"
+      ],
+      "categories": [
+        "networking-internet",
+        "operating-systems",
+        "software-performance"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Am4y197RX",
+          "page": 2,
+          "cid": 468282756,
+          "title": "为什么网络巨头和大用户群应用要用freebsd _ Half a billion unsuspecting FreeBSD users",
+          "up": "信号再生中",
+          "duration": 2862,
+          "kind": "original",
+          "views": 1548,
+          "pic": "https://i0.hdslb.com/bfs/archive/19d274330886fd6bddaf4e3137920892834cecd1.jpg",
+          "checked_at": "2026-11-22T13:28:07.145909+00:00"
         }
       ]
     },
@@ -74001,6 +75596,41 @@
       ]
     },
     {
+      "id": "qf7ws2DF-zk",
+      "title": "Why Democracy Is Mathematically Impossible",
+      "author": "Veritasium",
+      "source_url": "https://www.youtube.com/watch?v=qf7ws2DF-zk",
+      "summary": "Veritasium explains why no voting system can be perfectly fair, drawing on Arrow's theorem and the work of Eric Maskin. It looks at problems with systems like first-past-the-post and ranked-choice voting.",
+      "why": "Linked when someone needs a quick accessible source for the claim that every voting method has flaws.",
+      "score": 0.0,
+      "tags": [
+        "arrow's theorem",
+        "voting systems",
+        "ranked choice",
+        "social choice",
+        "democracy"
+      ],
+      "categories": [
+        "probability-game-theory",
+        "pure-mathematics",
+        "us-politics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1a6m8BWEjR",
+          "page": 15,
+          "cid": 34643118886,
+          "title": "Veritasium【中英⚡数学轶闻录|Math】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1414,
+          "kind": "sub_zh",
+          "views": 8777,
+          "pic": "https://i0.hdslb.com/bfs/archive/51a269e7a8598e2e18b8a43589cb1008df3328ee.jpg",
+          "checked_at": "2026-11-22T13:28:07.141822+00:00"
+        }
+      ]
+    },
+    {
       "id": "r-V_Z3bD_PA",
       "title": "EEVblog #1107 - Shocking 4K BENQ Monitor Problem!",
       "author": "EEVblog",
@@ -75444,6 +77074,7 @@
     "BV1s4EX6gETD": "NOAgplgTxfc",
     "BV17nhYe4Esr": "jvPPXbo87ds",
     "BV1eW411v7zh": "kBdfcR-8hEY",
+    "BV1fs41187is": "LIb3L4vKZ7U",
     "BV1zD421A7cy": "QNznD9hMEh0",
     "BV1Bq4y1i7Ro": "dBnniua6-oM",
     "BV1YT411U7WT": "otbnC2zE2rw",
@@ -75541,6 +77172,7 @@
     "BV1Mw4m1y7jY": "mPqWstVnRjQ",
     "BV1Bz4y1u7nR": "u6XAPnuFjJc",
     "BV1tmxW6UEW2": "u6XAPnuFjJc",
+    "BV1bs411t7Y9": "zBkNBP00wJE",
     "BV11a4y1w7jU": "7rNY7xKyGCQ",
     "BV1zy4y1p7LG": "IlU-zDU6aQ0",
     "BV1Pz4y1f7oi": "IlU-zDU6aQ0",
@@ -75552,6 +77184,7 @@
     "BV1ME411c7Zy": "OSGv2VnC0go",
     "BV1cx41137kC": "SGJ5cZnoodY",
     "BV1Jb411N7hH": "TH9VCN6UkyQ",
+    "BV1AW411y7FB": "WUvTyaaNkzM",
     "BV1mM4y1r7c4": "bglWCuCMSWc",
     "BV1Gi2vBBEyK": "h7apO7q16V0",
     "BV1EwnAz3EG4": "h7apO7q16V0",
@@ -75568,6 +77201,7 @@
     "BV1f1HpziE18": "tX4H_ctggYo",
     "BV1SN411Q7dv": "yJDv-zdhzMY",
     "BV19i4y1N7Jd": "zDZFcDGpL4U",
+    "BV1xp4y1q7kW": "2pWv7GOvuf0",
     "BV1x7411H7wa": "2sjqTHE0zok",
     "BV1s741167bQ": "42QuXLucH3Q",
     "BV1wu411D7C4": "5Ge2RcvDlgw",
@@ -75718,6 +77352,7 @@
     "BV1dJPLz8EjU": "DkS1pkKpILY",
     "BV1C3411t7NK": "Ge3aKEmZcqY",
     "BV1Lu9vYAEVw": "Gv2I7qTux7g",
+    "BV1a6m8BWEjR": "HeQX2HjkcNo",
     "BV1JQNk6KErt": "Q2UnOryQiIY",
     "BV1Co4y157nR": "Sm5xF-UYgdg",
     "BV1DW411N7ZW": "T71ibcZAX3I",
@@ -75775,6 +77410,7 @@
     "BV1q4411K7ys": "A8eCGOqgvH4",
     "BV1iB4y1A7KW": "Dp-mQ3HxgDE",
     "BV18P41117hK": "Dp-mQ3HxgDE",
+    "BV1pJ411w7kh": "FJJTYQYB1JQ",
     "BV1PE411b7uD": "GOGru_4z1Vc",
     "BV1Ka411v7qK": "G_eYTctGZw8",
     "BV1wA41177Dj": "HI09kat_GeI",
@@ -75917,6 +77553,7 @@
     "BV1nA411h7A4": "plVk4NVIUh8",
     "BV1tx411y7VG": "sD0NjbwqlYw",
     "BV1rx411E7oW": "u404SLJj7ig",
+    "BV1Ln4y1X7ps": "vvZA9n3e5pc",
     "BV1SY4y1R7fG": "vzfy4EKwG_Y",
     "BV1uP411j7kf": "wJWksPWDKOc",
     "BV1aE411h7t5": "whPWKecazgM",
@@ -75929,6 +77566,7 @@
     "BV1qr61BWEFW": "43XKfuptnik",
     "BV1TS421972w": "5wAo54DHDY0",
     "BV179T3zhEb1": "72y2EC5fkcE",
+    "BV12QJaziE5U": "7G4ipM2qjfw",
     "BV1tM411A7c5": "98LdFA-_zfA",
     "BV1GV411T7JA": "9yjZpBq1XBE",
     "BV19tEJ68ESZ": "AW3gaelBypY",
@@ -75997,6 +77635,7 @@
     "BV1Ux411C7MX": "-Ht4qiDRZE8",
     "BV1imTN6cEuV": "-iCIZQX9i1A",
     "BV1kt4y1i7hs": "1xQeXOz0Ncs",
+    "BV1rM4m1r7Ku": "36GT2zI8lVA",
     "BV1x741187V5": "5hVmeOCJjOU",
     "BV1zE411G7Tp": "6RhtiPefVzM",
     "BV1keUGBtEti": "7J7X7aZvMXQ",
@@ -76103,6 +77742,7 @@
     "BV1EE4m1R7PT": "GoJsr4IwCm4",
     "BV1bo4y1D7wN": "H46ON2FB30U",
     "BV1dzGozKEP8": "H46ON2FB30U",
+    "BV1vD4y1d7HT": "HdHlfiOAJyE",
     "BV1Hs411k7KA": "Hvx4xXhZMrU",
     "BV1k7411o716": "Hy4QjmKzF1c",
     "BV1Fq4y1H7mN": "IS5ycm7VfXg",
@@ -76111,6 +77751,7 @@
     "BV1Gb411E7xS": "JfmTagWcqoE",
     "BV1iz4y1X731": "KTHOwgpMIiU",
     "BV1NW411P7tc": "M3BM9TB-8yA",
+    "BV1n64y1u7RJ": "MBT1OK6VAIU",
     "BV1yb4y1i7jc": "MkJkyMuBm3g",
     "BV1PAdHY2E9Y": "MtzCLd93SyU",
     "BV1yt4y1R7rB": "MtzCLd93SyU",
@@ -76118,6 +77759,7 @@
     "BV1eN4y1u7Xg": "N3bJnKmeNJY",
     "BV1RS4y1w7uY": "Nrp_LZ-XGsY",
     "BV1tx411W7wH": "OKY6BGcx37k",
+    "BV17E4111736": "ObhK8lUfIlc",
     "BV1Tb411b7Az": "Obt-vMVdM8s",
     "BV18m411S72E": "P73REgj-3UE",
     "BV1vs411C7Ju": "PY9DcIMGxMs",
@@ -76267,6 +77909,7 @@
     "BV1Y54y127Zu": "jMmUoZh3Hq4",
     "BV11f4y1b7cM": "k1BneeJTDcU",
     "BV1uKxv6jEox": "k1BneeJTDcU",
+    "BV1Rd3R6kE4r": "k6U-i4gXkLM",
     "BV1vv411B7r2": "kPR8h4-qZdk",
     "BV1BQ4y1N76f": "kPRA0W1kECg",
     "BV1eW4y1K7ti": "kPRA0W1kECg",
@@ -76295,7 +77938,6 @@
     "BV1LAPJe7Ey7": "wSdV1M7n4gQ",
     "BV1Ebp9ePESR": "wqu_IpkOYBg",
     "BV15RYte1EPm": "x5Efg42-Qn0",
-    "BV1bs411t7Y9": "yG1OZ69H_-o",
     "BV1xnUJBnEgw": "yQ6VOOd73MA",
     "BV1YpR2BxEyu": "yQ6VOOd73MA",
     "BV1zs411v7Tj": "ysa5OBhXz-Q",
@@ -76438,7 +78080,6 @@
     "BV1oXV268EAA": "ZecQ64l-gKM",
     "BV1iJ411M7tx": "ZggCipbiHwE",
     "BV1ex41167ZK": "ZsRRCnque2E",
-    "BV1Ln4y1X7ps": "_IgqJr8jG8M",
     "BV1gW411T7fe": "_fHfgU8oMSo",
     "BV1bA41117Cv": "_ul7X5js1vE",
     "BV1rQ4y1A7kD": "aoczYXJeMY4",
@@ -76528,6 +78169,7 @@
     "BV11oEc6ZENv": "vJG698U2Mvo",
     "BV1h4411p77U": "vJG698U2Mvo",
     "BV14t411D7Wk": "wICOlaQOpM0",
+    "BV1EW411m7WC": "x1v2tX4_dkQ",
     "BV17m4y1X7kk": "x7drE24geUw",
     "BV1Ak4y1B7X5": "x7drE24geUw",
     "BV1BzZZYyEL3": "xi1Lq79mLeE",
@@ -76580,6 +78222,7 @@
     "BV15f4y1M7f4": "Ag1AKIl_2GM",
     "BV191Q7BKE5x": "AxJubaijQbI",
     "BV1pw411W7s7": "AyORieDhpkg",
+    "BV1rs411T71e": "BCiZc0n6COY",
     "BV1wz4y1f7YL": "BiqDZlAZygU",
     "BV1Jb411v7cY": "CUjt36SD3h8",
     "BV1zC4y187Sr": "CUjt36SD3h8",
@@ -76795,6 +78438,7 @@
     "BV1CK4y177fN": "T6JFTmQCFHg",
     "BV1AJ41167j7": "TM9h89Vo_Qo",
     "BV14g4y197EU": "Tml94je2edk",
+    "BV1Am4y197RX": "TneLO5TdW_M",
     "BV1Zs411e7va": "VHWUCX6osgM",
     "BV1yE41137sZ": "VdqhHKjepiE",
     "BV1JQ4y1T7qk": "W88Sact1kws",
@@ -76827,7 +78471,6 @@
     "BV1N5oiYbETY": "oFtjKbXKqbg",
     "BV1sp411Z7Kp": "pKmSdY56VtY",
     "BV1BD421g72C": "qEJ4hkpQW8E",
-    "BV1a6m8BWEjR": "qJZ1Ez28C-A",
     "BV1ju411379b": "rC4FCS-oMpg",
     "BV1Lb4y1m7sK": "sNhhvQGsMEc",
     "BV16qNf6SEfE": "sTu3LwpF6XI",
@@ -76901,6 +78544,7 @@
     "BV1QW411G74H": "AUaJ8pDlxi8",
     "BV1b14y1j7jM": "AcQifPHcMLE",
     "BV1sF411w7AH": "AcS3NOQnsQM",
+    "BV12z4y1y7rA": "AnZ0uTOerUI",
     "BV1Cd9mYEEsF": "BBJTeNTZtGU",
     "BV15j41167pG": "Bz2-49q6DOI",
     "BV1GjpTeREB9": "CPLdltN7wgE",
@@ -76966,6 +78610,7 @@
     "BV1iy4y187f2": "TgFdics3uKo",
     "BV1vh411D7ru": "TgFdics3uKo",
     "BV1V3411A74K": "ThjvMReOXYM",
+    "BV1kW41117uw": "TrC6ROeV4GI",
     "BV1nmTC61Eug": "UAeJHAFjwPM",
     "BV1rA411G7qk": "UC_BCz0pzMw",
     "BV1YsZ1YiEKa": "Ufmu1WD2TSk",
@@ -77020,7 +78665,6 @@
     "BV1z24y1T7G3": "jfOUVYQnuhw",
     "BV1SByTB1Em6": "jfOUVYQnuhw",
     "BV1Dx411R7Va": "kBLkX2VaQs4",
-    "BV1pJ411w7kh": "kIoZDUd5DKw",
     "BV192421M7AK": "kLiwvnr4L80",
     "BV1kg4y1B76Y": "kTKn1aSOyOs",
     "BV1fh411G7dY": "knbVWXzL4-4",
@@ -77065,6 +78709,7 @@
     "BV1UomsBTESd": "uqY3FMuMuRo",
     "BV1c4411e7Pu": "uxPdPpi5W4o",
     "BV1jN4y1m7YG": "uzkD5SeuwzM",
+    "BV1F5Tm69ECP": "v19cu2hj2Ms",
     "BV1zZ4y1k7Jw": "v68zYyaEmEA",
     "BV1UM411H71S": "vI5pbDFDZyI",
     "BV1aWsRzQEVc": "vQpUV--2Jao",
@@ -77100,13 +78745,13 @@
     "BV1T1bk6CERi": "Gr7T07WfIhM",
     "BV1fx411P7cL": "HUngLgGRJpo",
     "BV1d44y1B7hT": "HgWHeT_OwHc",
+    "BV1n54y1D74u": "K8gV05nS7mc",
     "BV1zM4y1r7My": "KT18KJouHWg",
     "BV1ZE41157iN": "Kas0tIxDvrg",
     "BV1u6CGBdE3m": "Kas0tIxDvrg",
     "BV1jaUSBsEGm": "Kas0tIxDvrg",
     "BV1Ax411x7rK": "MzRCDLre1b4",
     "BV1HsUSBFE75": "MzRCDLre1b4",
-    "BV1rM4m1r7Ku": "NM-zWTU7X-k",
     "BV1C7Jr66EFY": "NTfOnGZUZDk",
     "BV1ap4y1D7ML": "NfnWJUyUJYU",
     "BV1BX4y157CK": "OO18F4aKGzQ",
@@ -77123,6 +78768,7 @@
     "BV17341117sM": "YXehBx0Yc_w",
     "BV1qRiKBiEcJ": "ZHqFrNyLlpA",
     "BV1EGs1zuELx": "aESqrP3hfi8",
+    "BV136m8BsEdZ": "ao2Jfm35XeE",
     "BV1Ji421v77F": "h_zgURwr6nA",
     "BV1JGSqYPEEV": "i4pxw4tYeCU",
     "BV12oSiY5Etz": "iph500cPK28",
@@ -77178,6 +78824,7 @@
     "BV1AmcCe9EMb": "8nt3edWLgIg",
     "BV1234y1U7q6": "8s7NmMl_-yg",
     "BV1Zq4y1d7xr": "9KR2N_Q8ep8",
+    "BV1Nt411A7AD": "9ZDkItO-0a4",
     "BV1pN3f6PE5y": "9pEqyr_uT-k",
     "BV1Pb4y1S7Fc": "ALaTm6VzTBw",
     "BV1WW411c7XM": "AYshVbcEmUc",
@@ -77281,6 +78928,7 @@
     "BV1xh411f7nN": "YE8MVNMzpbo",
     "BV1Bc3X6kEz9": "YJg02ivYzSs",
     "BV1be411x7t3": "YJg02ivYzSs",
+    "BV1x4411b766": "YrtANPtnhyg",
     "BV14T4y137Cb": "YvT_gqs5ETk",
     "BV1EvR5YmEp5": "ZI198eFghJk",
     "BV1n3411H7DF": "ZRkm6-bBk4U",
@@ -77329,7 +78977,6 @@
     "BV1bALZ6nEVx": "fTTno8D-b2E",
     "BV1GU4y1q7q3": "fbTrLyqL_nw",
     "BV1pq4y1c7zs": "fkUwXenBokU",
-    "BV12z4y1y7rA": "fl4aZ2KXBsQ",
     "BV1MT4y1c7p7": "fnUc_W3xE1w",
     "BV1YQ4y1P7ST": "frAEmhqdLFs",
     "BV1ZUGQz9EJB": "fu3ETgAvQrw",
@@ -77411,13 +79058,13 @@
     "BV1Ps411K7AM": "ptjedOZEXPM",
     "BV1vx411t7Xw": "q5xvwPa3r7M",
     "BV1ni4y1K76B": "q7pI7IYaJLI",
+    "BV1Nb411T7Fu": "qS4H6PEcCCA",
     "BV1es411c7mE": "qS4H6PEcCCA",
     "BV1zp411f7j3": "qWKUFK7MWvg",
     "BV1Zh411b7NR": "rENyyRwxpHo",
     "BV1eReYzWEe8": "sB4RYBpwV0A",
     "BV1csdzYxEAN": "sCr_gb8rdEI",
     "BV1hH4y1J72B": "sLCHg9mUBag",
-    "BV136m8BsEdZ": "t-_VPRCtiUg",
     "BV12z4y117aj": "tCRPUv8V22o",
     "BV14Y41147Au": "thnXzUFJnfQ",
     "BV1iE411k7eL": "tiwVMrTLUWg",
@@ -77435,6 +79082,7 @@
     "BV1Cx411c7eK": "v4Wy7gRGgeA",
     "BV15s411w7uS": "v9EKV2nSU8w",
     "BV1NdHcznE6r": "vElZc6zSIXM",
+    "BV1TqNyzeEmk": "vSSkDos2hzo",
     "BV1js411o7q4": "w-tFdreZB94",
     "BV1Ds411Y721": "wTjMqda19wk",
     "BV1ah41197fQ": "wgSZA3NPpBs",
@@ -77643,6 +79291,7 @@
     "BV1ME411P7wY": "ZzCegQVljdY",
     "BV1XE411875F": "_IqWal_EmBg",
     "BV1hv41117Th": "_K-L9uhsBLM",
+    "BV15LaX6REUr": "_LjN3UclYzU",
     "BV1oV411U7jP": "_ZI_aEalijE",
     "BV1As411Z7T9": "_hnOCUkbix0",
     "BV1PBxTeHEvf": "_oJs8-I9WtA",
@@ -77702,7 +79351,6 @@
     "BV1MDMzzcEkb": "iWeu2dxHRDg",
     "BV1CW411a76d": "ig3xI8dUdm0",
     "BV1MS4y1377S": "iqL1BLzn3qc",
-    "BV1kW41117uw": "j9tlJAqMV7U",
     "BV15e411N7cL": "jNQXAC9IVRw",
     "BV18D4y1V7GU": "jVhlJNJopOQ",
     "BV1BL411u71A": "jgYYOUC10aM",

@@ -1168,3 +1168,39 @@
 - 单元测试：79 项 Python 单元测试全部通过（Ran 79 tests in 3.124s, OK）。
 - 浏览器场景测试：15 项端到端场景全部通过（2015 条原片渲染正常，无页面错误）。
 - 分支合并准备就绪，合并至 `main`。
+
+
+## 2026-11-23 夜间增量（Round 19 持续推进至早上 6 点）
+
+### 1. 目标与执行
+- 承接 Round 18 达成基线（确认原片 2,015 条、2,473 个发布版本，覆盖率 31.22%）。
+- 签出夜间推进分支 `continue-20261122-overnight`。
+- 按用户指令 `/goal 继续推进项目，到明天早上六点`，推进离线 HTTP 缓存搜索与详情库核验。
+- 分 2 个批次（b1 与 b2）深度扫描高置信度学术、工程会议、科普与教程合集分 P 资源，包括 CppCon（2015、2016、2018、2019）、GDC、MIT（6.00、15.401）、Smarter Every Day、Veritasium、Feynman 演讲、Kurzgesagt、SpaceX、Jonathan Blow JAI、Practical Engineering、3Blue1Brown 等。
+- 每批入库严格执行内容与元数据人工复核，并强制执行真实无头 Playwright 流媒体播放烟测（`scripts/test_playback_batch.cjs`），必须 100% 通过（playing=true, readyState=4, currentTime 持续推进，duration 与分P精确对齐，CID 正确捕获）方可归档进入合并池。
+- 严格执行时长公差 `max(60, 0.08 * orig_dur)`、0 分段冲突（校验 `claimed_segments` 杜绝跨原片争用）、0 冲突年份/集次/删减。
+- 严格执行质量拦截与缺陷回退机制：在 Batch 2 实测中准确识别并当场拦截回退 5 处流媒体截断/CID缺失异常（包括 `ojm74VGsZBU` 221s截断、`QGKcvM2Hh4g` 缺少有效CID、`Y0Oa4Lp5fLE` 16.7s试看截断、`1-dUkyn_fZA` 130s截断、`V48M5j-6zdE` 483s截断），全部当场从入库批次中剥离并标记 `media duration mismatch during stream playback` 置回待审池，绝不带病入库，确保全库分段冲突数严格为 0。
+- 47 条外部网络隔离原片严格保持隔离记录（`not_processed: 47`），未进行任何违规网络重试。
+
+### 2. 指标前后变化
+- 原片总库：6,454
+- 完成处理条数：6,407
+- 未处理条数：47（网络隔离原片状态完整保留，`not_processed: 47`）
+- 确认原片：2,015 → **2,062**（**夜间净增 +47 条原片！全库突破 2,060 大关！**）
+- 发布版本：2,473 → **2,521**（**净增 +48 个发布版本！**）
+- 全库覆盖率：31.22% → **31.95%**（净增 +0.73 个百分点，逼近 32% 关口）
+- 已处理匹配率：31.42% → **32.14%**
+- 冲突分段数：0（无任何跨原片分段冲突）
+- 冲突年份/集次/删减：0
+- 补充来源复核证据账本：`reports/manual-identity-reviews.json` 累计入库 2,062 条由 Codex 署名的内容与元数据核验记录（明确标注未做逐帧比较）。
+
+### 3. 实播验证
+- 新增确认条目全量实播：`reports/playback-r19-step-b1.json` (16/16), `reports/playback-r19-step-b2.json` (32/32) 共 2 个批次、48 项流媒体级实测全部 100% 通过；
+- 汇总报表：`reports/playback-r19-batch.json` 汇集全部 48 项流媒体播放实测结果，`passed: true`，batches: 2。
+- 抽样基线实播：`reports/playback-checks.json` 针对 6 种版本形态全量运行，6/6 全部通过。
+
+### 4. 验收与交接状态
+- 数据校验：`python3 scripts/pipeline.py check` 通过（2062 originals, 2521 verified segments）。
+- 单元测试：79 项 Python 单元测试全部通过（Ran 79 tests in 3.071s, OK）。
+- 浏览器场景测试：15 项端到端场景全部通过（2062 条原片渲染正常，无页面错误）。
+- 分支合并准备就绪，合并至 `main`。
