@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-22T13:32:25.061424+00:00",
+  "built_at": "2026-11-27T12:31:40.974566+00:00",
   "stats": {
     "corpus": 6454,
-    "processed": 6407,
-    "confirmed": 2062,
-    "coverage": 0.31949178803842576,
-    "processed_match_rate": 0.32136725456531917
+    "processed": 6410,
+    "confirmed": 2086,
+    "coverage": 0.3232104121475054,
+    "processed_match_rate": 0.3249609984399376
   },
   "areas": [
     {
@@ -6948,6 +6948,41 @@
           "views": 289,
           "pic": "https://i2.hdslb.com/bfs/archive/7238efe0b79551fba416401a39443d5951bb6e0a.jpg",
           "checked_at": "2026-11-07T05:27:36.320377+00:00"
+        }
+      ]
+    },
+    {
+      "id": "hB6eY73sLV0",
+      "title": "SNES Code Injection -- Flappy Bird in SMW",
+      "author": "SethBling",
+      "source_url": "https://www.youtube.com/watch?v=hB6eY73sLV0",
+      "summary": "SethBling uses Super Mario World glitches to inject and run Flappy Bird code on an unmodified SNES, entering it purely with controller inputs. It was the first time a human completed this kind of exploit by hand.",
+      "why": "Constantly cited as the canonical example of arbitrary code execution through gameplay and of deep system knowledge among speedrunners.",
+      "score": 9.5,
+      "tags": [
+        "super mario world",
+        "code injection",
+        "flappy bird",
+        "speedrunning",
+        "snes",
+        "tas"
+      ],
+      "categories": [
+        "speedrunning-glitches",
+        "game-history-retro"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Ks411z7KS",
+          "page": 1,
+          "cid": 6834327,
+          "title": "【字幕】（SNES代码注入计划）在超级马里奥世界里玩Flappy Bird",
+          "up": "esterTion",
+          "duration": 390,
+          "kind": "original",
+          "views": 6217,
+          "pic": "https://i2.hdslb.com/bfs/archive/17b8ab1334befca3eb396190d7e56e80a8d16445.jpg",
+          "checked_at": "2026-11-27T11:59:08.457462+00:00"
         }
       ]
     },
@@ -17038,6 +17073,41 @@
       ]
     },
     {
+      "id": "kUfF2MTnqAw",
+      "title": "Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Smarter Every Day 157",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=kUfF2MTnqAw",
+      "summary": "Destin Sandlin of Smarter Every Day undergoes hypoxia training and experiences his own impaired thinking as oxygen is withdrawn. The video shows how quickly and unnoticeably oxygen deprivation degrades judgment, illustrating why you put your own mask on first.",
+      "why": "It is the go-to demonstration of how hypoxia silently disables decision making, cited in threads on altitude, flying, diving, CO2 and breathwork.",
+      "score": 5.5,
+      "tags": [
+        "hypoxia",
+        "aviation safety",
+        "oxygen deprivation",
+        "cognition",
+        "smarter every day"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "aviation",
+        "neuroscience-brain"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 95,
+          "cid": 385478244,
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 618,
+          "kind": "original",
+          "views": 15618,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-27T12:12:09.229635+00:00"
+        }
+      ]
+    },
+    {
       "id": "lnnsDi7Sxq0",
       "title": "Classic Game Postmortem: Ultima Online",
       "author": "GDC Festival of Gaming",
@@ -25024,6 +25094,40 @@
       ]
     },
     {
+      "id": "OQ5jsbhAv_M",
+      "title": "Lecture 19: Dynamic Programming I: Fibonacci, Shortest Paths",
+      "author": "MIT OpenCourseWare",
+      "source_url": "https://www.youtube.com/watch?v=OQ5jsbhAv_M",
+      "summary": "Erik Demaine's MIT 6.006 lecture introducing dynamic programming through Fibonacci numbers and shortest paths. It covers memoization, subproblems and optimal substructure.",
+      "why": "Recommended as a clear introduction to dynamic programming from a well-regarded instructor.",
+      "score": 4.0,
+      "tags": [
+        "algorithms",
+        "memoization",
+        "shortest paths",
+        "mit ocw",
+        "erik demaine"
+      ],
+      "categories": [
+        "algorithms-data-structures",
+        "university-lectures"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rC4h6tEC1",
+          "page": 19,
+          "cid": 43356259008,
+          "title": "MIT 6.006 Introduction to Algorithms [算法导论], Fall 2011",
+          "up": "syxxzzr",
+          "duration": 3107,
+          "kind": "original",
+          "views": 65,
+          "pic": "https://i2.hdslb.com/bfs/archive/8e9369afae4c95a962213ab6d229284588a6ee64.jpg",
+          "checked_at": "2026-11-27T12:12:44.786685+00:00"
+        }
+      ]
+    },
+    {
       "id": "Oo0jm1PPRuo",
       "title": "How We're Redefining the kg",
       "author": "Veritasium",
@@ -25475,6 +25579,39 @@
           "views": 31271,
           "pic": "https://i0.hdslb.com/bfs/archive/cad3cf97133b1a7e01131997dc21c98957fa6ed3.jpg",
           "checked_at": "2026-11-13T21:58:22.128435+00:00"
+        }
+      ]
+    },
+    {
+      "id": "WlT3UhC7NwQ",
+      "title": "Chase Adam at Startup School 2013",
+      "author": "Y Combinator",
+      "source_url": "https://www.youtube.com/watch?v=WlT3UhC7NwQ",
+      "summary": "Chase Adam, founder of the nonprofit Watsi, speaks at Startup School 2013 about building a nonprofit startup.",
+      "why": "HN recommends it as an excellent speech from Watsi's founder, especially on keeping a nonprofit aligned with the people it serves.",
+      "score": 4.0,
+      "tags": [
+        "watsi",
+        "startup school",
+        "nonprofit",
+        "y combinator",
+        "healthcare funding"
+      ],
+      "categories": [
+        "startups-entrepreneurship"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1emFUzyEmc",
+          "page": 89,
+          "cid": 35968650243,
+          "title": "【搬运】Y Combinator",
+          "up": "天驱姬野的万花筒",
+          "duration": 1556,
+          "kind": "original",
+          "views": 141,
+          "pic": "https://i0.hdslb.com/bfs/archive/faee228afdc3fdcd0cdc61ad4c9e3a31762a935e.jpg",
+          "checked_at": "2026-11-27T12:11:46.023168+00:00"
         }
       ]
     },
@@ -26960,6 +27097,40 @@
           "views": 80722,
           "pic": "https://i0.hdslb.com/bfs/archive/7ed877eabbe12d66f68df9d65cca6820ea12d5a6.jpg",
           "checked_at": "2026-11-10T11:43:31.037204+00:00"
+        }
+      ]
+    },
+    {
+      "id": "qOTYgcdNrXE",
+      "title": "The Future of War, and How It Affects YOU (Multi-Domain Operations) - Smarter Every Day 211",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=qOTYgcdNrXE",
+      "summary": "Destin Sandlin of Smarter Every Day explains Multi-Domain Operations through footage from his last mission at RIMPAC 2018. He covers missile and torpedo testing and interviews military leaders about the cyber and information domains.",
+      "why": "HN cites it for an insider's look at defense work and at how the military thinks about information operations and cyberspace.",
+      "score": 4.0,
+      "tags": [
+        "multi-domain operations",
+        "cyber warfare",
+        "military",
+        "information operations",
+        "smarter every day"
+      ],
+      "categories": [
+        "military-warfare",
+        "everyday-physics-demos"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 48,
+          "cid": 28772533915,
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 1691,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:13.488667+00:00"
         }
       ]
     },
@@ -30317,6 +30488,40 @@
       ]
     },
     {
+      "id": "ImoQqNyRL8Y",
+      "title": "The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMMERSION) - Smarter Every Day 189",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=ImoQqNyRL8Y",
+      "summary": "Smarter Every Day shares a binaural audio recording of the SpaceX Falcon Heavy launch made by Trevor Mahlmann, with explanations of the sounds including the sonic booms of the landing boosters. It is meant to be heard with headphones.",
+      "why": "Recommended in launch threads as an immersive way to hear what a Falcon Heavy launch actually sounds like.",
+      "score": 3.5,
+      "tags": [
+        "falcon heavy",
+        "binaural audio",
+        "spacex",
+        "sonic boom",
+        "spaceflight"
+      ],
+      "categories": [
+        "space-exploration",
+        "everyday-physics-demos"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 71,
+          "cid": 28772599318,
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 557,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:19.346951+00:00"
+        }
+      ]
+    },
+    {
       "id": "Iod6uwUGM2E",
       "title": "How does a Bowling Pinsetter Machine work? (Brunswick GS-X)",
       "author": "Jared Owen",
@@ -31734,6 +31939,18 @@
           "views": 273,
           "pic": "https://i0.hdslb.com/bfs/archive/4b7a3aab421bc151c01a706fe97ae1f33b729bd3.jpg",
           "checked_at": "2026-11-13T21:58:21.882090+00:00"
+        },
+        {
+          "bvid": "BV1Q1421B7Gj",
+          "page": 1,
+          "cid": 1540599987,
+          "title": "CppCon 2017 Fedor Pikus “C++ atomics, from basic to advanced.  What do they real",
+          "up": "Everglow_777",
+          "duration": 4462,
+          "kind": "original",
+          "views": 61,
+          "pic": "https://i2.hdslb.com/bfs/archive/b1373c035adef22f2f56838a3bcb144bf9828790.png",
+          "checked_at": "2026-11-27T11:49:57.707331+00:00"
         }
       ]
     },
@@ -36329,6 +36546,40 @@
       ]
     },
     {
+      "id": "AnaASTBn_K4",
+      "title": "How does a whip break the sound barrier? (Slow Motion Shockwave formation) - Smarter Every Day 207",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=AnaASTBn_K4",
+      "summary": "Smarter Every Day uses high-speed and Schlieren photography to show how a whip crack is a supersonic shockwave formed at the tip. It references academic papers on whip physics.",
+      "why": "Recommended as the clearest footage of a whip tip going supersonic, and cited in shockwave discussions.",
+      "score": 3.0,
+      "tags": [
+        "schlieren photography",
+        "supersonic",
+        "shockwave",
+        "slow motion",
+        "physics"
+      ],
+      "categories": [
+        "everyday-physics-demos",
+        "fundamental-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 52,
+          "cid": 28772535049,
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 681,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:13.490540+00:00"
+        }
+      ]
+    },
+    {
       "id": "AxJubaijQbI",
       "title": "The Best (and Worst) Ways to Shuffle Cards - Numberphile",
       "author": "Numberphile",
@@ -38378,6 +38629,40 @@
       ]
     },
     {
+      "id": "SYeeTvitvFU",
+      "title": "Why this British crossroads was so dangerous",
+      "author": "Tom Scott",
+      "source_url": "https://www.youtube.com/watch?v=SYeeTvitvFU",
+      "summary": "Tom Scott explains why Ipley Cross in England's New Forest was one of Britain's most dangerous junctions. The angled crossroads lets a car's A-pillar hide approaching traffic and cyclists because there is no relative motion in the driver's view.",
+      "why": "Used as the go-to visual demonstration of A-pillar blind spots and badly designed junctions.",
+      "score": 3.0,
+      "tags": [
+        "a-pillar blind spot",
+        "road design",
+        "cyclist safety",
+        "intersections",
+        "visibility"
+      ],
+      "categories": [
+        "transit-urbanism",
+        "ux-ui-design"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1VAgM6zEAe",
+          "page": 1,
+          "cid": 40918518922,
+          "title": "【熟肉】这座英国十字路口为何如此危险-Tom Scott",
+          "up": "LVideoRoll",
+          "duration": 252,
+          "kind": "sub_zh",
+          "views": 12,
+          "pic": "https://i1.hdslb.com/bfs/archive/63fd23657d0197b3321cdeb576d21d1989e83139.jpg",
+          "checked_at": "2026-11-27T12:03:11.671360+00:00"
+        }
+      ]
+    },
+    {
       "id": "SzA2YODtgK4",
       "title": "Getting Started With Org Mode",
       "author": "thoughtbot",
@@ -39541,6 +39826,40 @@
           "views": 422,
           "pic": "https://i1.hdslb.com/bfs/archive/4c23c17fc4e716481f6f750f9d04e4598c4c0c96.jpg",
           "checked_at": "2026-11-07T05:27:55.608402+00:00"
+        }
+      ]
+    },
+    {
+      "id": "i1vbvikDiI8",
+      "title": "The Joy of Programming in Jai - Part 1: Hello World",
+      "author": "Nuno Afonso",
+      "source_url": "https://www.youtube.com/watch?v=i1vbvikDiI8",
+      "summary": "The first part of a series on programming in Jai, Jonathan Blow's in-development language. It covers compiling, writing hello world and using code from other files.",
+      "why": "Jai had no public release, so commenters point to this beta user's videos as a way to see what the language is actually like.",
+      "score": 3.0,
+      "tags": [
+        "jai",
+        "jonathan blow",
+        "game programming",
+        "hello world",
+        "beta"
+      ],
+      "categories": [
+        "programming-language-design",
+        "game-programming-engines"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1CR4y1t7Z9",
+          "page": 1,
+          "cid": 441799206,
+          "title": "【机翻中英文】使用Jai编程的乐趣 The Joy of Programming in Jai -Nuno Afonso",
+          "up": "两仪Cheese",
+          "duration": 828,
+          "kind": "sub_zh",
+          "views": 1196,
+          "pic": "https://i0.hdslb.com/bfs/archive/0e77fdf1fd12580b4e7fef757521015b7a8d9c8f.png",
+          "checked_at": "2026-11-27T12:12:16.926910+00:00"
         }
       ]
     },
@@ -45762,6 +46081,40 @@
       ]
     },
     {
+      "id": "5d6SEQQbwtU",
+      "title": "How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) - Smarter Every Day 237",
+      "author": "SmarterEveryDay",
+      "source_url": "https://www.youtube.com/watch?v=5d6SEQQbwtU",
+      "summary": "Destin Sandlin of Smarter Every Day documents boarding a US Navy nuclear submarine in the Arctic during the ICEX 2020 under-ice exercise. It is the first of a series on life aboard a fast attack submarine.",
+      "why": "Recommended in submarine threads as the start of an access-rich series on life aboard a US fast attack sub.",
+      "score": 2.0,
+      "tags": [
+        "submarines",
+        "us navy",
+        "arctic",
+        "icex",
+        "smarter every day"
+      ],
+      "categories": [
+        "ships-ocean",
+        "military-warfare"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 23,
+          "cid": 28772403481,
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 2080,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:12.410340+00:00"
+        }
+      ]
+    },
+    {
       "id": "5eqRuVp65eY",
       "title": "AI can't cross this line and we don't know why.",
       "author": "Welch Labs",
@@ -49903,6 +50256,40 @@
       ]
     },
     {
+      "id": "YQ2QtKcK2dA",
+      "title": "The Man behind Stable Diffusion",
+      "author": "Yannic Kilcher",
+      "source_url": "https://www.youtube.com/watch?v=YQ2QtKcK2dA",
+      "summary": "Yannic Kilcher interviews Emad Mostaque, founder of Stability AI, about the company's funding, its mission, and the release of Stable Diffusion. Topics include access to compute, handling harmful outputs, and avoiding the corrupting influence of profit.",
+      "why": "Commenters cite it during Stable Diffusion release debates as a source for Mostaque's vision and Stability's principles.",
+      "score": 2.0,
+      "tags": [
+        "stable diffusion",
+        "emad mostaque",
+        "stability ai",
+        "open source ai",
+        "generative ai"
+      ],
+      "categories": [
+        "llms-generative-ai",
+        "tech-figures-interviews"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1zd4y1P7Mg",
+          "page": 1,
+          "cid": 806766873,
+          "title": "The Man behind Stable Diffusion",
+          "up": "人工智能基地2",
+          "duration": 1542,
+          "kind": "original",
+          "views": 80,
+          "pic": "https://i1.hdslb.com/bfs/archive/139bd899334a9eb035a2496044f0446067bd7a49.jpg",
+          "checked_at": "2026-11-27T11:51:18.617840+00:00"
+        }
+      ]
+    },
+    {
       "id": "YdHTlUGN1zw",
       "title": "Walt Disney's MultiPlane Camera (Filmed: Feb. 13, 1957)",
       "author": "fireurgunz",
@@ -50094,6 +50481,40 @@
           "views": 12,
           "pic": "https://i2.hdslb.com/bfs/archive/180f60fbdcce8c058e0c7d64895159c522682bf1.jpg",
           "checked_at": "2026-11-07T05:28:04.621583+00:00"
+        }
+      ]
+    },
+    {
+      "id": "aNR4n0i2ZlM",
+      "title": "Making a heart with Maths",
+      "author": "Inigo Quilez",
+      "source_url": "https://www.youtube.com/watch?v=aNR4n0i2ZlM",
+      "summary": "Inigo Quilez shows step by step how to build a simple heart shape from mathematics and shaders, with code on Shadertoy. It is an introduction to procedural graphics and signed distance functions.",
+      "why": "HN commenters call it a great beginner-friendly introduction and enjoy watching Quilez work through graphics.",
+      "score": 2.0,
+      "tags": [
+        "shaders",
+        "shadertoy",
+        "sdf",
+        "glsl",
+        "math art"
+      ],
+      "categories": [
+        "computer-graphics-rendering",
+        "creative-coding-generative-art"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1yW411a7K2",
+          "page": 6,
+          "cid": 27559917,
+          "title": "formulanimations tutorial by  Inigo Quilez",
+          "up": "AlexarJING",
+          "duration": 613,
+          "kind": "original",
+          "views": 482,
+          "pic": "https://i2.hdslb.com/bfs/archive/d4d93fc6611b7bb3d98d72d33a4a98515cb657a1.jpg",
+          "checked_at": "2026-11-27T12:12:01.767169+00:00"
         }
       ]
     },
@@ -55718,6 +56139,40 @@
       ]
     },
     {
+      "id": "-kFOXP026eE",
+      "title": "Richard Feynman Messenger Lectures at Cornell   The Character of Physical Law   Part 1 The Law of Gravitation",
+      "author": "TalkReelTV",
+      "source_url": "https://www.youtube.com/watch?v=-kFOXP026eE",
+      "summary": "The first of Richard Feynman's 1964 Messenger Lectures at Cornell, 'The Character of Physical Law', covering the law of gravitation. Feynman traces the history from Kepler and Newton to the universality of the inverse-square law. The recording is an older one with weak audio.",
+      "why": "Commenters cite it as a classic of physics lectures for laypeople that they watch and rewatch, though the audio quality is noted as poor.",
+      "score": 1.0,
+      "tags": [
+        "feynman",
+        "gravity",
+        "physical law",
+        "messenger lectures",
+        "physics"
+      ],
+      "categories": [
+        "fundamental-physics",
+        "university-lectures"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 16,
+          "cid": 1544794783,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 3364,
+          "kind": "original",
+          "views": 8705,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-27T12:13:02.904971+00:00"
+        }
+      ]
+    },
+    {
       "id": "0XlO39kCQ-8",
       "title": "They Might Be Giants - Istanbul (Not Constantinople) (Official Music Video)",
       "author": "RHINO",
@@ -56194,6 +56649,40 @@
           "views": 8,
           "pic": "https://i2.hdslb.com/bfs/archive/4e8c02446c92804cae67aaf3ec4cc2ee62c0f944.jpg",
           "checked_at": "2026-11-13T15:48:22.988606+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4eRCygdW--c",
+      "title": "Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"",
+      "author": "Muon Ray",
+      "source_url": "https://www.youtube.com/watch?v=4eRCygdW--c",
+      "summary": "A recording of Richard Feynman's talk on the possibilities of manipulating matter at very small scales, widely seen as an early vision of nanotechnology. This is a later version of his 1959 \"There's Plenty of Room at the Bottom\" lecture.",
+      "why": "HN points to it when discussing nanobots and microscale physics, including how things behave at tiny scales.",
+      "score": 1.0,
+      "tags": [
+        "richard feynman",
+        "nanotechnology",
+        "small-scale physics",
+        "micromachines",
+        "physics lecture"
+      ],
+      "categories": [
+        "materials-science",
+        "fundamental-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 25,
+          "cid": 1544797663,
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 4787,
+          "kind": "original",
+          "views": 8705,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-27T12:13:01.224503+00:00"
         }
       ]
     },
@@ -56704,6 +57193,41 @@
           "views": 1865,
           "pic": "https://i2.hdslb.com/bfs/archive/eedbc548a5e5a5924ad00f4667dc2e1576dc9762.jpg",
           "checked_at": "2026-11-07T05:27:34.192194+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8eT1jaHmlx8",
+      "title": "Jim Keller - Moore's Law in the age of AI Chips",
+      "author": "Matroid",
+      "source_url": "https://www.youtube.com/watch?v=8eT1jaHmlx8",
+      "summary": "Jim Keller's talk at the 2020 Scaled Machine Learning conference on Moore's Law in the age of AI chips. He compares scalar, vector and GPU-style parallel approaches to computation.",
+      "why": "Cited in hardware threads as a Keller talk on the different ways of doing parallel processing.",
+      "score": 1.0,
+      "tags": [
+        "jim keller",
+        "moore's law",
+        "parallel processing",
+        "vector processing",
+        "ai accelerators"
+      ],
+      "categories": [
+        "computer-architecture",
+        "machine-learning",
+        "tech-figures-interviews"
+      ],
+      "versions": [
+        {
+          "bvid": "BV18T411J7gs",
+          "page": 5,
+          "cid": 775320784,
+          "title": "【中英机翻】Jim Keller 访谈合集，转载Lex Fridman播客和讲座",
+          "up": "支棱不起来的熊",
+          "duration": 1866,
+          "kind": "sub_zh",
+          "views": 1034,
+          "pic": "https://i1.hdslb.com/bfs/archive/7faddc5d23a71fdb026042d91dbf7ede32f3fb73.png",
+          "checked_at": "2026-11-27T12:12:36.295367+00:00"
         }
       ]
     },
@@ -57417,6 +57941,41 @@
           "views": 239,
           "pic": "https://i0.hdslb.com/bfs/archive/5efa7d64bdfc00ef9bfd2aff9294a972286b331c.jpg",
           "checked_at": "2026-11-13T17:23:55.843256+00:00"
+        }
+      ]
+    },
+    {
+      "id": "E1AxVXt2Gv4",
+      "title": "Marcus Hutter: Universal Artificial Intelligence, AIXI, and AGI | Lex Fridman Podcast #75",
+      "author": "Lex Fridman",
+      "source_url": "https://www.youtube.com/watch?v=E1AxVXt2Gv4",
+      "summary": "Lex Fridman interviews Marcus Hutter of DeepMind about universal artificial intelligence, AIXI, Kolmogorov complexity, Solomonoff induction and the idea of intelligence as compression.",
+      "why": "Referenced as an accessible explanation of Kolmogorov complexity and Hutter's view of intelligence as compression.",
+      "score": 1.0,
+      "tags": [
+        "aixi",
+        "kolmogorov complexity",
+        "marcus hutter",
+        "agi",
+        "compression"
+      ],
+      "categories": [
+        "ai-safety-impact",
+        "information-theory",
+        "tech-figures-interviews"
+      ],
+      "versions": [
+        {
+          "bvid": "BV134411z7sk",
+          "page": 22,
+          "cid": 157132671,
+          "title": "Lex Fridman的 AI 专家访谈系列",
+          "up": "爱可可-爱生活",
+          "duration": 5996,
+          "kind": "original",
+          "views": 24820,
+          "pic": "https://i2.hdslb.com/bfs/archive/c8d9960b8491166d751f0abaf26ad6d99fb0c715.jpg",
+          "checked_at": "2026-11-27T12:12:29.903763+00:00"
         }
       ]
     },
@@ -61265,6 +61824,41 @@
       ]
     },
     {
+      "id": "c6SUOeAqOjU",
+      "title": "Computers for Cynics 2 - It All Went Wrong at Xerox PARC",
+      "author": "TheTedNelson",
+      "source_url": "https://www.youtube.com/watch?v=c6SUOeAqOjU",
+      "summary": "Ted Nelson, in his Computers for Cynics series, gives a critical history of Xerox PARC's vision of personal computing. He lists what he sees as the limitations and wrong turns in PARC's approach to the desktop and documents.",
+      "why": "HN readers treat it as a contrarian counterpoint to the usual PARC mythology, though one commenter noted a few apparent mistakes in it.",
+      "score": 1.0,
+      "tags": [
+        "ted nelson",
+        "xerox parc",
+        "computer history",
+        "hypertext",
+        "gui"
+      ],
+      "categories": [
+        "gui-hci-history",
+        "history-of-computing",
+        "tech-figures-interviews"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1PukSBUEFZ",
+          "page": 3,
+          "cid": 33847248536,
+          "title": "Computers for Cynics 0 - The Myth of Technology",
+          "up": "暴力美学时代",
+          "duration": 841,
+          "kind": "original",
+          "views": 11,
+          "pic": "https://i1.hdslb.com/bfs/archive/eedb8fdf07f10cbd3e5280e46291e6e550bdfb4f.jpg",
+          "checked_at": "2026-11-27T12:12:39.535435+00:00"
+        }
+      ]
+    },
+    {
       "id": "cCeeTfsm8bk",
       "title": "Mark Osborne's MORE",
       "author": "HappyProductCorp",
@@ -62647,6 +63241,41 @@
       ]
     },
     {
+      "id": "hcRxFRgNpns",
+      "title": "Blitzscaling 08: Eric Schmidt on Structuring Teams and Scaling Google",
+      "author": "Greylock",
+      "source_url": "https://www.youtube.com/watch?v=hcRxFRgNpns",
+      "summary": "Stanford Blitzscaling class session where Reid Hoffman interviews Eric Schmidt about structuring teams and scaling Google. Topics include Alphabet, hiring, and how Chrome and Android operated inside the company.",
+      "why": "Cited as a first-hand source for how Google's leadership thought about hiring, organization and the Alphabet restructuring.",
+      "score": 1.0,
+      "tags": [
+        "eric schmidt",
+        "google",
+        "alphabet",
+        "management",
+        "blitzscaling"
+      ],
+      "categories": [
+        "management-leadership",
+        "tech-company-stories",
+        "startups-entrepreneurship"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1CW411M7kr",
+          "page": 8,
+          "cid": 34982070,
+          "title": "斯坦福创业课程－技术驱动的闪电式扩张 Blitzscaling",
+          "up": "wakaka123456",
+          "duration": 4958,
+          "kind": "original",
+          "views": 3116,
+          "pic": "https://i1.hdslb.com/bfs/archive/d97f29ff4c29a30ca935931e6324f2915de5cf30.jpg",
+          "checked_at": "2026-11-27T12:12:42.999332+00:00"
+        }
+      ]
+    },
+    {
       "id": "hoTxiRWrvp8",
       "title": "The British Museum is full of stolen artifacts",
       "author": "Vox",
@@ -62932,6 +63561,39 @@
           "views": 456,
           "pic": "https://i1.hdslb.com/bfs/archive/29482c7ce7ed16a86f32e4ca722e4bc5115aa67f.jpg",
           "checked_at": "2026-11-13T21:58:51.187747+00:00"
+        }
+      ]
+    },
+    {
+      "id": "jNa3axo40qM",
+      "title": "Emacs Rocks! Episode 13: multiple-cursors",
+      "author": "emacsrocks",
+      "source_url": "https://www.youtube.com/watch?v=jNa3axo40qM",
+      "summary": "A four-minute Emacs Rocks screencast demonstrating the multiple-cursors package for Emacs. It shows how editing at many places at once can replace repetitive manual edits.",
+      "why": "Cited as the canonical demo of multiple cursors and of fluent, efficient Emacs editing.",
+      "score": 1.0,
+      "tags": [
+        "emacs",
+        "multiple cursors",
+        "screencast",
+        "text editing",
+        "productivity"
+      ],
+      "categories": [
+        "testing-debugging-tools"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1GJ411e7P7",
+          "page": 13,
+          "cid": 138474029,
+          "title": "Emacs Rocks!",
+          "up": "Iammyself001",
+          "duration": 236,
+          "kind": "original",
+          "views": 181,
+          "pic": "https://i0.hdslb.com/bfs/archive/a6fb6ee6958b904e70543bf539109d86d2d27c95.jpg",
+          "checked_at": "2026-11-27T12:11:57.631735+00:00"
         }
       ]
     },
@@ -63231,6 +63893,38 @@
           "views": 460,
           "pic": "https://i0.hdslb.com/bfs/archive/3525857f27967a3014b45231a6b8dda00bd50132.jpg",
           "checked_at": "2026-11-13T21:58:51.400386+00:00"
+        }
+      ]
+    },
+    {
+      "id": "kTXTPe3wahc",
+      "title": "Why Parallel Universes Are Probably Real",
+      "author": "Veritasium",
+      "source_url": "https://www.youtube.com/watch?v=kTXTPe3wahc",
+      "summary": "Veritasium explains the many-worlds interpretation of quantum mechanics, drawing heavily on Sean Carroll's book. It walks through the Schrodinger equation and why wave collapse may be unnecessary if the universe keeps splitting.",
+      "why": "Recommended as an accessible explanation of many-worlds versus single-world wave collapse.",
+      "score": 1.0,
+      "tags": [
+        "many worlds",
+        "schrodinger equation",
+        "sean carroll",
+        "wave function collapse"
+      ],
+      "categories": [
+        "quantum-physics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV136m8BsEdZ",
+          "page": 4,
+          "cid": 34642723207,
+          "title": "Veritasium【中英⚡物理轶闻录|Physics】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1200,
+          "kind": "sub_zh",
+          "views": 7017,
+          "pic": "https://i0.hdslb.com/bfs/archive/536264fe3c2f1dc7fce96fa7cb25fcc6305e29b2.jpg",
+          "checked_at": "2026-11-27T12:12:26.713506+00:00"
         }
       ]
     },
@@ -64693,6 +65387,41 @@
       ]
     },
     {
+      "id": "s65BigoMV_I",
+      "title": "Swift for TensorFlow: The Next-Generation Machine Learning Framework (TF Dev Summit '19)",
+      "author": "TensorFlow",
+      "source_url": "https://www.youtube.com/watch?v=s65BigoMV_I",
+      "summary": "Chris Lattner and Brennan Saeta present Swift for TensorFlow at the TensorFlow Dev Summit 2019, covering language-integrated automatic differentiation and tooling for machine learning in Swift.",
+      "why": "Cited as the source for Google's Swift for TensorFlow effort, later remembered as a once-hyped ML language.",
+      "score": 1.0,
+      "tags": [
+        "swift",
+        "tensorflow",
+        "automatic differentiation",
+        "chris lattner",
+        "machine learning"
+      ],
+      "categories": [
+        "machine-learning",
+        "programming-language-design",
+        "compilers-interpreters"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1Va411D7G7",
+          "page": 5,
+          "cid": 779903020,
+          "title": "【Chris Lattner访谈合集】转载Lex Fridman播客和演讲",
+          "up": "支棱不起来的熊",
+          "duration": 1882,
+          "kind": "original",
+          "views": 485,
+          "pic": "https://i1.hdslb.com/bfs/archive/eec7d5b5a40e51eaa019e103c7c3094e4ad0c53f.png",
+          "checked_at": "2026-11-27T12:12:06.260902+00:00"
+        }
+      ]
+    },
+    {
       "id": "sB4RYBpwV0A",
       "title": "Charanjit Singh - Raga Bhairav (1982)",
       "author": "prop4g",
@@ -65928,6 +66657,39 @@
           "views": 4,
           "pic": "https://i2.hdslb.com/bfs/archive/33d06bb64ce9fe2df8b35d8c96c4ade1e661d9d7.jpg",
           "checked_at": "2026-11-07T05:27:34.135511+00:00"
+        }
+      ]
+    },
+    {
+      "id": "-e1_QhJ1EhQ",
+      "title": "Atlas Gets a Grip | Boston Dynamics",
+      "author": "Boston Dynamics",
+      "source_url": "https://www.youtube.com/watch?v=-e1_QhJ1EhQ",
+      "summary": "Boston Dynamics shows its humanoid robot Atlas picking up and manipulating objects, and altering the obstacle course to reach its goal. The clip demonstrates locomotion, sensing and athletic manipulation.",
+      "why": "Cited as a benchmark for how capable robots already are when HN debates AI, humanoids and automation.",
+      "score": 0.0,
+      "tags": [
+        "boston dynamics",
+        "atlas",
+        "robotics",
+        "parkour",
+        "manipulation"
+      ],
+      "categories": [
+        "robotics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1sT41117iR",
+          "page": 1,
+          "cid": 972251502,
+          "title": "Atlas Gets a Grip Boston Dynamics",
+          "up": "Justmine7355",
+          "duration": 81,
+          "kind": "original",
+          "views": 122,
+          "pic": "https://i2.hdslb.com/bfs/archive/5cbb9369235987397b4f16c15eda8326bbc4be17.jpg",
+          "checked_at": "2026-11-27T11:53:12.023525+00:00"
         }
       ]
     },
@@ -71322,6 +72084,40 @@
       ]
     },
     {
+      "id": "UnJ3amzJM94",
+      "title": "Preparing for scoped storage (Android Dev Summit '19)",
+      "author": "Android Developers",
+      "source_url": "https://www.youtube.com/watch?v=UnJ3amzJM94",
+      "summary": "A 2019 Android Dev Summit session on the scoped storage model in Android 10. It gives a plan overview and best practices for apps adapting to the new restrictions.",
+      "why": "Cited as the official explanation of Google's scoped storage changes and its intent to limit broad file access.",
+      "score": 0.0,
+      "tags": [
+        "android 10",
+        "scoped storage",
+        "permissions",
+        "android dev summit",
+        "file access"
+      ],
+      "categories": [
+        "software-other",
+        "operating-systems"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1GE41117Ux",
+          "page": 37,
+          "cid": 125405101,
+          "title": "Android Dev Summit '19",
+          "up": "VikingDen7",
+          "duration": 2143,
+          "kind": "original",
+          "views": 462,
+          "pic": "https://i2.hdslb.com/bfs/archive/d974e8d68cd8fa2e5aa5f46df60eab0b027f5586.jpg",
+          "checked_at": "2026-11-27T12:12:48.186173+00:00"
+        }
+      ]
+    },
+    {
       "id": "VMqcLUqYqrs",
       "title": "Why America is NOT the greatest country in the world, anymore.",
       "author": "AbuWadee3",
@@ -75530,6 +76326,40 @@
       ]
     },
     {
+      "id": "psL_5RIBqnY",
+      "title": "WWDC 2019 Keynote — Apple",
+      "author": "Apple",
+      "source_url": "https://www.youtube.com/watch?v=psL_5RIBqnY",
+      "summary": "Apple's full WWDC 2019 keynote, announcing iOS 13 with Dark Mode, watchOS 6, iPadOS, macOS Catalina, the new Mac Pro and the Pro Display XDR.",
+      "why": "HN links it as the unedited primary source, for instance for the booing at the monitor stand price and for Craig Federighi's explanation of Find My.",
+      "score": 0.0,
+      "tags": [
+        "wwdc",
+        "apple",
+        "ios 13",
+        "mac pro",
+        "keynote"
+      ],
+      "categories": [
+        "tech-company-stories",
+        "consumer-devices"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1m4411q75C",
+          "page": 48,
+          "cid": 161075486,
+          "title": "【合集】Apple苹果发布会",
+          "up": "新世东东",
+          "duration": 8253,
+          "kind": "original",
+          "views": 288620,
+          "pic": "https://i2.hdslb.com/bfs/archive/bc526d770d927338048edda4da9a4b8b3f9cd091.jpg",
+          "checked_at": "2026-11-27T12:12:22.708260+00:00"
+        }
+      ]
+    },
+    {
       "id": "q4DF3j4saCE",
       "title": "The Most Extreme Explosion in the Universe",
       "author": "Kurzgesagt – In a Nutshell",
@@ -77250,6 +78080,7 @@
     "BV1QK411V7v5": "Z1PCtIaM_GQ",
     "BV1FY411Y7kN": "dCuZkaaou0Q",
     "BV1bJ411r7rA": "dljNabciEGg",
+    "BV1Ks411z7KS": "hB6eY73sLV0",
     "BV1u4411H7Ry": "kjBOesZCoqc",
     "BV195411G7dN": "tc4ROCJYbm0",
     "BV1PA411x72v": "tc4ROCJYbm0",
@@ -77604,6 +78435,7 @@
     "BV1ozxt66Emx": "jHP942Livy0",
     "BV1HTF5evECr": "jwG_qR6XmDQ",
     "BV1KW411N7q2": "kU3BceoMuaA",
+    "BV1jy4y1L7gM": "kUfF2MTnqAw",
     "BV15E411G7hd": "lnnsDi7Sxq0",
     "BV1rE411373t": "lnnsDi7Sxq0",
     "BV11AmxBAEav": "o0fG_lnVhHw",
@@ -77689,7 +78521,6 @@
     "BV12qcnewECe": "e3msMuwqp-o",
     "BV1TZ421j7Ke": "eMlx5fFNoYc",
     "BV1iJ4m1E7iu": "eOti3kKWX-c",
-    "BV1jy4y1L7gM": "g3Ud6mHdhlQ",
     "BV1AJ41177pv": "hEx5DNLWGgA",
     "BV1Ss4y1h7GL": "hEx5DNLWGgA",
     "BV1ju411r7hv": "j1I63wGcvU4",
@@ -77862,6 +78693,7 @@
     "BV1bE42157ER": "NXN7TOg3kj4",
     "BV1kx411q7kK": "NaL_Cb42WyY",
     "BV19x411V7i5": "O-2tpwW0kmU",
+    "BV1rC4h6tEC1": "OQ5jsbhAv_M",
     "BV14x411G7wx": "Oo0jm1PPRuo",
     "BV1Bx411q7Wx": "Oo0jm1PPRuo",
     "BV1Cx411S7HJ": "Ps8jOj7diA0",
@@ -77874,6 +78706,7 @@
     "BV1t54y1X7KM": "VO_1AdYRGW8",
     "BV1uo4y1v7d5": "VeAdryYZ7ak",
     "BV1tJ41157Tr": "WIyTZDHuarQ",
+    "BV1emFUzyEmc": "WlT3UhC7NwQ",
     "BV1whrkBtEwg": "XKu_SEDAykw",
     "BV1B6UwYPEr8": "YCjNT9qGjh4",
     "BV1JK411U78q": "YI3tsmFsrOg",
@@ -77923,6 +78756,7 @@
     "BV13T4y1E7wg": "nnR8fDW3Ilo",
     "BV1WX4y1P7Yo": "oUaOucZRlmE",
     "BV1Hh411Z7cX": "oeqPrUmVz-o",
+    "BV1bqRbYkEbM": "qOTYgcdNrXE",
     "BV1H4411379A": "qhbuKbxJsk8",
     "BV15gJB6UEBL": "qhbuKbxJsk8",
     "BV1bD421T7sL": "rn7MmS3vazU",
@@ -78076,6 +78910,7 @@
     "BV16J411s7sX": "ZEl-Y1NvBVI",
     "BV14E411q7xF": "ZQFzMfHIxng",
     "BV14E411q7np": "ZQFzMfHIxng",
+    "BV1Q1421B7Gj": "ZQFzMfHIxng",
     "BV16T4y1d7fw": "ZYj4NkeGPdM",
     "BV1oXV268EAA": "ZecQ64l-gKM",
     "BV1iJ411M7tx": "ZggCipbiHwE",
@@ -78291,6 +79126,7 @@
     "BV1nH4y1E7VF": "SDtAh9IwG-I",
     "BV1kY411L7kU": "SDtAh9IwG-I",
     "BV1X54y1z77Z": "SR1jwwagtaQ",
+    "BV1VAgM6zEAe": "SYeeTvitvFU",
     "BV19t411q7Pa": "SzA2YODtgK4",
     "BV1st411N7ZU": "TQMbvJNRpLE",
     "BV1FAYw6REi3": "Td_PGkfIdIQ",
@@ -78328,6 +79164,7 @@
     "BV1NL4y187Cz": "hFL6qRIJZ_Y",
     "BV1MP4y1H7W1": "hFL6qRIJZ_Y",
     "BV15p4y1D7Hi": "ho7oagHeqNc",
+    "BV1CR4y1t7Z9": "i1vbvikDiI8",
     "BV1p2421P7Qm": "iRleB034EC8",
     "BV1rs411k7kN": "iRsSjh5TTqI",
     "BV1p1E7znEsC": "j4H9LL7A-nQ",
@@ -78622,6 +79459,7 @@
     "BV1fX4y1v7WM": "Wo2m3jaJixU",
     "BV19Y4y1g7Hz": "WvwiH1DOK1M",
     "BV1FJ411n79L": "XgRlrBl-7Yg",
+    "BV1zd4y1P7Mg": "YQ2QtKcK2dA",
     "BV12t4y167Ga": "YdHTlUGN1zw",
     "BV1RW41187B4": "ZDxLa6P6exc",
     "BV1Vw4m1Z789": "Zd_UcjMusUA",
@@ -78629,6 +79467,7 @@
     "BV1w3CdBvEM8": "_ArVh3Cj9rw",
     "BV1RV411j7vv": "_ArVh3Cj9rw",
     "BV12FQXB9Eb8": "_ArVh3Cj9rw",
+    "BV1yW411a7K2": "aNR4n0i2ZlM",
     "BV1mo4y1K7eA": "aWvHrih-Juk",
     "BV1uf4y1H7iu": "alasBxZsb40",
     "BV1MZ4y1A7kM": "b5P3QDm61go",
@@ -78821,6 +79660,7 @@
     "BV1wx411M7bM": "8Gv0H-vPoDc",
     "BV11W411B77h": "8Q5Nur642BU",
     "BV1ue4y1o7JK": "8dT6CR9_6l4",
+    "BV18T411J7gs": "8eT1jaHmlx8",
     "BV1AmcCe9EMb": "8nt3edWLgIg",
     "BV1234y1U7q6": "8s7NmMl_-yg",
     "BV1Zq4y1d7xr": "9KR2N_Q8ep8",
@@ -78846,7 +79686,6 @@
     "BV1wc411h7PK": "EESYomdoeCs",
     "BV1444y1K7a8": "EUWVVTY63hc",
     "BV1HE411h7x7": "EtsXgODHMWk",
-    "BV1bqRbYkEbM": "FY_NtO7SIrY",
     "BV1Pi4y1u7H7": "FlApbxLz6pA",
     "BV1Uw4m1r7Vd": "GwzN5YwMzv0",
     "BV15V4y1E7mu": "GwzN5YwMzv0",
@@ -78996,6 +79835,7 @@
     "BV1jW411q7xd": "hWTFG3J1CP8",
     "BV1ZW411Y79M": "hWTFG3J1CP8",
     "BV1pv411r71y": "hZRL8luuPb8",
+    "BV1CW411M7kr": "hcRxFRgNpns",
     "BV1vH4y1a7Fb": "hoTxiRWrvp8",
     "BV15bNBeKE21": "hyCIpKAIFyo",
     "BV1V84y1Q7pT": "ii1jcLg-eIQ",
@@ -79005,6 +79845,7 @@
     "BV1iqUKBwEKd": "iv-5mZ_9CPY",
     "BV1qa411t7XT": "j800SVeiS5I",
     "BV1rV411n7m9": "jErqdRE5zpQ",
+    "BV1GJ411e7P7": "jNa3axo40qM",
     "BV1SA411i73S": "jcvd5JZkUXY",
     "BV1sb411s7KV": "jcvd5JZkUXY",
     "BV1EW411G7kb": "jeghGhVdt9s",
@@ -79098,6 +79939,7 @@
     "BV14x41157ws": "zRjTyRly5WA",
     "BV19x411E74w": "zRjTyRly5WA",
     "BV14HGV6UEzZ": "zqmOSMAtadc",
+    "BV1sT41117iR": "-e1_QhJ1EhQ",
     "BV1L7FcenEmp": "-yUafzOXHPE",
     "BV1mh411t7NC": "0506yDSgU7M",
     "BV1L54y1y7NP": "0S43IwBF0uM",
@@ -79262,6 +80104,7 @@
     "BV1m64y1T7By": "UY9P0QSxlnI",
     "BV1q54y147ZJ": "U_o8gerare0",
     "BV1oT4y1G7XY": "Ug75diEyiA0",
+    "BV1GE41117Ux": "UnJ3amzJM94",
     "BV1Ha411B72E": "VMqcLUqYqrs",
     "BV1G1421t71p": "VQPIdZvoV4g",
     "BV19P411s7Fv": "VUoXtddNPAM",
@@ -79390,6 +80233,7 @@
     "BV1pu4jzvEck": "pZwvrxVavnQ",
     "BV1Xt4y1Q7Wi": "pdz5kCaCRFM",
     "BV1PM4y1K7uz": "pnbJEg9r1o8",
+    "BV1m4411q75C": "psL_5RIBqnY",
     "BV1ws41117vZ": "qNf9nzvnd1k",
     "BV1at411q7M4": "r-V_Z3bD_PA",
     "BV1Vs41167e2": "sforhbLiwLA",

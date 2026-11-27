@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T13:32:25.110698+00:00",
+  "updated_at": "2026-11-27T12:31:41.023507+00:00",
   "entries": {
     "zqmOSMAtadc": {
       "vid": "zqmOSMAtadc",
@@ -2666,17 +2666,46 @@
     },
     "YQ2QtKcK2dA": {
       "vid": "YQ2QtKcK2dA",
-      "status": "review",
-      "completed_at": "2026-11-04T06:54:58.467368+00:00",
-      "candidates": [],
+      "status": "confirmed",
+      "completed_at": "2026-11-27T11:51:19.916205+00:00",
+      "candidates": [
+        {
+          "bvid": "BV1zd4y1P7Mg",
+          "status": "confirmed",
+          "reason": "no explicit original URL; manual identity review required",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Yannic Kilcher]《The Man behind Stable Diffusion》（1542秒）。B站BV号BV1zd4y1P7Mg第1P《The Man behind Stable Diffusion》，UP主[人工智能基地2]，时长1542秒对齐（相差0秒），CID 806766873。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "page": 1,
+          "title": "The Man behind Stable Diffusion",
+          "up": "人工智能基地2",
+          "duration": 1542,
+          "original_duration": 1542,
+          "cid": 806766873,
+          "aid": 344591945,
+          "segment_title": "The Man behind Stable Diffusion",
+          "page_count": 1,
+          "kind": "original",
+          "views": 80,
+          "pic": "https://i1.hdslb.com/bfs/archive/139bd899334a9eb035a2496044f0446067bd7a49.jpg",
+          "checked_at": "2026-11-27T11:51:18.617840+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Yannic Kilcher]《The Man behind Stable Diffusion》（1542秒）。B站BV号BV1zd4y1P7Mg第1P《The Man behind Stable Diffusion》，UP主[人工智能基地2]，时长1542秒对齐（相差0秒），CID 806766873。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-09T10:20:06.008113+00:00",
       "search_session_version": 2,
       "search_queries": [
         "The Man behind Stable Diffusion",
         "Yannic Kilcher The Man behind Stable Diffusion"
       ],
-      "search_result_limit": 20,
-      "last_error": "URLError"
+      "search_result_limit": 20
     },
     "ObhK8lUfIlc": {
       "vid": "ObhK8lUfIlc",
@@ -3739,9 +3768,15 @@
     "gM95HHI4gLk": {
       "vid": "gM95HHI4gLk",
       "status": "review",
-      "completed_at": "2026-11-04T06:53:49.438606+00:00",
+      "completed_at": "2026-11-27T11:51:13.096544+00:00",
       "candidates": [],
-      "last_error": "TimeoutError"
+      "searched_at": "2026-11-27T11:50:25.746844+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Salman Khan TED Talk 2011 (from ted.com)",
+        "Khan Academy Salman Khan TED Talk 2011 (from ted.com)"
+      ],
+      "search_result_limit": 20
     },
     "I8Xc2_FtpHI": {
       "vid": "I8Xc2_FtpHI",
@@ -12086,8 +12121,8 @@
     },
     "GJCF-Ufapu8": {
       "vid": "GJCF-Ufapu8",
-      "status": "review",
-      "completed_at": "2026-11-04T13:32:17.028556+00:00",
+      "status": "unmatched",
+      "completed_at": "2026-11-27T11:57:56.865648+00:00",
       "candidates": [],
       "searched_at": "2026-11-09T14:37:07.387777+00:00",
       "search_session_version": 2,
@@ -12095,8 +12130,7 @@
         "The Secret War BBC",
         "秘密战争 BBC"
       ],
-      "search_result_limit": 20,
-      "last_error": "TimeoutError"
+      "search_result_limit": 20
     },
     "I8LbkfSSR58": {
       "vid": "I8LbkfSSR58",
@@ -13239,6 +13273,30 @@
           "views": 273,
           "pic": "https://i0.hdslb.com/bfs/archive/4b7a3aab421bc151c01a706fe97ae1f33b729bd3.jpg",
           "checked_at": "2026-11-13T21:58:21.882090+00:00",
+          "availability": "available"
+        },
+        {
+          "bvid": "BV1Q1421B7Gj",
+          "status": "confirmed",
+          "lead_url": "https://www.bilibili.com/video/BV1Q1421B7Gj",
+          "evidence": [
+            "explicit original URL or labeled YouTube ID in Bilibili description"
+          ],
+          "flags": [],
+          "reason": "explicit source URL, segment and duration verified",
+          "page": 1,
+          "title": "CppCon 2017 Fedor Pikus “C++ atomics, from basic to advanced.  What do they real",
+          "up": "Everglow_777",
+          "duration": 4462,
+          "original_duration": 4462,
+          "cid": 1540599987,
+          "aid": 1554285603,
+          "segment_title": "CppCon 2017 Fedor Pikus “C++ atomics, from basic to advanced.  What do they real",
+          "page_count": 1,
+          "kind": "original",
+          "views": 61,
+          "pic": "https://i2.hdslb.com/bfs/archive/b1373c035adef22f2f56838a3bcb144bf9828790.png",
+          "checked_at": "2026-11-27T11:49:57.707331+00:00",
           "availability": "available"
         }
       ]
@@ -15430,10 +15488,46 @@
     },
     "hB6eY73sLV0": {
       "vid": "hB6eY73sLV0",
-      "status": "review",
-      "completed_at": "2026-11-04T14:03:59.214006+00:00",
-      "candidates": [],
-      "last_error": "URLError"
+      "status": "confirmed",
+      "completed_at": "2026-11-27T11:59:19.692949+00:00",
+      "candidates": [
+        {
+          "bvid": "BV1Ks411z7KS",
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SethBling]《SNES Code Injection -- Flappy Bird in SMW》（391秒）。B站BV号BV1Ks411z7KS第1P《【字幕】（SNES代码注入计划）在超级马里奥世界里玩Flappy Bird - P1 简短介绍》，UP主[esterTion]，时长390秒对齐（相差1秒），CID 6834327。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "collection segment identity requires review"
+          ],
+          "reason": "collection segment identity requires review",
+          "page": 1,
+          "title": "【字幕】（SNES代码注入计划）在超级马里奥世界里玩Flappy Bird",
+          "up": "esterTion",
+          "duration": 390,
+          "original_duration": 391,
+          "cid": 6834327,
+          "aid": 4229135,
+          "segment_title": "简短介绍",
+          "page_count": 2,
+          "kind": "original",
+          "views": 6217,
+          "pic": "https://i2.hdslb.com/bfs/archive/17b8ab1334befca3eb396190d7e56e80a8d16445.jpg",
+          "checked_at": "2026-11-27T11:59:08.457462+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SethBling]《SNES Code Injection -- Flappy Bird in SMW》（391秒）。B站BV号BV1Ks411z7KS第1P《【字幕】（SNES代码注入计划）在超级马里奥世界里玩Flappy Bird - P1 简短介绍》，UP主[esterTion]，时长390秒对齐（相差1秒），CID 6834327。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
+      "searched_at": "2026-11-27T11:58:06.046821+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "SNES Code Injection Flappy Bird SMW",
+        "超级马里奥世界 Flappy Bird 注入"
+      ],
+      "search_result_limit": 20
     },
     "jkrNMKz9pWU": {
       "vid": "jkrNMKz9pWU",
@@ -22579,8 +22673,8 @@
     },
     "ZTC_RxWN_xo": {
       "vid": "ZTC_RxWN_xo",
-      "status": "review",
-      "completed_at": "2026-11-04T22:05:12.315288+00:00",
+      "status": "unmatched",
+      "completed_at": "2026-11-27T11:59:21.034530+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T01:20:26.469376+00:00",
       "search_session_version": 2,
@@ -22588,8 +22682,7 @@
         "Steve Blank Secret History Silicon Valley",
         "硅谷 秘史 Steve Blank"
       ],
-      "search_result_limit": 20,
-      "last_error": "RemoteDisconnected"
+      "search_result_limit": 20
     },
     "ZWQ0591PAxM": {
       "vid": "ZWQ0591PAxM",
@@ -24816,8 +24909,8 @@
     },
     "DJtef410XaM": {
       "vid": "DJtef410XaM",
-      "status": "review",
-      "completed_at": "2026-11-04T22:26:32.522250+00:00",
+      "status": "unmatched",
+      "completed_at": "2026-11-27T11:59:22.405659+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T02:02:58.125838+00:00",
       "search_session_version": 2,
@@ -24825,8 +24918,7 @@
         "The Clean Architecture in Python",
         "Python 整洁架构 演讲"
       ],
-      "search_result_limit": 20,
-      "last_error": "TimeoutError"
+      "search_result_limit": 20
     },
     "DZCBRHOg3PQ": {
       "vid": "DZCBRHOg3PQ",
@@ -28392,9 +28484,15 @@
     "kya_LXa_y1E": {
       "vid": "kya_LXa_y1E",
       "status": "review",
-      "completed_at": "2026-11-04T23:13:13.429256+00:00",
+      "completed_at": "2026-11-27T12:00:06.845302+00:00",
       "candidates": [],
-      "last_error": "URLError"
+      "searched_at": "2026-11-27T11:59:32.078615+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Angela Collier string theory science communication",
+        "Angela Collier 弦理论 科学传播"
+      ],
+      "search_result_limit": 20
     },
     "lHcTKWiZ8sI": {
       "vid": "lHcTKWiZ8sI",
@@ -29755,9 +29853,15 @@
     "8Ko3TdPy0TU": {
       "vid": "8Ko3TdPy0TU",
       "status": "review",
-      "completed_at": "2026-11-04T23:27:03.894144+00:00",
+      "completed_at": "2026-11-27T12:00:33.961375+00:00",
       "candidates": [],
-      "last_error": "RemoteDisconnected"
+      "searched_at": "2026-11-27T12:00:16.173210+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "How lucky is too lucky?: The Minecraft Speedrunning Dream Controversy Explained",
+        "Stand-up Maths How lucky is too lucky?: The Minecraft Speedrunning Dream Controversy Explained"
+      ],
+      "search_result_limit": 20
     },
     "98LdFA-_zfA": {
       "vid": "98LdFA-_zfA",
@@ -31379,8 +31483,8 @@
     },
     "iGFqfTCL2fs": {
       "vid": "iGFqfTCL2fs",
-      "status": "review",
-      "completed_at": "2026-11-05T00:46:19.990169+00:00",
+      "status": "unmatched",
+      "completed_at": "2026-11-27T12:00:35.360264+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T05:21:14.678732+00:00",
       "search_session_version": 2,
@@ -31388,8 +31492,7 @@
         "wbeaty Traffic Waves",
         "wbeaty 交通 波"
       ],
-      "search_result_limit": 20,
-      "last_error": "TimeoutError"
+      "search_result_limit": 20
     },
     "iukBMY4apvI": {
       "vid": "iukBMY4apvI",
@@ -31522,9 +31625,41 @@
     },
     "kUfF2MTnqAw": {
       "vid": "kUfF2MTnqAw",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T05:49:10.370727+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1jy4y1L7gM",
+          "page": 95,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Smarter Every Day 157》（618秒）。B站BV号BV1jy4y1L7gM第95P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P95 2016-07-22 Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Sma》，UP主[圣诞节南瓜灯]，时长618秒对齐（相差0秒），CID 385478244。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "200+集 Smarter Every Day【英文CC字幕】smartereveryday",
+          "up": "圣诞节南瓜灯",
+          "duration": 618,
+          "original_duration": 618,
+          "cid": 385478244,
+          "aid": 804666671,
+          "segment_title": "2016-07-22 Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Sma",
+          "page_count": 253,
+          "kind": "original",
+          "views": 15618,
+          "pic": "https://i1.hdslb.com/bfs/archive/4ae3a8ed5582cb19f30fe3b8a5529fd5f05f55c6.jpg",
+          "checked_at": "2026-11-27T12:12:09.229635+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Smarter Every Day 157》（618秒）。B站BV号BV1jy4y1L7gM第95P《200+集 Smarter Every Day【英文CC字幕】smartereveryday - P95 2016-07-22 Why You Should Put YOUR MASK On First (My Brain Without Oxygen) - Sma》，UP主[圣诞节南瓜灯]，时长618秒对齐（相差0秒），CID 385478244。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T05:48:44.003157+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -39922,8 +40057,8 @@
     },
     "aHun58mz3vI": {
       "vid": "aHun58mz3vI",
-      "status": "review",
-      "completed_at": "2026-11-05T07:08:59.178882+00:00",
+      "status": "unmatched",
+      "completed_at": "2026-11-27T12:00:36.702409+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T09:57:33.562808+00:00",
       "search_session_version": 2,
@@ -39931,8 +40066,7 @@
         "Charlie Brooker How Report News Newswipe BBC",
         "查理 布鲁克 如何 报道 新闻 BBC"
       ],
-      "search_result_limit": 20,
-      "last_error": "URLError"
+      "search_result_limit": 20
     },
     "aO3JgPUJ6iQ": {
       "vid": "aO3JgPUJ6iQ",
@@ -44121,9 +44255,41 @@
     },
     "OQ5jsbhAv_M": {
       "vid": "OQ5jsbhAv_M",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:37:41.694580+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rC4h6tEC1",
+          "page": 19,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Lecture 19: Dynamic Programming I: Fibonacci, Shortest Paths》（3107秒）。B站BV号BV1rC4h6tEC1第19P《MIT 6.006 Introduction to Algorithms [算法导论], Fall 2011 - P19 Lecture 19 - Dynamic Programming I - Fibonacci, Shortest Paths [动态规划 I - 斐波那契数列,》，UP主[syxxzzr]，时长3107秒对齐（相差0秒），CID 43356259008。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "MIT 6.006 Introduction to Algorithms [算法导论], Fall 2011",
+          "up": "syxxzzr",
+          "duration": 3107,
+          "original_duration": 3107,
+          "cid": 43356259008,
+          "aid": 117564059424819,
+          "segment_title": "Lecture 19 - Dynamic Programming I - Fibonacci, Shortest Paths [动态规划 I - 斐波那契数列,",
+          "page_count": 47,
+          "kind": "original",
+          "views": 65,
+          "pic": "https://i2.hdslb.com/bfs/archive/8e9369afae4c95a962213ab6d229284588a6ee64.jpg",
+          "checked_at": "2026-11-27T12:12:44.786685+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[MIT OpenCourseWare]《Lecture 19: Dynamic Programming I: Fibonacci, Shortest Paths》（3107秒）。B站BV号BV1rC4h6tEC1第19P《MIT 6.006 Introduction to Algorithms [算法导论], Fall 2011 - P19 Lecture 19 - Dynamic Programming I - Fibonacci, Shortest Paths [动态规划 I - 斐波那契数列,》，UP主[syxxzzr]，时长3107秒对齐（相差0秒），CID 43356259008。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T11:37:40.860119+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -44990,9 +45156,41 @@
     },
     "WlT3UhC7NwQ": {
       "vid": "WlT3UhC7NwQ",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:40:19.249779+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1emFUzyEmc",
+          "page": 89,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Y Combinator]《Chase Adam at Startup School 2013》（1556秒）。B站BV号BV1emFUzyEmc第89P《【搬运】Y Combinator - P89 Chase Adam at Startup School 2013》，UP主[天驱姬野的万花筒]，时长1556秒对齐（相差0秒），CID 35968650243。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "【搬运】Y Combinator",
+          "up": "天驱姬野的万花筒",
+          "duration": 1556,
+          "original_duration": 1556,
+          "cid": 35968650243,
+          "aid": 116045553606610,
+          "segment_title": "Chase Adam at Startup School 2013",
+          "page_count": 92,
+          "kind": "original",
+          "views": 141,
+          "pic": "https://i0.hdslb.com/bfs/archive/faee228afdc3fdcd0cdc61ad4c9e3a31762a935e.jpg",
+          "checked_at": "2026-11-27T12:11:46.023168+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Y Combinator]《Chase Adam at Startup School 2013》（1556秒）。B站BV号BV1emFUzyEmc第89P《【搬运】Y Combinator - P89 Chase Adam at Startup School 2013》，UP主[天驱姬野的万花筒]，时长1556秒对齐（相差0秒），CID 35968650243。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T11:40:18.694042+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -47221,9 +47419,41 @@
     },
     "qOTYgcdNrXE": {
       "vid": "qOTYgcdNrXE",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T11:43:36.716018+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 48,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《The Future of War, and How It Affects YOU (Multi-Domain Operations) - Smarter Every Day 211》（1691秒）。B站BV号BV1bqRbYkEbM第48P《Smarter Every Day 300+集 - P48 The Future of War, and How It Affects YOU (Multi-Domain Operations) -》，UP主[沐沐麻麻资源]，时长1691秒对齐（相差0秒），CID 28772533915。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 1691,
+          "original_duration": 1691,
+          "cid": 28772533915,
+          "aid": 114130702830435,
+          "segment_title": "The Future of War, and How It Affects YOU (Multi-Domain Operations) -",
+          "page_count": 100,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:13.488667+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《The Future of War, and How It Affects YOU (Multi-Domain Operations) - Smarter Every Day 211》（1691秒）。B站BV号BV1bqRbYkEbM第48P《Smarter Every Day 300+集 - P48 The Future of War, and How It Affects YOU (Multi-Domain Operations) -》，UP主[沐沐麻麻资源]，时长1691秒对齐（相差0秒），CID 28772533915。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T11:43:35.977870+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -52417,9 +52647,41 @@
     },
     "ImoQqNyRL8Y": {
       "vid": "ImoQqNyRL8Y",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:12:51.336764+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 71,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMMERSION) - Smarter Every Day 189》（557秒）。B站BV号BV1bqRbYkEbM第71P《Smarter Every Day 300+集 - P71 The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMME》，UP主[沐沐麻麻资源]，时长557秒对齐（相差0秒），CID 28772599318。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 557,
+          "original_duration": 557,
+          "cid": 28772599318,
+          "aid": 114130702830435,
+          "segment_title": "The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMME",
+          "page_count": 100,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:19.346951+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMMERSION) - Smarter Every Day 189》（557秒）。B站BV号BV1bqRbYkEbM第71P《Smarter Every Day 300+集 - P71 The Incredible Sounds of the Falcon Heavy Launch (BINAURAL AUDIO IMME》，UP主[沐沐麻麻资源]，时长557秒对齐（相差0秒），CID 28772599318。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T16:12:48.234668+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -61161,9 +61423,41 @@
     },
     "AnaASTBn_K4": {
       "vid": "AnaASTBn_K4",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:29:48.781002+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 52,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《How does a whip break the sound barrier? (Slow Motion Shockwave formation) - Smarter Every Day 207》（681秒）。B站BV号BV1bqRbYkEbM第52P《Smarter Every Day 300+集 - P52 How does a whip break the sound barrier (Slow Motion Shockwave format》，UP主[沐沐麻麻资源]，时长681秒对齐（相差0秒），CID 28772535049。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 681,
+          "original_duration": 681,
+          "cid": 28772535049,
+          "aid": 114130702830435,
+          "segment_title": "How does a whip break the sound barrier (Slow Motion Shockwave format",
+          "page_count": 100,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:13.490540+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《How does a whip break the sound barrier? (Slow Motion Shockwave formation) - Smarter Every Day 207》（681秒）。B站BV号BV1bqRbYkEbM第52P《Smarter Every Day 300+集 - P52 How does a whip break the sound barrier (Slow Motion Shockwave format》，UP主[沐沐麻麻资源]，时长681秒对齐（相差0秒），CID 28772535049。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T16:29:47.445490+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -62156,8 +62450,15 @@
     "HQKy1KJpSVc": {
       "vid": "HQKy1KJpSVc",
       "status": "review",
-      "completed_at": "2026-11-07T01:31:16.366417+00:00",
-      "candidates": []
+      "completed_at": "2026-11-27T12:00:45.685793+00:00",
+      "candidates": [],
+      "searched_at": "2026-11-27T12:00:45.685774+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "How Does Kodak Make Film? (Kodak Factory Tour Part 1 of 3) - Smarter Every Day 271",
+        "聪明每一天271 柯达 胶片 工厂 第一部分"
+      ],
+      "search_result_limit": 20
     },
     "HStF1RJOyxI": {
       "vid": "HStF1RJOyxI",
@@ -63876,8 +64177,15 @@
     "QVuU2YCwHjw": {
       "vid": "QVuU2YCwHjw",
       "status": "review",
-      "completed_at": "2026-11-07T01:31:27.872275+00:00",
-      "candidates": []
+      "completed_at": "2026-11-27T12:02:38.692755+00:00",
+      "candidates": [],
+      "searched_at": "2026-11-27T12:00:54.606672+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Ptolemy and Homer (Simpson)",
+        "Santiago Ginnobili Ptolemy and Homer (Simpson)"
+      ],
+      "search_result_limit": 20
     },
     "TjDEsGZLbio": {
       "vid": "TjDEsGZLbio",
@@ -64356,9 +64664,40 @@
     },
     "SYeeTvitvFU": {
       "vid": "SYeeTvitvFU",
-      "status": "review",
-      "completed_at": "2026-11-07T01:31:38.521763+00:00",
-      "candidates": []
+      "status": "confirmed",
+      "completed_at": "2026-11-27T12:04:29.745370+00:00",
+      "candidates": [
+        {
+          "bvid": "BV1VAgM6zEAe",
+          "status": "confirmed",
+          "evidence": [
+            "explicit original URL or labeled YouTube ID in Bilibili description"
+          ],
+          "flags": [],
+          "reason": "explicit source URL, segment and duration verified",
+          "page": 1,
+          "title": "【熟肉】这座英国十字路口为何如此危险-Tom Scott",
+          "up": "LVideoRoll",
+          "duration": 252,
+          "original_duration": 252,
+          "cid": 40918518922,
+          "aid": 117095236896536,
+          "segment_title": "【熟肉】这座英国十字路口为何如此危险-Tom Scott",
+          "page_count": 1,
+          "kind": "sub_zh",
+          "views": 12,
+          "pic": "https://i1.hdslb.com/bfs/archive/63fd23657d0197b3321cdeb576d21d1989e83139.jpg",
+          "checked_at": "2026-11-27T12:03:11.671360+00:00",
+          "availability": "available"
+        }
+      ],
+      "searched_at": "2026-11-27T12:02:47.559168+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "为什么这个英国十字路口如此危险 Tom Scott",
+        "British crossroads dangerous Tom Scott"
+      ],
+      "search_result_limit": 20
     },
     "SrKj4hYic5A": {
       "vid": "SrKj4hYic5A",
@@ -66032,8 +66371,15 @@
     "cjuGCJJUGsg": {
       "vid": "cjuGCJJUGsg",
       "status": "review",
-      "completed_at": "2026-11-07T01:32:11.858114+00:00",
-      "candidates": []
+      "completed_at": "2026-11-27T12:06:00.856678+00:00",
+      "candidates": [],
+      "searched_at": "2026-11-27T12:04:38.895110+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Climate Change Debate: Last Week Tonight with John Oliver (HBO)",
+        "LastWeekTonight Climate Change Debate: Last Week Tonight with John Oliver (HBO)"
+      ],
+      "search_result_limit": 20
     },
     "ckSoDW2-wrc": {
       "vid": "ckSoDW2-wrc",
@@ -66569,9 +66915,41 @@
     },
     "i1vbvikDiI8": {
       "vid": "i1vbvikDiI8",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T16:43:34.827976+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1CR4y1t7Z9",
+          "page": 1,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Nuno Afonso]《The Joy of Programming in Jai - Part 1: Hello World》（828秒）。B站BV号BV1CR4y1t7Z9第1P《【机翻中英文】使用Jai编程的乐趣 The Joy of Programming in Jai -Nuno Afonso - P1 Part 1 Hello World》，UP主[两仪Cheese]，时长828秒对齐（相差0秒），CID 441799206。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "【机翻中英文】使用Jai编程的乐趣 The Joy of Programming in Jai -Nuno Afonso",
+          "up": "两仪Cheese",
+          "duration": 828,
+          "original_duration": 828,
+          "cid": 441799206,
+          "aid": 336724591,
+          "segment_title": "Part 1 Hello World",
+          "page_count": 11,
+          "kind": "sub_zh",
+          "views": 1196,
+          "pic": "https://i0.hdslb.com/bfs/archive/0e77fdf1fd12580b4e7fef757521015b7a8d9c8f.png",
+          "checked_at": "2026-11-27T12:12:16.926910+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Nuno Afonso]《The Joy of Programming in Jai - Part 1: Hello World》（828秒）。B站BV号BV1CR4y1t7Z9第1P《【机翻中英文】使用Jai编程的乐趣 The Joy of Programming in Jai -Nuno Afonso - P1 Part 1 Hello World》，UP主[两仪Cheese]，时长828秒对齐（相差0秒），CID 441799206。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T16:43:31.555351+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -77260,9 +77638,41 @@
     },
     "5d6SEQQbwtU": {
       "vid": "5d6SEQQbwtU",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T17:29:36.715433+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1bqRbYkEbM",
+          "page": 23,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[SmarterEveryDay]《How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) - Smarter Every Day 237》（2080秒）。B站BV号BV1bqRbYkEbM第23P《Smarter Every Day 300+集 - P23 How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) -》，UP主[沐沐麻麻资源]，时长2080秒对齐（相差0秒），CID 28772403481。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Smarter Every Day 300+集",
+          "up": "沐沐麻麻资源",
+          "duration": 2080,
+          "original_duration": 2080,
+          "cid": 28772403481,
+          "aid": 114130702830435,
+          "segment_title": "How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) -",
+          "page_count": 100,
+          "kind": "original",
+          "views": 1399,
+          "pic": "https://i0.hdslb.com/bfs/archive/350125a2fd56a2ac828727bc522942e825c2cac1.png",
+          "checked_at": "2026-11-27T12:12:12.410340+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[SmarterEveryDay]《How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) - Smarter Every Day 237》（2080秒）。B站BV号BV1bqRbYkEbM第23P《Smarter Every Day 300+集 - P23 How I Boarded a US NAVY NUCLEAR SUBMARINE in the Arctic (ICEX 2020) -》，UP主[沐沐麻麻资源]，时长2080秒对齐（相差0秒），CID 28772403481。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T17:29:32.696058+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -85412,9 +85822,41 @@
     },
     "aNR4n0i2ZlM": {
       "vid": "aNR4n0i2ZlM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T18:17:18.818069+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1yW411a7K2",
+          "page": 6,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Inigo Quilez]《Making a heart with Maths》（614秒）。B站BV号BV1yW411a7K2第6P《formulanimations tutorial by  Inigo Quilez - P6 formulanimations tutorial -- making a heart with maths》，UP主[AlexarJING]，时长613秒对齐（相差1秒），CID 27559917。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "formulanimations tutorial by  Inigo Quilez",
+          "up": "AlexarJING",
+          "duration": 613,
+          "original_duration": 614,
+          "cid": 27559917,
+          "aid": 16869894,
+          "segment_title": "formulanimations tutorial -- making a heart with maths",
+          "page_count": 10,
+          "kind": "original",
+          "views": 482,
+          "pic": "https://i2.hdslb.com/bfs/archive/d4d93fc6611b7bb3d98d72d33a4a98515cb657a1.jpg",
+          "checked_at": "2026-11-27T12:12:01.767169+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Inigo Quilez]《Making a heart with Maths》（614秒）。B站BV号BV1yW411a7K2第6P《formulanimations tutorial by  Inigo Quilez - P6 formulanimations tutorial -- making a heart with maths》，UP主[AlexarJING]，时长613秒对齐（相差1秒），CID 27559917。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T18:17:13.075201+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -94663,9 +95105,41 @@
     },
     "-kFOXP026eE": {
       "vid": "-kFOXP026eE",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:30:47.626594+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 16,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[TalkReelTV]《Richard Feynman Messenger Lectures at Cornell   The Character of Physical Law   Part 1 The Law of Gravitation》（3364秒）。B站BV号BV1rM4m1r7Ku第16P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P16 Richard Feynman - The.Character of Physical Law - Part 1 The Law of Gravitation》，UP主[MathCraftHorizon]，时长3364秒对齐（相差0秒），CID 1544794783。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 3364,
+          "original_duration": 3364,
+          "cid": 1544794783,
+          "aid": 1304714974,
+          "segment_title": "Richard Feynman - The.Character of Physical Law - Part 1 The Law of Gravitation",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8705,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-27T12:13:02.904971+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[TalkReelTV]《Richard Feynman Messenger Lectures at Cornell   The Character of Physical Law   Part 1 The Law of Gravitation》（3364秒）。B站BV号BV1rM4m1r7Ku第16P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P16 Richard Feynman - The.Character of Physical Law - Part 1 The Law of Gravitation》，UP主[MathCraftHorizon]，时长3364秒对齐（相差0秒），CID 1544794783。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T19:30:38.047301+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -95992,9 +96466,41 @@
     },
     "4eRCygdW--c": {
       "vid": "4eRCygdW--c",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:46:05.681940+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1rM4m1r7Ku",
+          "page": 25,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Muon Ray]《Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"》（4787秒）。B站BV号BV1rM4m1r7Ku第25P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P25 Richard Feynman Tiny Machines Nanotechnology Lecture - aka Theres Plenty of Room》，UP主[MathCraftHorizon]，时长4787秒对齐（相差0秒），CID 1544797663。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Feynman's Lectures(失传的费曼访谈&讲义)-32P",
+          "up": "MathCraftHorizon",
+          "duration": 4787,
+          "original_duration": 4787,
+          "cid": 1544797663,
+          "aid": 1304714974,
+          "segment_title": "Richard Feynman Tiny Machines Nanotechnology Lecture - aka Theres Plenty of Room",
+          "page_count": 32,
+          "kind": "original",
+          "views": 8705,
+          "pic": "https://i1.hdslb.com/bfs/archive/256388ea211527bc2bd94fd9214348e1a28ea44f.jpg",
+          "checked_at": "2026-11-27T12:13:01.224503+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Muon Ray]《Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"》（4787秒）。B站BV号BV1rM4m1r7Ku第25P《Feynman's Lectures(失传的费曼访谈&讲义)-32P - P25 Richard Feynman Tiny Machines Nanotechnology Lecture - aka Theres Plenty of Room》，UP主[MathCraftHorizon]，时长4787秒对齐（相差0秒），CID 1544797663。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T19:46:04.022417+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -96942,9 +97448,41 @@
     },
     "8eT1jaHmlx8": {
       "vid": "8eT1jaHmlx8",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:55:00.031714+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV18T411J7gs",
+          "page": 5,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Matroid]《Jim Keller - Moore's Law in the age of AI Chips》（1866秒）。B站BV号BV18T411J7gs第5P《【中英机翻】Jim Keller 访谈合集，转载Lex Fridman播客和讲座 - P5 Jim Keller - Moore's Law in the age of AI Chips》，UP主[支棱不起来的熊]，时长1866秒对齐（相差0秒），CID 775320784。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "【中英机翻】Jim Keller 访谈合集，转载Lex Fridman播客和讲座",
+          "up": "支棱不起来的熊",
+          "duration": 1866,
+          "original_duration": 1866,
+          "cid": 775320784,
+          "aid": 470919171,
+          "segment_title": "Jim Keller - Moore's Law in the age of AI Chips",
+          "page_count": 6,
+          "kind": "sub_zh",
+          "views": 1034,
+          "pic": "https://i1.hdslb.com/bfs/archive/7faddc5d23a71fdb026042d91dbf7ede32f3fb73.png",
+          "checked_at": "2026-11-27T12:12:36.295367+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Matroid]《Jim Keller - Moore's Law in the age of AI Chips》（1866秒）。B站BV号BV18T411J7gs第5P《【中英机翻】Jim Keller 访谈合集，转载Lex Fridman播客和讲座 - P5 Jim Keller - Moore's Law in the age of AI Chips》，UP主[支棱不起来的熊]，时长1866秒对齐（相差0秒），CID 775320784。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T19:54:50.787924+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -98543,9 +99081,41 @@
     },
     "E1AxVXt2Gv4": {
       "vid": "E1AxVXt2Gv4",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T20:14:38.004119+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV134411z7sk",
+          "page": 22,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Lex Fridman]《Marcus Hutter: Universal Artificial Intelligence, AIXI, and AGI | Lex Fridman Podcast #75》（5996秒）。B站BV号BV134411z7sk第22P《Lex Fridman的 AI 专家访谈系列 - P22 Marcus Hutter访谈：通用人工智能、AIXI和AGI》，UP主[爱可可-爱生活]，时长5996秒对齐（相差0秒），CID 157132671。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Lex Fridman的 AI 专家访谈系列",
+          "up": "爱可可-爱生活",
+          "duration": 5996,
+          "original_duration": 5996,
+          "cid": 157132671,
+          "aid": 65677422,
+          "segment_title": "Marcus Hutter访谈：通用人工智能、AIXI和AGI",
+          "page_count": 55,
+          "kind": "original",
+          "views": 24820,
+          "pic": "https://i2.hdslb.com/bfs/archive/c8d9960b8491166d751f0abaf26ad6d99fb0c715.jpg",
+          "checked_at": "2026-11-27T12:12:29.903763+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Lex Fridman]《Marcus Hutter: Universal Artificial Intelligence, AIXI, and AGI | Lex Fridman Podcast #75》（5996秒）。B站BV号BV134411z7sk第22P《Lex Fridman的 AI 专家访谈系列 - P22 Marcus Hutter访谈：通用人工智能、AIXI和AGI》，UP主[爱可可-爱生活]，时长5996秒对齐（相差0秒），CID 157132671。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T20:14:33.950356+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -106003,9 +106573,41 @@
     },
     "c6SUOeAqOjU": {
       "vid": "c6SUOeAqOjU",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T12:11:42.281457+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1PukSBUEFZ",
+          "page": 3,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[TheTedNelson]《Computers for Cynics 2 - It All Went Wrong at Xerox PARC》（842秒）。B站BV号BV1PukSBUEFZ第3P《Computers for Cynics 0 - The Myth of Technology - P3 Computers for Cynics 2 - It All Went Wrong at Xerox PARC》，UP主[暴力美学时代]，时长841秒对齐（相差1秒），CID 33847248536。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Computers for Cynics 0 - The Myth of Technology",
+          "up": "暴力美学时代",
+          "duration": 841,
+          "original_duration": 842,
+          "cid": 33847248536,
+          "aid": 115517809496235,
+          "segment_title": "Computers for Cynics 2 - It All Went Wrong at Xerox PARC",
+          "page_count": 8,
+          "kind": "original",
+          "views": 11,
+          "pic": "https://i1.hdslb.com/bfs/archive/eedb8fdf07f10cbd3e5280e46291e6e550bdfb4f.jpg",
+          "checked_at": "2026-11-27T12:12:39.535435+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[TheTedNelson]《Computers for Cynics 2 - It All Went Wrong at Xerox PARC》（842秒）。B站BV号BV1PukSBUEFZ第3P《Computers for Cynics 0 - The Myth of Technology - P3 Computers for Cynics 2 - It All Went Wrong at Xerox PARC》，UP主[暴力美学时代]，时长841秒对齐（相差1秒），CID 33847248536。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T12:11:23.753535+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -108069,9 +108671,41 @@
     },
     "hcRxFRgNpns": {
       "vid": "hcRxFRgNpns",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T13:31:43.595087+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1CW411M7kr",
+          "page": 8,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Greylock]《Blitzscaling 08: Eric Schmidt on Structuring Teams and Scaling Google》（4959秒）。B站BV号BV1CW411M7kr第8P《斯坦福创业课程－技术驱动的闪电式扩张 Blitzscaling - P8 Blitzscaling 08- Eric Schmidt on Structuring Teams and Scaling Google》，UP主[wakaka123456]，时长4958秒对齐（相差1秒），CID 34982070。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "斯坦福创业课程－技术驱动的闪电式扩张 Blitzscaling",
+          "up": "wakaka123456",
+          "duration": 4958,
+          "original_duration": 4959,
+          "cid": 34982070,
+          "aid": 21292241,
+          "segment_title": "Blitzscaling 08- Eric Schmidt on Structuring Teams and Scaling Google",
+          "page_count": 20,
+          "kind": "original",
+          "views": 3116,
+          "pic": "https://i1.hdslb.com/bfs/archive/d97f29ff4c29a30ca935931e6324f2915de5cf30.jpg",
+          "checked_at": "2026-11-27T12:12:42.999332+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Greylock]《Blitzscaling 08: Eric Schmidt on Structuring Teams and Scaling Google》（4959秒）。B站BV号BV1CW411M7kr第8P《斯坦福创业课程－技术驱动的闪电式扩张 Blitzscaling - P8 Blitzscaling 08- Eric Schmidt on Structuring Teams and Scaling Google》，UP主[wakaka123456]，时长4958秒对齐（相差1秒），CID 34982070。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T13:31:34.441099+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -108626,9 +109260,41 @@
     },
     "jNa3axo40qM": {
       "vid": "jNa3axo40qM",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T13:40:22.577606+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1GJ411e7P7",
+          "page": 13,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[emacsrocks]《Emacs Rocks! Episode 13: multiple-cursors》（236秒）。B站BV号BV1GJ411e7P7第13P《Emacs Rocks! - P13 Emacs Rocks! Episode 13 multiple-cursors》，UP主[Iammyself001]，时长236秒对齐（相差0秒），CID 138474029。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Emacs Rocks!",
+          "up": "Iammyself001",
+          "duration": 236,
+          "original_duration": 236,
+          "cid": 138474029,
+          "aid": 80905178,
+          "segment_title": "Emacs Rocks! Episode 13 multiple-cursors",
+          "page_count": 17,
+          "kind": "original",
+          "views": 181,
+          "pic": "https://i0.hdslb.com/bfs/archive/a6fb6ee6958b904e70543bf539109d86d2d27c95.jpg",
+          "checked_at": "2026-11-27T12:11:57.631735+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[emacsrocks]《Emacs Rocks! Episode 13: multiple-cursors》（236秒）。B站BV号BV1GJ411e7P7第13P《Emacs Rocks! - P13 Emacs Rocks! Episode 13 multiple-cursors》，UP主[Iammyself001]，时长236秒对齐（相差0秒），CID 138474029。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T13:39:53.130456+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -109060,9 +109726,41 @@
     },
     "kTXTPe3wahc": {
       "vid": "kTXTPe3wahc",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T13:44:05.707526+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV136m8BsEdZ",
+          "page": 4,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Veritasium]《Why Parallel Universes Are Probably Real》（1200秒）。B站BV号BV136m8BsEdZ第4P《Veritasium【中英⚡物理轶闻录|Physics】 - P4 P4 Parallel Worlds Probably Exist. Here’s Why》，UP主[常青藤中英字幕课程]，时长1200秒对齐（相差0秒），CID 34642723207。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Veritasium【中英⚡物理轶闻录|Physics】",
+          "up": "常青藤中英字幕课程",
+          "duration": 1200,
+          "original_duration": 1200,
+          "cid": 34642723207,
+          "aid": 115696017218443,
+          "segment_title": "P4 Parallel Worlds Probably Exist. Here’s Why",
+          "page_count": 35,
+          "kind": "sub_zh",
+          "views": 7017,
+          "pic": "https://i0.hdslb.com/bfs/archive/536264fe3c2f1dc7fce96fa7cb25fcc6305e29b2.jpg",
+          "checked_at": "2026-11-27T12:12:26.713506+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Veritasium]《Why Parallel Universes Are Probably Real》（1200秒）。B站BV号BV136m8BsEdZ第4P《Veritasium【中英⚡物理轶闻录|Physics】 - P4 P4 Parallel Worlds Probably Exist. Here’s Why》，UP主[常青藤中英字幕课程]，时长1200秒对齐（相差0秒），CID 34642723207。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T13:43:46.141417+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -111322,9 +112020,41 @@
     },
     "s65BigoMV_I": {
       "vid": "s65BigoMV_I",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T14:14:22.634429+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Va411D7G7",
+          "page": 5,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[TensorFlow]《Swift for TensorFlow: The Next-Generation Machine Learning Framework (TF Dev Summit '19)》（1882秒）。B站BV号BV1Va411D7G7第5P《【Chris Lattner访谈合集】转载Lex Fridman播客和演讲 - P5 Swift for TensorFlow The Next-Generation Machine Learning Framework (TF Dev Summ》，UP主[支棱不起来的熊]，时长1882秒对齐（相差0秒），CID 779903020。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "【Chris Lattner访谈合集】转载Lex Fridman播客和演讲",
+          "up": "支棱不起来的熊",
+          "duration": 1882,
+          "original_duration": 1882,
+          "cid": 779903020,
+          "aid": 258658798,
+          "segment_title": "Swift for TensorFlow The Next-Generation Machine Learning Framework (TF Dev Summ",
+          "page_count": 7,
+          "kind": "original",
+          "views": 485,
+          "pic": "https://i1.hdslb.com/bfs/archive/eec7d5b5a40e51eaa019e103c7c3094e4ad0c53f.png",
+          "checked_at": "2026-11-27T12:12:06.260902+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[TensorFlow]《Swift for TensorFlow: The Next-Generation Machine Learning Framework (TF Dev Summit '19)》（1882秒）。B站BV号BV1Va411D7G7第5P《【Chris Lattner访谈合集】转载Lex Fridman播客和演讲 - P5 Swift for TensorFlow The Next-Generation Machine Learning Framework (TF Dev Summ》，UP主[支棱不起来的熊]，时长1882秒对齐（相差0秒），CID 779903020。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T14:14:17.568473+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -113879,9 +114609,40 @@
     },
     "-e1_QhJ1EhQ": {
       "vid": "-e1_QhJ1EhQ",
-      "status": "review",
-      "completed_at": null,
-      "candidates": []
+      "status": "confirmed",
+      "completed_at": "2026-11-27T11:53:40.737019+00:00",
+      "candidates": [
+        {
+          "bvid": "BV1sT41117iR",
+          "status": "confirmed",
+          "evidence": [
+            "explicit original URL or labeled YouTube ID in Bilibili description"
+          ],
+          "flags": [],
+          "reason": "explicit source URL, segment and duration verified",
+          "page": 1,
+          "title": "Atlas Gets a Grip Boston Dynamics",
+          "up": "Justmine7355",
+          "duration": 81,
+          "original_duration": 81,
+          "cid": 972251502,
+          "aid": 480533000,
+          "segment_title": "Atlas Gets a Grip Boston Dynamics",
+          "page_count": 1,
+          "kind": "original",
+          "views": 122,
+          "pic": "https://i2.hdslb.com/bfs/archive/5cbb9369235987397b4f16c15eda8326bbc4be17.jpg",
+          "checked_at": "2026-11-27T11:53:12.023525+00:00",
+          "availability": "available"
+        }
+      ],
+      "searched_at": "2026-11-27T11:51:30.654939+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Atlas Gets a Grip | Boston Dynamics",
+        "Boston Dynamics Atlas Gets a Grip | Boston Dynamics"
+      ],
+      "search_result_limit": 20
     },
     "-i0hat7pdpk": {
       "vid": "-i0hat7pdpk",
@@ -127214,9 +127975,41 @@
     },
     "UnJ3amzJM94": {
       "vid": "UnJ3amzJM94",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T20:11:32.796977+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1GE41117Ux",
+          "page": 37,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Android Developers]《Preparing for scoped storage (Android Dev Summit '19)》（2143秒）。B站BV号BV1GE41117Ux第37P《Android Dev Summit '19 - P37 37-Preparing for Scoped Storage (Android Dev Summit '19)》，UP主[VikingDen7]，时长2143秒对齐（相差0秒），CID 125405101。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Android Dev Summit '19",
+          "up": "VikingDen7",
+          "duration": 2143,
+          "original_duration": 2143,
+          "cid": 125405101,
+          "aid": 73312180,
+          "segment_title": "37-Preparing for Scoped Storage (Android Dev Summit '19)",
+          "page_count": 59,
+          "kind": "original",
+          "views": 462,
+          "pic": "https://i2.hdslb.com/bfs/archive/d974e8d68cd8fa2e5aa5f46df60eab0b027f5586.jpg",
+          "checked_at": "2026-11-27T12:12:48.186173+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Android Developers]《Preparing for scoped storage (Android Dev Summit '19)》（2143秒）。B站BV号BV1GE41117Ux第37P《Android Dev Summit '19 - P37 37-Preparing for Scoped Storage (Android Dev Summit '19)》，UP主[VikingDen7]，时长2143秒对齐（相差0秒），CID 125405101。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T20:11:26.696456+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -132233,7 +133026,7 @@
     "ebjkD1Om4uw": {
       "vid": "ebjkD1Om4uw",
       "status": "review",
-      "completed_at": "2026-11-09T02:31:24.653940+00:00",
+      "completed_at": "2026-11-27T11:54:19.762412+00:00",
       "candidates": [],
       "searched_at": "2026-11-12T11:24:53.259018+00:00",
       "search_session_version": 2,
@@ -132241,8 +133034,7 @@
         "StrictlyVC in conversation with Sam Altman, part two (OpenAI)",
         "Connie Loizos StrictlyVC in conversation with Sam Altman, part two (OpenAI)"
       ],
-      "search_result_limit": 20,
-      "last_error": "API 62002"
+      "search_result_limit": 20
     },
     "eblPwXFb7TE": {
       "vid": "eblPwXFb7TE",
@@ -135867,7 +136659,7 @@
     "mwdo17GT6sg": {
       "vid": "mwdo17GT6sg",
       "status": "review",
-      "completed_at": "2026-11-09T06:40:08.726077+00:00",
+      "completed_at": "2026-11-27T11:55:09.699839+00:00",
       "candidates": [],
       "searched_at": "2026-11-12T14:11:30.955107+00:00",
       "search_session_version": 2,
@@ -135875,8 +136667,7 @@
         "The Big Short (2015) - FrontPoint Partners confronts Morgan Stanley Risk Assessors and S&P",
         "Extractor The Big Short (2015) - FrontPoint Partners confronts Morgan Stanley Risk Assessors and S&P"
       ],
-      "search_result_limit": 20,
-      "last_error": "API 62002"
+      "search_result_limit": 20
     },
     "n-FMpNBfna8": {
       "vid": "n-FMpNBfna8",
@@ -136162,7 +136953,7 @@
     "o48KzPa42_o": {
       "vid": "o48KzPa42_o",
       "status": "review",
-      "completed_at": "2026-11-09T07:01:26.956562+00:00",
+      "completed_at": "2026-11-27T11:56:54.576775+00:00",
       "candidates": [],
       "searched_at": "2026-11-12T14:25:02.638696+00:00",
       "search_session_version": 2,
@@ -136170,8 +136961,7 @@
         "The smartest programmer who has ever lived",
         "Bilbo Swaggins The smartest programmer who has ever lived"
       ],
-      "search_result_limit": 20,
-      "last_error": "API 62002"
+      "search_result_limit": 20
     },
     "o4TdHrMi6do": {
       "vid": "o4TdHrMi6do",
@@ -136773,9 +137563,41 @@
     },
     "psL_5RIBqnY": {
       "vid": "psL_5RIBqnY",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-12T15:01:39.263423+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1m4411q75C",
+          "page": 48,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[Apple]《WWDC 2019 Keynote — Apple》（8253秒）。B站BV号BV1m4411q75C第48P《【合集】Apple苹果发布会 - P48 WWDC 2019开发者大会（中英字幕）》，UP主[新世东东]，时长8253秒对齐（相差0秒），CID 161075486。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "【合集】Apple苹果发布会",
+          "up": "新世东东",
+          "duration": 8253,
+          "original_duration": 8253,
+          "cid": 161075486,
+          "aid": 65959637,
+          "segment_title": "WWDC 2019开发者大会（中英字幕）",
+          "page_count": 76,
+          "kind": "original",
+          "views": 288620,
+          "pic": "https://i2.hdslb.com/bfs/archive/bc526d770d927338048edda4da9a4b8b3f9cd091.jpg",
+          "checked_at": "2026-11-27T12:12:22.708260+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:13:10.779216+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[Apple]《WWDC 2019 Keynote — Apple》（8253秒）。B站BV号BV1m4411q75C第48P《【合集】Apple苹果发布会 - P48 WWDC 2019开发者大会（中英字幕）》，UP主[新世东东]，时长8253秒对齐（相差0秒），CID 161075486。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-12T15:01:34.959331+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -140001,7 +140823,7 @@
     "xAxtxPAUcwQ": {
       "vid": "xAxtxPAUcwQ",
       "status": "review",
-      "completed_at": null,
+      "completed_at": "2026-11-27T11:57:02.104700+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T14:29:01.236694+00:00",
       "search_session_version": 2,
@@ -140009,8 +140831,7 @@
         "Qwest commercial 1999 - Every Movie",
         "Greg Nielsen Qwest commercial 1999 - Every Movie"
       ],
-      "search_result_limit": 20,
-      "last_error": "URLError"
+      "search_result_limit": 20
     },
     "xC5uEe5OzNQ": {
       "vid": "xC5uEe5OzNQ",
@@ -140080,7 +140901,7 @@
     "xNzXze5Yza8": {
       "vid": "xNzXze5Yza8",
       "status": "review",
-      "completed_at": null,
+      "completed_at": "2026-11-27T11:57:55.416549+00:00",
       "candidates": [],
       "searched_at": "2026-11-10T14:34:40.404137+00:00",
       "search_session_version": 2,
@@ -140088,8 +140909,7 @@
         "Cadillac ELR Coupe 2014 Commercial",
         "Nenor Cadillac ELR Coupe 2014 Commercial"
       ],
-      "search_result_limit": 20,
-      "last_error": "URLError"
+      "search_result_limit": 20
     },
     "xO1zxPRRf4g": {
       "vid": "xO1zxPRRf4g",

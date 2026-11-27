@@ -1204,3 +1204,29 @@
 - 单元测试：79 项 Python 单元测试全部通过（Ran 79 tests in 3.071s, OK）。
 - 浏览器场景测试：15 项端到端场景全部通过（2062 条原片渲染正常，无页面错误）。
 - 分支合并准备就绪，合并至 `main`。
+
+
+## 2026-11-27 增量推进（Round 20）
+
+### 1. 目标与执行
+- 承接 Round 19 基线（确认原片 2,062 条、2,521 个发布版本，覆盖率 31.95%）。
+- 通过 `search_health.py` 验证 B站匿名搜索会话健康后，完成离线线索整理与核验：`verify-leads` 确认 1 条明确原片线索（`ZQFzMfHIxng` → `BV1Q1421B7Gj`）。
+- 运行 `match --expand-review --limit 20 --delay 3` 补查待审队列中尚需扩大候选检查的条目（20/20 完成，0 请求错误），新增确认 2 条原片（`-e1_QhJ1EhQ`、`SYeeTvitvFU`），尚需扩大检查待审条目降至 2 条。
+- 离线扫描 `data/work/http/` 缓存中的合集分P与单P元数据，经人工核验原片频道、标题、分P名称及严格时长对齐（0–1 秒偏差，0 冲突分段）后选取 30 条高置信度候选；其中 2 条因 B站视频不可用（`ObiqJzfyACM`、`PMotykw0SIk`）预检跳过，28 条入库执行真实无头 Playwright 流媒体播放烟测。
+- 严格执行质量拦截与回退机制：在真实播放测试中拦截并回退 6 条异常条目（1 条 16.7s 试看截断 `SIOQgY1tqrU` 标记 `media duration mismatch during stream playback`，2 条流媒体元数据未就绪 `ZxYOEwM6Wbk`、`gM95HHI4gLk` 及 3 条未推进播放进度 `4WO5kJChg3w`、`cOubCHLXT6A`、`Og847HVwRSI` 标记 `stream playback verification failed; reverted to review`），全部退回待审池，确保新增发布条目均在实播中观察到 `playing=true`、匹配时长与对应 CID。
+
+### 2. 指标前后变化
+- 原片总库：6,454
+- 完成处理条数：6,410（`not_processed`: 44）
+- 确认原片：2,062 → **2,086**（**净增 +24 条原片**）
+- 发布版本：2,521 → **2,546**（**净增 +25 个发布版本**）
+- 全库覆盖率：31.95% → **32.32%**（已处理匹配率：32.14% → **32.50%**）
+- 冲突分段数：0（无任何跨原片分段冲突）
+- 补充来源复核证据账本：`reports/manual-identity-reviews.json` 累计记录并保留由 Codex 署名的内容与元数据核验依据（明确标注未做逐帧比较）。
+
+### 3. 验收状态
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2086 originals, 2546 verified segments; no internal paths or credentials`）。
+- 单元测试：79 项 Python 单元测试全部通过（`Ran 79 tests in 3.293s, OK`）。
+- 语法检查：`node --check app.js` 通过。
+- 浏览器场景测试：`node tests/browser.cjs` 15 项端到端桌面/手机场景全部通过（`originals: 2086`, `page_errors: []`）。
+- 实播验证：22 条合集/单P人工复核新增条目均在 Playwright 真实流媒体播放检查（首轮 19 条通过 + 6 条复测中 3 条通过）中验证 `playing=true`、时长与分P一致且捕获对应 CID；未做逐帧比较。
