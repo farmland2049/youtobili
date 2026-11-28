@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T12:31:41.023507+00:00",
+  "updated_at": "2026-11-28T06:12:56.611014+00:00",
   "entries": {
     "zqmOSMAtadc": {
       "vid": "zqmOSMAtadc",
@@ -68500,8 +68500,15 @@
     "s9fByRmAHgU": {
       "vid": "s9fByRmAHgU",
       "status": "review",
-      "completed_at": "2026-11-07T01:32:15.094104+00:00",
-      "candidates": []
+      "completed_at": "2026-11-27T12:47:13.383602+00:00",
+      "candidates": [],
+      "searched_at": "2026-11-27T12:47:09.031521+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Jacob Appelbaum (Part 2/2) Digital Anti-Repression Workshop - April 26 2012",
+        "NewYorkRawVideos Jacob Appelbaum (Part 2/2) Digital Anti-Repression Workshop - April 26 2012"
+      ],
+      "search_result_limit": 20
     },
     "pZwvrxVavnQ": {
       "vid": "pZwvrxVavnQ",
@@ -69143,8 +69150,15 @@
     "vs41JrnGaxc": {
       "vid": "vs41JrnGaxc",
       "status": "review",
-      "completed_at": "2026-11-07T01:32:25.804512+00:00",
-      "candidates": []
+      "completed_at": "2026-11-27T12:47:58.426809+00:00",
+      "candidates": [],
+      "searched_at": "2026-11-27T12:47:22.738360+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Jonathan Haidt: The moral roots of liberals and conservatives",
+        "TED Jonathan Haidt: The moral roots of liberals and conservatives"
+      ],
+      "search_result_limit": 20
     },
     "vtWp45Eewtw": {
       "vid": "vtWp45Eewtw",
@@ -70807,7 +70821,15 @@
       "vid": "AJgY9FtDLbs",
       "status": "review",
       "completed_at": "2026-11-07T01:32:27.669528+00:00",
-      "candidates": []
+      "candidates": [],
+      "searched_at": "2026-11-27T12:48:13.015004+00:00",
+      "search_session_version": 2,
+      "search_queries": [
+        "Rocker Jack White - Serious Jibber-Jabber with Conan O'Brien | Team Coco",
+        "Team Coco Rocker Jack White - Serious Jibber-Jabber with Conan O'Brien | Team Coco"
+      ],
+      "search_result_limit": 20,
+      "last_error": "URLError"
     },
     "AtPA6nIBs5g": {
       "vid": "AtPA6nIBs5g",
@@ -117548,9 +117570,40 @@
     },
     "7d59O6cfaM0": {
       "vid": "7d59O6cfaM0",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T15:55:14.653054+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1Ts411z7tw",
+          "page": 1,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[I3D Past Projects]《holoportation: virtual 3D teleportation in real-time (Microsoft Research)》（287秒）。B站BV号BV1Ts411z7tw第1P《中文字幕版holoportation- virtual 3D teleportation in real-time (译》，UP主[译制组]，时长286秒对齐（相差1秒），CID 6843039。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "reason": "no explicit original URL; manual identity review required",
+          "title": "中文字幕版holoportation- virtual 3D teleportation in real-time (译",
+          "up": "译制组",
+          "duration": 286,
+          "original_duration": 287,
+          "cid": 6843039,
+          "aid": 4233815,
+          "segment_title": "",
+          "page_count": 1,
+          "kind": "sub_zh",
+          "views": 786,
+          "pic": "https://i2.hdslb.com/bfs/archive/ed5962ea705a8860a5f91733fda86b35057f6761.png",
+          "checked_at": "2026-11-27T12:52:35.910647+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:52:41.420592+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[I3D Past Projects]《holoportation: virtual 3D teleportation in real-time (Microsoft Research)》（287秒）。B站BV号BV1Ts411z7tw第1P《中文字幕版holoportation- virtual 3D teleportation in real-time (译》，UP主[译制组]，时长286秒对齐（相差1秒），CID 6843039。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T15:54:55.868839+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -119620,9 +119673,40 @@
     },
     "CS9ptA3Ya9E": {
       "vid": "CS9ptA3Ya9E",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-11T16:45:15.818748+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1RQ4y1i7js",
+          "page": 1,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "Codex内容与元数据复核：原片为[kevinmurphy]《Mitchell & Webb Sound - Identity Theft》（115秒）。B站BV号BV1RQ4y1i7js第1P《【自译中字】That Mitchell and Webb Sound - 身份盗窃》，UP主[Lowenergy20]，时长115秒对齐（相差0秒），CID 427154007。元数据与时长高度一致。未做逐帧比较。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required"
+          ],
+          "reason": "no explicit original URL; manual identity review required",
+          "title": "【自译中字】That Mitchell and Webb Sound - 身份盗窃",
+          "up": "Lowenergy20",
+          "duration": 115,
+          "original_duration": 115,
+          "cid": 427154007,
+          "aid": 721218815,
+          "segment_title": "Mitchell  Webb Sound - Identity Theft",
+          "page_count": 1,
+          "kind": "sub_zh",
+          "views": 372,
+          "pic": "https://i1.hdslb.com/bfs/archive/1d22717be0ff0ad6768cb208fcce10e430fea79f.jpg",
+          "checked_at": "2026-11-27T12:52:39.347566+00:00",
+          "availability": "available",
+          "manual_review": {
+            "at": "2026-11-27T12:52:41.420592+00:00",
+            "evidence": "Codex内容与元数据复核：原片为[kevinmurphy]《Mitchell & Webb Sound - Identity Theft》（115秒）。B站BV号BV1RQ4y1i7js第1P《【自译中字】That Mitchell and Webb Sound - 身份盗窃》，UP主[Lowenergy20]，时长115秒对齐（相差0秒），CID 427154007。元数据与时长高度一致。未做逐帧比较。"
+          }
+        }
+      ],
       "searched_at": "2026-11-11T16:44:32.965704+00:00",
       "search_session_version": 2,
       "search_queries": [

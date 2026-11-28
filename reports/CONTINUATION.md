@@ -1230,3 +1230,27 @@
 - 语法检查：`node --check app.js` 通过。
 - 浏览器场景测试：`node tests/browser.cjs` 15 项端到端桌面/手机场景全部通过（`originals: 2086`, `page_errors: []`）。
 - 实播验证：22 条合集/单P人工复核新增条目均在 Playwright 真实流媒体播放检查（首轮 19 条通过 + 6 条复测中 3 条通过）中验证 `playing=true`、时长与分P一致且捕获对应 CID；未做逐帧比较。
+
+
+## 2026-11-28 增量推进（Round 21，遇 412 风控停止）
+
+### 1. 执行与风控阻断
+- 承接 Round 20 基线（确认原片 2,086 条、2,546 个发布版本，覆盖率 32.32%）。
+- 运行 `match --expand-review --limit 25 --delay 3` 完成 2 条待审（`s9fByRmAHgU`、`vs41JrnGaxc`）后，第 3 条 `AJgY9FtDLbs` 遇到 `URLError` 按规则停止，未自动重试。
+- 离线扫描 `data/work/http/` 缓存中的单P与多P合集候选：第一批 11 条中 1 条预检命中 `possibly abridged`（`gRelVFm7iJE`）跳过，10 条入库后经 Playwright 实播筛选，2 条实播完全通过并保留（`7d59O6cfaM0` → `BV1Ts411z7tw` P1、`CS9ptA3Ya9E` → `BV1RQ4y1i7js` P1），8 条因流媒体未就绪或未推进播放进度退回待审池（`l7TONauJGfc`、`szIGZVrSAyc`、`2C-zWrhFqpM`、`Ucp0TTmvqOE`、`wvhW8cp15tk`、`h0962biiZa4`、`Mr0rWJhv9jU`、`ivrlU73VcHw`）。
+- 随后离线挖掘出 14 条 `diff=0s` 同频道/多P合集高置信度候选（含 Andrew Huberman、Numberphile、ADHD 30 讲、Roger Penrose、TED、Branch Education、Apple M1 发布会等），但在调用 `pipeline.evaluate` 检查超过 7 天缓存有效期的 B站详情时，`api.bilibili.com/x/web-interface/view` 返回 **HTTP 412**，按规则立即停止当前批次，未反复试错。
+
+### 2. 指标前后变化
+- 原片总库：6,454
+- 完成处理条数：6,410
+- 确认原片：2,086 → **2,088**（**净增 +2 条原片**）
+- 发布版本：2,546 → **2,548**（**净增 +2 个发布版本**）
+- 全库覆盖率：32.32% → **32.35%**（已处理匹配率：32.50% → **32.53%**）
+- 冲突分段数：0
+
+### 3. 验收状态
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2088 originals, 2548 verified segments; no internal paths or credentials`）。
+- 单元测试：79 项 Python 单元测试全部通过（`Ran 79 tests in 3.587s, OK`）。
+- 语法检查：`node --check app.js` 通过。
+- 浏览器场景测试：`node tests/browser.cjs` 15 项桌面/手机场景全部通过（`originals: 2088`, `page_errors: []`）。
+- 实播验证：`7d59O6cfaM0` 与 `CS9ptA3Ya9E` 已在 `task-188` Playwright 真实播放检查中确认 `playing=true`、时长与分P一致；未做逐帧比较。

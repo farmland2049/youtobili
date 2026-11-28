@@ -1,60 +1,45 @@
 # 匹配进展
 
-更新时间：2026-11-27T12:31:40.936542+00:00
+更新时间：2026-11-28T06:12:56.541330+00:00
 
 - 原片库：6454
 - 完成处理：6410
-- 已确认原片：2086
-- 全库覆盖率：32.32%
-- 已处理原片匹配率：32.50%
-- 状态：{'confirmed': 2086, 'review': 4362, 'unmatched': 6}
+- 已确认原片：2088
+- 全库覆盖率：32.35%
+- 已处理原片匹配率：32.53%
+- 状态：{'confirmed': 2088, 'review': 4360, 'unmatched': 6}
 
-- 待审中尚需扩大候选检查：2
+- 待审中尚需扩大候选检查：3
 - 已扩大检查仍待审核：4287
-- 待审中搜索元数据缺失（重建丢失，状态未知，需重新搜索）：73
+- 待审中搜索元数据缺失（重建丢失，状态未知，需重新搜索）：70
 
 ## 最近批次
 
 ```json
 {
-  "id": "20261127T115013Z",
-  "selected": 20,
-  "completed": 20,
-  "errors": [],
+  "id": "20261127T124653Z",
+  "selected": 25,
+  "completed": 2,
+  "errors": [
+    {
+      "vid": "AJgY9FtDLbs",
+      "reason": "URLError"
+    }
+  ],
   "stopped": false,
   "originals": [
-    "gM95HHI4gLk",
-    "YQ2QtKcK2dA",
-    "-e1_QhJ1EhQ",
-    "ebjkD1Om4uw",
-    "mwdo17GT6sg",
-    "o48KzPa42_o",
-    "xAxtxPAUcwQ",
-    "xNzXze5Yza8",
-    "GJCF-Ufapu8",
-    "hB6eY73sLV0",
-    "ZTC_RxWN_xo",
-    "DJtef410XaM",
-    "kya_LXa_y1E",
-    "8Ko3TdPy0TU",
-    "iGFqfTCL2fs",
-    "aHun58mz3vI",
-    "HQKy1KJpSVc",
-    "QVuU2YCwHjw",
-    "SYeeTvitvFU",
-    "cjuGCJJUGsg"
+    "s9fByRmAHgU",
+    "vs41JrnGaxc"
   ],
   "primary_first": false,
   "deferred_candidates": 0,
   "excluded_originals": [],
-  "attempted": 20,
-  "unattempted": 0,
+  "attempted": 3,
+  "unattempted": 22,
   "statuses": {
-    "confirmed": 4,
-    "review": 11,
-    "unmatched": 5
+    "review": 3
   },
-  "candidate_count": 530
+  "candidate_count": 115
 }
 ```
 
