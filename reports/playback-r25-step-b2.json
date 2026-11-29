@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-11-28T14:12:07.669Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "P-2P3MSZrBM",
+      "id": "P-2P3MSZrBM",
+      "bvid": "BV134411z7sk",
+      "page": 36,
+      "cid": 205222604,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 0.96944,
+        "duration": 10818,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 10818,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "mw2z9lV3W1g",
+      "id": "mw2z9lV3W1g",
+      "bvid": "BV1FK4y147xt",
+      "page": 30,
+      "cid": 198536025,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.224093,
+        "duration": 1100,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 1100,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "elvOZm0d4H0",
+      "id": "elvOZm0d4H0",
+      "bvid": "BV1Miu26qEuJ",
+      "page": 11,
+      "cid": 40752778177,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.80175,
+        "duration": 480,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 480,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "15R2pMqU2ok",
+      "id": "15R2pMqU2ok",
+      "bvid": "BV1YJ4m187LQ",
+      "page": 62,
+      "cid": 1475087717,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 0.945893,
+        "duration": 6735,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 6735,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "cZ7LzE3u7Bw",
+      "id": "cZ7LzE3u7Bw",
+      "bvid": "BV15a4y1v7Dt",
+      "page": 70,
+      "cid": 198226806,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.387911,
+        "duration": 1012,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 1012,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

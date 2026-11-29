@@ -236,6 +236,8 @@ class BuildTests(unittest.TestCase):
     lib[rows[2]['vid']]['candidates'][0]['bvid']='BV8888888888'
     p.write(p.WORK/'library.json',lib);p.build();d=p.read(root/'data.json')
     self.assertEqual(len(d['videos']),2);self.assertEqual(len(d['videos'][0]['versions']),1)
+    self.assertEqual([u['id'] for u in d['unverified']],[rows[2]['vid']])
+    self.assertEqual(d['unverified'][0]['versions'][0]['bvid'],'BV8888888888')
     self.assertNotIn('search_hint',(root/'data.json').read_text())
     self.assertNotIn('search_hint',(root/'data/confirmed.json').read_text())
     self.assertEqual(d['legacy'],{'BV1234567890':rows[0]['vid']})

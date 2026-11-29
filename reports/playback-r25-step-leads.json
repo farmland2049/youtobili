@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-11-28T13:36:06.912Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "LkH2r-sNjQs",
+      "id": "LkH2r-sNjQs",
+      "bvid": "BV1EGsC6nEkS",
+      "page": 1,
+      "cid": 43692723341,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.559268,
+        "duration": 721,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 721,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "3Y3jE3B8HsE",
+      "id": "3Y3jE3B8HsE",
+      "bvid": "BV15ije6eEZn",
+      "page": 1,
+      "cid": 39226443057,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 0.902166,
+        "duration": 267,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 267,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

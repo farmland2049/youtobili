@@ -1,7 +1,8 @@
 {
-  "checked_at": "2026-11-28T06:16:30.145Z",
+  "checked_at": "2026-11-29T00:22:31.887Z",
   "status": "pass",
-  "originals": 2088,
+  "originals": 2150,
+  "unverified": 4304,
   "scenarios": [
     "desktop rendering",
     "mobile rendering/no horizontal overflow",
@@ -17,7 +18,8 @@
     "escape closes and removes iframe",
     "theme",
     "short duration fixture",
-    "shared BV different pages fixture"
+    "shared BV different pages fixture",
+    "unverified tab"
   ],
   "page_errors": []
 }

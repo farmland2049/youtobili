@@ -1254,3 +1254,131 @@
 - 语法检查：`node --check app.js` 通过。
 - 浏览器场景测试：`node tests/browser.cjs` 15 项桌面/手机场景全部通过（`originals: 2088`, `page_errors: []`）。
 - 实播验证：`7d59O6cfaM0` 与 `CS9ptA3Ya9E` 已在 `task-188` Playwright 真实播放检查中确认 `playing=true`、时长与分P一致；未做逐帧比较。
+
+
+## 2026-11-28 增量推进（Round 22）
+
+### 1. 问题排查与执行进展
+- **实播脚本时序修复**：定位 `scripts/test_playback_batch.cjs` 原实现中误对 Playwright `FrameLocator` 调用不存在的 `waitForFunction()`（在 `try/catch` 内 0ms 静默抛出 `TypeError` 后仅盲等 1 秒即读取进度），导致 1 小时以上的 DASH 长视频尚未完成初始分段缓冲即被误判为 `readyState: 0, currentTime: 0`。已改用独立浏览器上下文隔离每条测试，并通过 `frame.locator('video').first().evaluate(...)` 真实轮询等待缓冲推进（最多 20 秒，每次关闭上下文后间隔 1 秒），同时严格保持全部通过门槛不变（`!media.paused && media.currentTime > before + 0.5`、分P时长误差 `<= 3s`、网络请求观察到预期 `cid`）。
+- **Batch 1（16 条新入库候选，匿名访客会话核验）**：使用 `client.ensure_guest()` 初始化匿名访客 `buvid3` Cookie 后顺利完成详情评估，跳过单条请求异常 `xGbgDf4HCHU`（`URLError`，未重试）及不可用条目 `mXVGIb3bzHI`，共入库 16 条（含 Andrew Huberman 5 期、Scott Forstall、Brian Will、Apple M1 发布会、Branch Education、ADHD 30 讲、Numberphile 3 期、Reggie Watts TED、Strange Parts、Salman Khan TED 2011），`reports/playback-r22-step-b1.json` **16/16 全部实播通过**。
+- **Batch 2（10 条此前因 1–3.5s 盲等退回的长视频复验）**：清理此前仅因旧实播脚本时序问题添加的 `stream playback verification failed; reverted to review` 标记后入库并经真实 20 秒轮询实播检验，9 条全部通过（`szIGZVrSAyc`、`Ucp0TTmvqOE`、`wvhW8cp15tk`、`h0962biiZa4`、`Mr0rWJhv9jU`、`ivrlU73VcHw`、`4WO5kJChg3w`、`cOubCHLXT6A`、`Og847HVwRSI`），`2C-zWrhFqpM`（`BV1Kx41177K6` P1）因 20 秒内未加载出 `<video>` 元素已退回待审池。清理后 `reports/playback-r22-step-b2.json` **9/9 全部实播通过**。
+
+### 2. 指标前后变化
+- 原片总库：6,454
+- 完成处理条数：6,410
+- 确认原片：2,088 → **2,113**（**净增 +25 条原片！突破 2,110 大关**）
+- 发布版本：2,548 → **2,573**（**净增 +25 个发布版本！**）
+- 全库覆盖率：32.35% → **32.74%**（已处理匹配率：32.53% → **32.92%**）
+- 冲突分段数：0
+- 补充来源复核证据账本：`reports/manual-identity-reviews.json` 同步记录 Codex 内容与元数据复核依据（`frame_by_frame_comparison: False`，未做逐帧比较）。
+
+### 3. 验收状态
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2113 originals, 2573 verified segments; no internal paths or credentials`）。
+- 单元测试：79 项 Python 单元测试全部通过（`Ran 79 tests in 3.372s, OK`）。
+- 语法检查：`node --check app.js` 与 `node --check scripts/test_playback_batch.cjs` 均通过。
+- 浏览器场景测试：`node tests/browser.cjs` 15 项桌面/手机场景全部通过（`originals: 2113`, `page_errors: []`）。
+- 实播验证：`reports/playback-r22-step-b1.json`（16/16，`passed: true`）与 `reports/playback-r22-step-b2.json`（9/9，`passed: true`）均 100% 通过。
+
+
+## 2026-11-28 增量推进（Round 23 & Round 24）
+
+### 1. Round 23（深度离线缓存与简介线索挖掘）
+- 承接 Round 22 基线（2,113 条确认原片、2,573 个发布版本，覆盖率 32.74%），先备份工作库为 `data/work/library-backup-r23.json`。
+- 扫描 `data/work/http/` 86,592 份详情缓存（放宽容差至 `min(30s, 5%)` 并联合解析视频简介 `desc`、频道名与关键词重合度）并结合 `missing_orig_dur` 精确标题匹配，筛选出 17 条高置信度候选，使用 `client.ensure_guest()` 完成详情评估（预检跳过 1 条 `possibly abridged` `zkTf0LmDqKI` 及 2 条时长超差 `kYfNvmF0Bqw`、`hER0Qp6QJNU`）。
+- 入库 14 条（`jPhJbKBuNnA`、`Vrq2akzdFq8`、`OYecfV3ubP8`、`rVlhMGQgDkY`、`DleXA5ADG78`、`qQTjLWIHN74`、`60OVlfAUPJg`、`muPcHs-E4qc`、`n068fel-W9I`、`rzQEIRRJ2T0`、`xOCurBYI_gY`、`rDqQcmVqAm4`、`N1pIYI5JQLE`、`IkdziSLYzHw`），经 Playwright 真实流媒体播放验证（`reports/playback-r23-step-b1.json`）**14/14 全部通过**（`passed: true`）。
+- 指标变化：确认原片 **2,113 → 2,127**（**+14**），发布版本 **2,573 → 2,587**，全库覆盖率 **32.74% → 32.96%**。
+
+### 2. Round 24（缺失原片时长扩展扫描与频道合集挖掘）
+- 备份工作库为 `data/work/library-backup-r24.json`，对 748 条缺失原片时长的待审条目扩展词元匹配（发现 31 条潜在重合）并结合频道合集（`Veritasium` 等）筛选出 12 条高置信度候选。
+- 经 `client.ensure_guest()` 与 `pipeline.evaluate()` 预检（自动拦截 4 条时长超差及 1 条删减标记 `_tpB-B8BXk0`），入库 7 条（`j0z4FweCy4M` Tesla AI Day 2021、`hJP5GqnTrNo` Sal Khan TED、`lhYGXYeMq_E` Kenneth Stanley、`GwRRSJ_wtIg` BBC Victoria Line、`rsxCZAE8QNA` Hotchips 2023、`6akmv1bsz1M` Veritasium 黑洞虫洞、`eKl6WjfDqYA` MGS2 AI Codec），经 Playwright 真实流媒体播放验证（`reports/playback-r24-step-b1.json`）**7/7 全部通过**（`passed: true`）。
+- 指标变化：确认原片 **2,127 → 2,134**（**+7**），发布版本 **2,587 → 2,594**，全库覆盖率 **32.96% → 33.06%**（已处理匹配率 **33.24%**，冲突分段数 **0**）。
+- 本阶段复核记录均已写入 `reports/manual-identity-reviews.json`（`frame_by_frame_comparison: False`，未做逐帧比较）。
+
+
+
+## 2026-11-28 增量推进（Round 25，含冷却期离线/缓存多 P 挖掘）
+
+### 1. Round 25A 与公开线索核验
+- 承接 Round 24 基线（2,134 条确认原片、2,594 个发布版本，覆盖率 33.06%），备份工作库并更新 `data/search-queries.json` 中 20 条高评分频道原片的作者关键词检索词。
+- 离线挖掘入库 2 条双语匹配条目（`OsFEV35tWsg`、`dDsWTyLEgbk`），经 Playwright 实播验证（`reports/playback-r25-step-b1.json`）**2/2 全部通过**（`passed: true`），确认原片升至 2,136。
+- 运行 `seed-identities` 提取 8 条公开来源线索并核验 4 条有效候选（2 条新增原片 `LkH2r-sNjQs`、`3Y3jE3B8HsE`，以及 2 条已有原片新增确认版本 `hJP5GqnTrNo`、`sD0NjbwqlYw`；另 4 条 `-404` 标记无效），经 Playwright 实播验证（`reports/playback-r25-step-leads.json`）**2/2 全部通过**（`passed: true`），确认原片升至 2,138。
+
+### 2. Round 25B（B站接口冷却期 7 天内新鲜缓存零请求挖掘与核验）
+- 在温和搜索脚本遇到连续 `URLError` 及 `scripts/search_health.py` 返回 `HTTP 412` / `URLError`（`reports/search-health.json` `passed: false`）后，严格按规则停止搜索接口调用并进入冷却。
+- 扫描 `data/work/library.json` 及 432 份 7 天内未过期的本地 `/view` 详情缓存（`OfflineCacheClient` 严格零B站接口请求），剔除简介链接指向另一已有原片的 `Q1lL-hXO27Q`（`BV1fE411Z7RM`）与存在已有分P占用的 `TgmA48fILq8` / `hWLjYJ4BzvI`（保留原确认归属 `6chLw2aodYQ` 与 `ZggCipbiHwE`），入库 5 条 0–3 秒时长对齐且无冲突的高置信度合集分P匹配：
+  - `P-2P3MSZrBM` → `BV134411z7sk` P36（10,818s == 10,818s，Lex Fridman #101 Joscha Bach）
+  - `mw2z9lV3W1g` → `BV1FK4y147xt` P30（1,100s == 1,100s，TED 2013 Lawrence Lessig）
+  - `elvOZm0d4H0` → `BV1Miu26qEuJ` P11（480s == 480s，Numberphile Infinity）
+  - `15R2pMqU2ok` → `BV1YJ4m187LQ` P62（6,735s == 6,735s，Andrew Huberman Gut Microbiome）
+  - `cZ7LzE3u7Bw` → `BV15a4y1v7Dt` P70（1,012s vs 1,015s，TED 2011 Richard Wilkinson）
+- 经 Playwright 真实流媒体播放验证（`reports/playback-r25-step-b2.json`）**5/5 全部通过**（`passed: true`）。
+
+### 3. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,410）
+- 确认原片：2,134 → **2,143**（**净增 +9 条原片**）
+- 发布版本：2,594 → **2,605**（**净增 +11 个发布版本**）
+- 全库覆盖率：33.06% → **33.20%**（已处理匹配率：33.24% → **33.39%**）
+- 冲突分段数：0
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2143 originals, 2605 verified segments; no internal paths or credentials`）。
+- 人工复核记录已全部写入 `reports/manual-identity-reviews.json`（`frame_by_frame_comparison: False`，未做逐帧比较）。
+
+
+## 2026-11-29 增量推进（Round 26：零候选双语库小批温和检索与公开线索核验）
+
+### 1. 执行进展与风控节律调整
+- 承接 Round 25 基线（2,143 条确认原片、2,605 个发布版本，覆盖率 33.20%），先以 7 天内未过期本地缓存排查多P集合与候选，并从 `library.json` 整理零候选未确认队列。
+- 发现单轮连续发起约 15+ 请求（5 条原片连续搜+评）易触发 `api.bilibili.com` `URLError`；遂将搜索节律调整为 **每批 3 条原片、`delay=8.0` 秒、每条最多评估 2 个候选、批间冷却 10 分钟**。调整后 `r26_mini_2` 至 `r26_mini_11` 共 10 批及 1 批定向 `/view` 检查连续零报错完成。
+- 运行 `seed-identities` 与 `verify_leads_r26.py` 核验公开详情与网页线索：对 Playwright 实播超时的 `f61KMw5zVhg`（`BV1964y1u7WT` P1）与 `7Hk9jct2ozY` 新增版本（`BV18Q4y1A7Yu` P1）立即退回 `review`；其余合集仅附播放列表链接、无分P级独立原片ID（如 `YSfCdBBqNXY` `BV1B4o3YVE18`、`BV136m8BsEdZ`）及竖屏无来源短片（`X7HmltUWXgs` `BV1CaYszVE14`）继续保留待审。
+- 优化 `data/search-queries.json` 为 2–3 词简短中英检索词（已维护至 1,883 条）。
+
+### 2. 新增确认原片与实播验证（2/2 通过）
+- `a9xAKttWgP4`（Conway's Game Of Life in APL）→ `BV18nsU6nEG4` P1（468s == 468s，`reports/playback-r26-step-mini6.json` `passed: true`）
+- `s7tWHJfhiyo`（CGP Grey: Why Your Vote Doesn't Count）→ `BV1hwEc6iETq` P1（391s == 391s，`seed-identities` 显式链接线索命中，`reports/playback-r26-step-mini8.json` `passed: true`）
+
+### 3. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,412）
+- 确认原片：2,143 → **2,145**（**净增 +2 条原片**）
+- 发布版本：2,605 → **2,607**（**净增 +2 个发布版本**）
+- 全库覆盖率：33.20% → **33.24%**（已处理匹配率：33.39% → **33.41%**）
+- 冲突分段数：0
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2145 originals, 2607 verified segments; no internal paths or credentials`）；未做逐帧比较（`frame_by_frame_comparison: False`）。
+
+
+## 2026-11-29 增量推进（Round 27：高优先级零候选频道与未处理条目分批检索）
+
+### 1. 执行进展与离线排查
+- 承接 Round 26 基线（2,145 条确认原片、2,607 个发布版本，覆盖率 33.24%），先备份工作库为 `library-backup-r27.json`，持续优化 `data/search-queries.json` 为 2–3 词精简中英检索词（已维护至 1,916 条），重点补齐此前尚未处理的零候选条目与高人气频道（Veritasium、Lex Fridman、TED、CGP Grey、Numberphile、Technology Connections、Not Just Bikes 等）。
+- 严格按 **每批 3 条、`delay=8.0` 秒、每条最多评估 2 个候选、批间 10 分钟冷却** 连续完成 `r27_mini_1` 至 `r27_mini_12` 全 12 批网络检索（连续零报错），并同步排除 7 条历史已因流媒体截断/试看或集次错误被退回的旧 `review` 候选（`ZxYOEwM6Wbk`、`V48M5j-6zdE`、`Y0Oa4Lp5fLE`、`SIOQgY1tqrU`、`ojm74VGsZBU`、`oGTQ0Wj6yIg`、`6G59zsjM2UI`），避免无效请求。
+- 本轮共完成 4 条新增确认原片入库并写入 `reports/manual-identity-reviews.json`（其中 `sXwDrcd1t-E` 由程序按简介显式原片链接自动确认；`zUyH3XhpLTo` 仅因双P对照字幕标记待审、`r4wLXNydzeY` 与 `XI5frPV58tY` 经完整标题/简介/官方文件命名与时长核对后由 Codex 复核通过）。
+
+### 2. 新增确认原片与实播验证（4/4 通过）
+- `zUyH3XhpLTo`（Veritasium: How to Understand What Black Holes Look Like）→ `BV1ib411K7Xg` P1（559s == 559s，UP 主 `Veritasium真理元素` 简介附原片 URL，`reports/playback-r27-step-mini11.json` `passed: true`）
+- `r4wLXNydzeY`（Lex Fridman #401: John Mearsheimer）→ `BV1Yc411S7VN` P1（12,402s == 12,402s，`reports/playback-r27-step-mini12.json` `passed: true`，实播时长 12,400.866s）
+- `sXwDrcd1t-E`（Jeija: This ESP32 Antenna Array Can See WiFi）→ `BV1H35KzgE42` P1（644s vs 643s，简介显式链接原片自动确认，`reports/playback-r27-step-mini7.json` `passed: true`）
+- `XI5frPV58tY`（TED 2008: Paul Stamets - 6 ways mushrooms can save the world）→ `BV1VE411F7Cp` P1（1,059s vs 1,098s，官方分段名 `PaulStamets_2008-1500k~1`，`reports/playback-r27-step-mini5.json` `passed: true`）
+
+### 3. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,412 → **6,423**，**+11 条未处理原片完成首次全流程检索**）
+- 确认原片：2,145 → **2,149**（**净增 +4 条原片**）
+- 发布版本：2,607 → **2,611**（**净增 +4 个发布版本**）
+- 全库覆盖率：33.24% → **33.30%**（已处理匹配率：**33.41%**）
+- 冲突分段数：0
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2149 originals, 2611 verified segments; no internal paths or credentials`）；人工复核记录未做逐帧比较（`frame_by_frame_comparison: False`）。
+
+
+## 2026-11-29 增量推进（Round 28：剩余未处理原片批量补齐与收尾核验）
+
+### 1. 执行进展与离线核验
+- 承接 Round 27 基线（2,149 条确认原片、2,611 个发布版本，覆盖率 33.30%），备份工作库为 `library-backup-r28.json`，面向剩余未处理条目分批执行 **3 条/批、`delay=8.0` 秒、批间冷却 10 分钟** 温和检索，连续零报错完成 `r28_mini_1`、`r28_mini_5`、`r28_mini_6`、`r28_mini_7`、`r28_mini_9` 及收尾定向 `/view` 复核（检查 `08K_aEajzNA` `BV1Nz4y1k7UL` 因来源于 9gag/Instagram 无原片身份、以及 `1FwgCRIS0Wg` `BV1xJaY6nED5` 含收费预览与时长超差均按规则保留待审）。
+- 再次运行 `seed-identities`（0 条新增可信线索），确保公开线索无遗漏。
+
+### 2. 新增确认原片与实播验证（1/1 通过）
+- `MoaWlKC3wIM`（sll914: FASTEST RC AIRPLANE IN THE WORLD! Transonic DP -- 545mph!!）→ `BV1a5411x7Vk` P1（75s vs 74s，UP 主 `阿列克谢耶夫设计局` 简介显式链接 `https://youtu.be/MoaWlKC3wIM` 自动确认，`reports/playback-r28-step-mini6.json` `passed: true`，实播时长 73.84s）
+
+### 3. 指标变化与最终全套验收准备
+- 原片总库：6,454（完成处理：6,423 → **6,438**，**+15 条未处理原片完成首次检索与入库建档**）
+- 确认原片：2,149 → **2,150**（**净增 +1 条原片**；Rounds 26–28 夜间累计净增 +7 条原片，全部 7/7 实播通过）
+- 发布版本：2,611 → **2,612**（**净增 +1 个发布版本**）
+- 全库覆盖率：33.30% → **33.31%**（已处理匹配率：**33.35%**）
+- 冲突分段数：0
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`2150 originals, 2612 verified segments; no internal paths or credentials`）；本轮及此前人工复核均未做逐帧比较（`frame_by_frame_comparison: False`）。

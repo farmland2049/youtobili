@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-28T16:23:24.430Z",
+  "passed": false,
+  "checks": [
+    {
+      "sample": "f61KMw5zVhg",
+      "id": "f61KMw5zVhg",
+      "bvid": "BV1964y1u7WT",
+      "page": 1,
+      "cid": 174155641,
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('iframe').contentFrame().locator('video') to be visible\n",
+      "playing": false,
+      "passed": false,
+      "issues": [
+        "error: locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('iframe').contentFrame().locator('video') to be visible\n",
+        "not playing (paused: undefined, currentTime: undefined)",
+        "expected CID 174155641 not observed in network requests",
+        "duration mismatch (media: undefineds, expected: undefineds, diff: unknowns > 3s)"
+      ]
+    }
+  ]
+}

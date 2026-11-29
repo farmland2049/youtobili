@@ -14,7 +14,7 @@ async function main() {
   const data = JSON.parse(fs.readFileSync('data.json', 'utf-8'));
   const browser = await chromium.launch({ headless: true });
   const results = [];
-  const videoTimeout = 15000;
+  const videoTimeout = 20000;
 
   for (const item of items) {
     const vid = item.vid;
@@ -26,7 +26,8 @@ async function main() {
       continue;
     }
     const version = video.versions.find(c => c.bvid === bvid && c.page === pageNum) || video.versions[0];
-    const page = await browser.newPage();
+    const context = await browser.newContext();
+    const page = await context.newPage();
     const requestedCids = new Set();
     page.on('request', req => {
       try {
@@ -42,13 +43,6 @@ async function main() {
       await page.locator('iframe').waitFor();
       const frame = page.locator('iframe').contentFrame();
       await frame.locator('video').waitFor({ timeout: videoTimeout });
-      
-      try {
-        await frame.waitForFunction(() => {
-          const v = document.querySelector('video');
-          return v && (v.readyState >= 1 || Boolean(v.src) || Boolean(v.currentSrc));
-        }, { timeout: 10000 });
-      } catch {}
 
       const before = await frame.locator('video').first().evaluate(e => e.currentTime);
       await frame.locator('video').first().click({ force: true });
@@ -58,22 +52,23 @@ async function main() {
         ]));
       } catch {}
 
-      await page.waitForTimeout(1000);
-      try {
-        const isPaused = await frame.locator('video').first().evaluate(e => e.paused);
-        if (isPaused) {
+      let media = { readyState: 0, currentTime: 0, duration: NaN, paused: true, error: null };
+      for (let attempt = 0; attempt < 20; attempt++) {
+        await page.waitForTimeout(1000);
+        media = await frame.locator('video').first().evaluate(e => ({
+          readyState: e.readyState,
+          currentTime: e.currentTime,
+          duration: e.duration,
+          paused: e.paused,
+          error: e.error ? e.error.code : null
+        }));
+        if (!media.paused && media.readyState >= 2 && media.currentTime > before + 0.8 && Number.isFinite(media.duration)) {
+          break;
+        }
+        if (media.paused && (attempt === 1 || attempt === 4)) {
           await frame.locator('video').first().evaluate(e => e.play()).catch(() => {});
         }
-      } catch {}
-
-      await page.waitForTimeout(2500);
-      const media = await frame.locator('video').first().evaluate(e => ({
-        readyState: e.readyState,
-        currentTime: e.currentTime,
-        duration: e.duration,
-        paused: e.paused,
-        error: e.error ? e.error.code : null
-      }));
+      }
 
       const isPlaying = !media.paused && media.currentTime > before + 0.5;
       const durationMatches = Number.isFinite(media.duration) ? Math.abs(media.duration - version.duration) <= 3 : false;
@@ -104,7 +99,8 @@ async function main() {
         playing: false
       });
     } finally {
-      await page.close();
+      await context.close();
+      await new Promise(r => setTimeout(r, 1000));
     }
   }
 

@@ -405,6 +405,7 @@ def build():
     lib=read(WORK/'library.json')
     if lib is None: lib=read(ROOT/'data/confirmed.json',{}).get('entries',{})
     videos=[]
+    unverified=[]
     for o in corpus():
         e=lib.get(o['vid'],{});versions=[]
         for c in e.get('candidates',[]):
@@ -412,18 +413,40 @@ def build():
             if not c.get('evidence') and not c.get('manual_review'):continue
             versions.append({k:c[k] for k in ['bvid','page','cid','title','up','duration','kind','views','pic','checked_at']})
         versions.sort(key=lambda c:(LANG_RANK[c['kind']],-c['views'],c['bvid'],c['page']))
-        if not versions:continue
-        videos.append({'id':o['vid'],'title':o['title'],'author':o.get('channel',''),
+        item={'id':o['vid'],'title':o['title'],'author':o.get('channel',''),
             'source_url':'https://www.youtube.com/watch?v='+o['vid'], 'summary':o.get('summary',''),
             'why':o.get('why_hn',''),'score':o.get('score',0),'tags':o.get('tags',[]),
-            'categories':[c['id'] for c in o.get('categories',[])], 'versions':versions})
+            'categories':[c['id'] for c in o.get('categories',[])]}
+        if versions:
+            videos.append({**item,'versions':versions})
+        else:
+            od=e.get('original_duration')
+            u_versions=[]
+            seen_seg=set()
+            for c in e.get('candidates',[]):
+                if c.get('availability')!='available' or not c.get('cid') or not (c.get('duration') or 0)>0:continue
+                bv=c.get('bvid','');pg=c.get('page') or 1
+                if not re.fullmatch(r'BV[A-Za-z0-9]{10}',bv) or (bv,pg) in seen_seg:continue
+                seen_seg.add((bv,pg))
+                kind=c.get('kind') if c.get('kind') in LANG_RANK else 'original'
+                u_versions.append({
+                    'bvid':bv,'page':pg,'cid':c['cid'],'title':c.get('title') or o['title'],
+                    'up':c.get('up') or '','duration':c['duration'],'kind':kind,
+                    'views':c.get('views') or 0,'pic':c.get('pic') or '','checked_at':c.get('checked_at') or ''
+                })
+            tol=max(60,int(0.08*od)) if od else 0
+            u_versions.sort(key=lambda c:(0 if od and abs(c['duration']-od)<=tol else 1,LANG_RANK.get(c['kind'],9),-c['views'],c['bvid'],c['page']))
+            unverified.append({**item,'versions':u_versions[:3]})
     # One BVID page cannot represent two different originals without explicit manual adjudication.
     owners=collections.defaultdict(list)
     for v in videos:
         for c in v['versions']:owners[(c['bvid'],c['page'])].append(v['id'])
     conflicts={key for key,ids in owners.items() if len(set(ids))>1}
     for v in videos:v['versions']=[c for c in v['versions'] if (c['bvid'],c['page']) not in conflicts]
+    dropped=[v for v in videos if not v['versions']]
     videos=[v for v in videos if v['versions']]
+    for v in dropped:
+        unverified.append({**v,'versions':[]})
     summary=report(lib)
     summary['confirmed']=len(videos);summary['coverage']=len(videos)/summary['corpus']
     summary['processed_match_rate']=sum(v['id'] in lib and bool(lib[v['id']].get('completed_at')) for v in videos)/max(1,summary['processed'])
@@ -439,7 +462,7 @@ def build():
     for v in videos:
         for c in v['versions']:
             legacy.setdefault(c['bvid'],v['id'])
-    public={'schema_version':1,'built_at':now(),'stats':{k:summary[k] for k in ['corpus','processed','confirmed','coverage','processed_match_rate']},'areas':areas,'videos':videos,'legacy':legacy}
+    public={'schema_version':1,'built_at':now(),'stats':{k:summary[k] for k in ['corpus','processed','confirmed','coverage','processed_match_rate']},'areas':areas,'videos':videos,'unverified':unverified,'legacy':legacy}
     write(ROOT/'data.json',public)
     # Keep a minimal, reproducible approval ledger. HTTP caches and pending candidates remain local.
     ledger = {vid: ledger_entry(e, vid) for vid, e in lib.items()}
@@ -632,6 +655,13 @@ def check():
             assert c['duration']>0 and c['page']>=1 and c['cid']
             assert (c['bvid'],c['page']) not in segments;segments.add((c['bvid'],c['page']))
     assert len(ids)==d['stats']['confirmed']
+    uids=set()
+    for v in d.get('unverified',[]):
+        assert re.fullmatch(r'[A-Za-z0-9_-]{11}',v['id']) and v['id'] not in ids and v['id'] not in uids;uids.add(v['id'])
+        assert set(v['categories'])<=known
+        for c in v.get('versions',[]):
+            assert re.fullmatch(r'BV[A-Za-z0-9]{10}',c['bvid'])
+            assert c['duration']>0 and c['page']>=1 and c['cid']
     published={(c['bvid'],v['id']) for v in d['videos'] for c in v['versions']}
     assert all((bv,vid) in published for bv,vid in d['legacy'].items()), 'legacy map includes unpublished candidates'
     public=(ROOT/'data.json').read_text()+(ROOT/'index.html').read_text()+(ROOT/'app.js').read_text()

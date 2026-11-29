@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-28T18:46:27.436Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "zUyH3XhpLTo",
+      "id": "zUyH3XhpLTo",
+      "bvid": "BV1ib411K7Xg",
+      "page": 1,
+      "cid": 86075155,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.23248,
+        "duration": 559,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 559,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

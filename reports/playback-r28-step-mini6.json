@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-28T21:03:28.771Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "MoaWlKC3wIM",
+      "id": "MoaWlKC3wIM",
+      "bvid": "BV1a5411x7Vk",
+      "page": 1,
+      "cid": 182131716,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 0.863685,
+        "duration": 73.84,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 75,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

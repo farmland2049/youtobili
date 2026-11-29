@@ -1,0 +1,186 @@
+{
+  "checked_at": "2026-11-28T12:30:50.295Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "szIGZVrSAyc",
+      "id": "szIGZVrSAyc",
+      "bvid": "BV1Wo4y1u7QV",
+      "page": 1,
+      "cid": 1151394174,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.137115,
+        "duration": 6197,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 6197,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "Ucp0TTmvqOE",
+      "id": "Ucp0TTmvqOE",
+      "bvid": "BV1Mb411G7wv",
+      "page": 1,
+      "cid": 87924426,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.27069,
+        "duration": 13940,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 13940,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "wvhW8cp15tk",
+      "id": "wvhW8cp15tk",
+      "bvid": "BV1PJ411h7q2",
+      "page": 1,
+      "cid": 139210945,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.157809,
+        "duration": 5374,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 5374,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "h0962biiZa4",
+      "id": "h0962biiZa4",
+      "bvid": "BV11R4y1j7vc",
+      "page": 1,
+      "cid": 550370677,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.246997,
+        "duration": 3614.689002267574,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 3616,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "Mr0rWJhv9jU",
+      "id": "Mr0rWJhv9jU",
+      "bvid": "BV1XN411S7TN",
+      "page": 1,
+      "cid": 1169863934,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.619067,
+        "duration": 20001,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 20001,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "ivrlU73VcHw",
+      "id": "ivrlU73VcHw",
+      "bvid": "BV1GX4y1D7rK",
+      "page": 1,
+      "cid": 1038332975,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.53048,
+        "duration": 2339,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 2339,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "4WO5kJChg3w",
+      "id": "4WO5kJChg3w",
+      "bvid": "BV1emFUzyEmc",
+      "page": 14,
+      "cid": 35955867765,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.527151,
+        "duration": 3791,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 3791,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "cOubCHLXT6A",
+      "id": "cOubCHLXT6A",
+      "bvid": "BV1emFUzyEmc",
+      "page": 58,
+      "cid": 35967730421,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.427704,
+        "duration": 990,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 990,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    },
+    {
+      "sample": "Og847HVwRSI",
+      "id": "Og847HVwRSI",
+      "bvid": "BV1e7411R7Dp",
+      "page": 4,
+      "cid": 166290718,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 1.254547,
+        "duration": 298,
+        "paused": false,
+        "error": null
+      },
+      "expected_duration": 298,
+      "duration_matches_segment": true,
+      "requested_cid_observed": true,
+      "passed": true,
+      "issues": []
+    }
+  ]
+}
