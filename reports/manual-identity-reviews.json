@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-14T00:29:41.925757+00:00",
+  "checked_at": "2026-11-29T21:22:56.299031+00:00",
   "reviews": [
     {
       "id": "NNnIGh9g6fA",
@@ -10787,6 +10787,90 @@
       "evidence_type": "supplemental content and metadata verification",
       "reviewed_at": "2026-11-28T20:26:57.094546+00:00",
       "evidence": "Codex内容与元数据复核：原片为[TED]《6 ways mushrooms can save the world | Paul Stamets | TED》（1098秒）。B站BV号BV1VE411F7Cp第1P《【TED 2008】蘑菇拯救世界的6种方法》，UP主[C语言____]，时长1059秒对齐（相差39秒），CID 165103716。元数据与时长高度一致。未做逐帧比较。",
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "rpkoCZ4vBSI",
+      "bvid": "BV1WVahzoEAq",
+      "page": 1,
+      "cid": 32184143464,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[Saïd Business School]《Clayton Christensen: Disruptive innovation》（3555秒）。B站BV1WVahzoEAq第1P《克莱顿·克里斯坦森：颠覆性创新》，UP主[九金JIUJIN_]，简介明确为2013年6月19日克莱顿·克里斯坦森在赛德商学院讲座阐述颠覆性创新理论，单P时长3555秒完全一致，CID 32184143464。未做逐帧比较。",
+      "duration_s": 3555,
+      "original_duration_s": 3555,
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "ScEPu1cs4l0",
+      "bvid": "BV1F64y197pi",
+      "page": 1,
+      "cid": 354538731,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[Zhang Jian]《Are We There Yet - Rich Hickey》（4205秒）。B站BV1F64y197pi第1P《'Are We There Yet' (w_ slides) - Rich Hickey (2009)-E4RarTAZ2AY》，UP主[lizhaoyu]，单P时长4201秒与原片4205秒对齐（相差4秒），CID 354538731；经核对E4RarTAZ2AY不在原片库中，确认为同一Rich Hickey 2009年演讲版本。未做逐帧比较。",
+      "duration_s": 4201,
+      "original_duration_s": 4205,
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "MVYrJJNdrEg",
+      "bvid": "BV1hp4y1c75o",
+      "page": 1,
+      "cid": 1283167013,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[Lex Fridman]《Mark Zuckerberg: First Interview in the Metaverse | Lex Fridman Podcast #398》（3879秒）。B站BV1hp4y1c75o第1P《Lex Fridman和扎克伯格第一次在元宇宙中的访谈》，UP主[宝玉xp]，简介含完整分段时间戳及官方文字记录链接，单P时长3879秒完全一致，CID 1283167013。未做逐帧比较。",
+      "duration_s": 3879,
+      "original_duration_s": 3879,
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "sOnqjkJTMaA",
+      "bvid": "BV1uMxNzCELs",
+      "page": 1,
+      "cid": 33617610417,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[michaeljacksonVEVO]《Michael Jackson - Thriller (Official 4K Video)》（822秒）。B站BV1uMxNzCELs第1P《【4K60FPS】万圣节必看！迈克尔·杰克逊《Thriller | 颤栗》经典僵尸舞MV | 胶片修复 | 中英字幕》，UP主[库Saturday]，单P时长822秒完全一致，CID 33617610417。未做逐帧比较。",
+      "duration_s": 822,
+      "original_duration_s": 822,
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "LSX3qdy0dFg",
+      "bvid": "BV1AW411H78E",
+      "page": 6,
+      "cid": 32108742,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[Lex Fridman]《Sacha Arnoud, Director of Engineering, Waymo - MIT Self-Driving Cars》（4402秒）。B站BV1AW411H78E《MIT课程：深度学习无人驾驶(2018) by Lex Fridman》第6P名称明确为《Sacha Arnoud, Director of Engineering, Waymo》，UP主[爱可可-爱生活]，时长4402秒完全一致，CID 32108742。未做逐帧比较。",
+      "duration_s": 4402,
+      "original_duration_s": 4402,
+      "frame_by_frame_comparison": false
+    },
+    {
+      "id": "u4L130DkdOw",
+      "bvid": "BV1Ht411k7xF",
+      "page": 1,
+      "cid": 68282725,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "supplemental content and metadata verification",
+      "reviewed_at": "2026-11-29T21:22:56.299031+00:00",
+      "evidence": "Codex内容与元数据复核：原片为[TED]《See how the rest of the world lives, organized by income | Anna Rosling Rönnlund》（702秒）。B站BV1Ht411k7xF第1P《【TED-双字幕】收入如何影响人们的生活方式-Anna Rosling Ronnlund》，UP主[福林菌]，简介明确为TED2017安娜·罗丝玲·洛恩仑展示50个国家264个家庭按收入对比生活图景，单P时长705秒与原片702秒对齐（相差3秒），CID 68282725。未做逐帧比较。",
+      "duration_s": 705,
+      "original_duration_s": 702,
       "frame_by_frame_comparison": false
     }
   ]

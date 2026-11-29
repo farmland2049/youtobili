@@ -1382,3 +1382,37 @@
 - 全库覆盖率：33.30% → **33.31%**（已处理匹配率：**33.35%**）
 - 冲突分段数：0
 - 数据校验：`python3 scripts/pipeline.py check` 通过（`2150 originals, 2612 verified segments; no internal paths or credentials`）；本轮及此前人工复核均未做逐帧比较（`frame_by_frame_comparison: False`）。
+
+
+## 2026-11-30 增量推进（Round 29：检索词优化与温和批检、实播复验）
+
+### 1. 执行进展与风控处理
+- 承接 Round 28 基线（2,150 条确认原片、2,612 个发布版本，覆盖率 33.31%），备份工作库为 `data/work/library-backup-r29.json`。
+- 运行 `search_health.py` 三组真实查询全部通过；离线运行 `seed-identities`（0 条新线索）、`seed-related`（1,018,680 条缓存合集分P中 0 条新线索）与 `reassess-cached`（重评并将 11 条 `-404` 候选标为 `invalid`）。
+- 完成 `match --expand-review --delay 8` 补查（跳过单条 `API 62012` 错误 `7IsMeKl-Sv0`，其余 14 条全部完成，未触发风控）。
+- 优化 `data/search-queries.json`（1,919 → **2,000** 条），补充高人气频道与零候选条目的 2–3 词精简中英检索词，并以 **每批 3 条、`delay=8.0` 秒、批间冷却 5–9 分钟** 的温和节律完成 16 轮检索（遇到单条 `API 62012` / `API 62002` 异常的 `fjbWr3ODbAo`、`viJt_DXTfwA`、`V9K6gjR07Po`、`gp4U5aH_T6A` 均按规则立即停批且不重试）。
+- 对此前因旧实播脚本时序问题退回、本次重评通过的 `f61KMw5zVhg`（`BV1964y1u7WT` P1）与 `7Hk9jct2ozY`（`BV18Q4y1A7Yu` P1）采用 20 秒轮询实播脚本复验，均实播通过；对实播截断/时长不符或未入库构建的 4 条候选（`b2F-DItXtZs`、`kTiP0zKF9bc`、`l7TONauJGfc`、`TgmA48fILq8`）立即退回 `review` 并记录 `manual_review_hold`。
+
+### 2. 新增确认原片与版本（Playwright 实播 11/11 通过）
+- `f61KMw5zVhg` → `BV1964y1u7WT` P1（157s，显式原片链接重评确认，`reports/playback-r29-final.json` `passed: true`）
+- `7Hk9jct2ozY` → `BV18Q4y1A7Yu` P1（440s，已有原片新增确认版本，`reports/playback-r29-final.json` `passed: true`）
+- `imhUmLtlZpw`（TED: Understanding the rise of China | Martin Jacques）→ `BV1rt411W7Tf` P1（1,479.82s，显式原片链接自动确认）
+- `rpkoCZ4vBSI`（Saïd Business School: Clayton Christensen - Disruptive innovation）→ `BV1WVahzoEAq` P1（3,555s == 3,555s，Codex 元数据复核）
+- `ScEPu1cs4l0`（Rich Hickey: Are We There Yet）→ `BV1F64y197pi` P1（4,201s vs 4,205s，Codex 元数据复核）
+- `nQHBAdShgYI`（CGP Grey: Why Teleportation Would Kill You）→ `BV1jem3B1EC1` P1（328s，显式原片链接自动确认）
+- `MVYrJJNdrEg`（Lex Fridman #398: Mark Zuckerberg）→ `BV1hp4y1c75o` P1（3,879s == 3,879s，Codex 元数据复核）
+- `sOnqjkJTMaA`（Michael Jackson - Thriller 4K）→ `BV1uMxNzCELs` P1（822s == 822s，Codex 元数据复核）
+- `LSX3qdy0dFg`（Lex Fridman MIT 6.S094: Sacha Arnoud, Waymo）→ `BV1AW411H78E` P6（4,402s == 4,402s，Codex 元数据复核）
+- `R13BD8qKeTg`（Veritasium: The Bayesian Trap）→ `BV1zx411S7P5` P1（637s，`Veritasium真理元素` 官方账号自动确认）
+- `u4L130DkdOw`（TED: Anna Rosling Rönnlund - Dollar Street）→ `BV1Ht411k7xF` P1（705s vs 702s，Codex 元数据复核）
+
+### 3. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,438）
+- 确认原片：2,150 → **2,160**（**净增 +10 条原片，突破 2,160 大关**）
+- 发布版本：2,612 → **2,623**（**净增 +11 个发布版本**）
+- 全库覆盖率：33.31% → **33.47%**（已处理匹配率：33.35% → **33.50%**）
+- 冲突分段数：0
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`PASS: 2160 originals, 2623 verified segments; no internal paths or credentials`）。
+- 单元测试：`python3 -m unittest discover -s tests -v` 79 项全部通过（`Ran 79 tests in 3.290s, OK`）。
+- 语法与浏览器测试：`node --check app.js` 与 `node tests/browser.cjs` 16 项桌面/手机场景全部通过（`originals: 2160, page_errors: []`）。
+- 实播验证：`reports/playback-r29-final.json` **11/11 全部通过**（`passed: true`）；所有 Codex 复核均已写入 `reports/manual-identity-reviews.json`，未做逐帧比较（`frame_by_frame_comparison: False`）。
