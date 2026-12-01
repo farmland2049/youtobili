@@ -1,39 +1,49 @@
 # 匹配进展
 
-更新时间：2026-11-29T21:21:46.158256+00:00
+更新时间：2026-12-01T14:07:32.425123+00:00
 
 - 原片库：6454
-- 完成处理：6438
+- 完成处理：6454
 - 已确认原片：2160
 - 全库覆盖率：33.47%
-- 已处理原片匹配率：33.50%
+- 已处理原片匹配率：33.47%
 - 状态：{'confirmed': 2160, 'review': 4285, 'unmatched': 8, 'invalid': 1}
 
-- 待审中尚需扩大候选检查：6
-- 已扩大检查仍待审核：4244
-- 待审中搜索元数据缺失（重建丢失，状态未知，需重新搜索）：35
+- 待审中尚需扩大候选检查：1
+- 已扩大检查仍待审核：4284
+- 待审中搜索元数据缺失（重建丢失，状态未知，需重新搜索）：0
 
 ## 最近批次
 
 ```json
 {
-  "id": "20261129T211557Z",
-  "selected": 1,
-  "completed": 1,
+  "id": "20261201T135008Z",
+  "selected": 9,
+  "completed": 9,
   "errors": [],
   "stopped": false,
   "originals": [
-    "5pdPrQFjo2o"
+    "A1vyB-O5i6E",
+    "AIZgw09CG9E",
+    "AjSl4n_KdOY",
+    "R5Gppi-O3a8",
+    "W07ZpEv9Sog",
+    "WkxSyv5R1sg",
+    "WmId2ZP3h0c",
+    "Z2ZXW2HBLPM",
+    "ccRtIdlTqlU"
   ],
   "primary_first": false,
   "deferred_candidates": 0,
-  "excluded_originals": [],
-  "attempted": 1,
+  "excluded_originals": [
+    "7IsMeKl-Sv0"
+  ],
+  "attempted": 9,
   "unattempted": 0,
   "statuses": {
-    "review": 1
+    "review": 9
   },
-  "candidate_count": 39
+  "candidate_count": 344
 }
 ```
 
@@ -50,5 +60,3 @@
   "stopped": false
 }
 ```
-
-搜索仍有受阻条目；保留断点，不自动反复请求。详情见 summary.json 的 blocked_searches。

@@ -1416,3 +1416,26 @@
 - 单元测试：`python3 -m unittest discover -s tests -v` 79 项全部通过（`Ran 79 tests in 3.290s, OK`）。
 - 语法与浏览器测试：`node --check app.js` 与 `node tests/browser.cjs` 16 项桌面/手机场景全部通过（`originals: 2160, page_errors: []`）。
 - 实播验证：`reports/playback-r29-final.json` **11/11 全部通过**（`passed: true`）；所有 Codex 复核均已写入 `reports/manual-identity-reviews.json`，未做逐帧比较（`frame_by_frame_comparison: False`）。
+
+## 2026-12-01 增量推进（Round 30：首次处理清零、待审队列整理、无新增确认）
+
+### 1. 执行内容
+- 承接 Round 29 基线（2,160 条确认原片、2,623 个发布版本、覆盖率 33.47%）。开工前 `git status` 干净、无活跃续跑进程，`search_health.py` 三组真实查询全部通过。
+- 清空历史上因网络错误长期滞留的 16 条未处理原片：分为两批（`match --limit 8 --delay 6`）串行完成。**全库 6,454 条原片首次处理完成度由 6,438 提升至 6,454（100%）**。
+  - 其中 `AouW9_jyZck`（→`BV1wP4y167Zi` P1）、`24q80ReMyq0`（→`BV1jy4y1L7gM` P88）、`ll3CMgiUPuU`（→`BV1gW4y1K7kG` P1）三条的候选早在 2026-11-15/11-22 已由 Codex 完成元数据与内容复核并标记确认，本轮仅补齐原片级完成标记，**不构成本轮新增确认**，确认总数仍为 2,160。
+  - 其余 13 条本轮结论为 `review`，未发现合格版本。
+- 处理待审队列中「尚需扩大候选检查」条目 6 → **1**：三批 `match --expand-review`（限 6 / 12 / 9，`--delay 5–6`）共完成 27 条，结论全部为 `review`，0 条新增确认。
+- 待审中「搜索元数据缺失（重建丢失）」条目 35 → **0**：随上述 `--expand-review` 批次重新执行搜索并写回 20 条结果上限的搜索元数据。
+- 原片 `7IsMeKl-Sv0` 返回 `API 62012`。按规则立即停批、不重试，改用 `--exclude-vid` 跳过该条继续其余批次；该条保留在待扩大检查队列（现存 1 条），不判失效、不影响其他批次。
+
+### 2. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,438 → **6,454，100%**）
+- 确认原片：2,160（**净增 0，状态未变**）
+- 发布版本：2,623（**净增 0**）
+- 全库覆盖率与已处理匹配率合并为同一口径：33.47%（原片已全部完成首次处理）
+- 状态分布：`confirmed` 2,160 / `review` 4,285 / `unmatched` 8 / `invalid` 1
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`PASS: 2160 originals, 2623 verified segments; no internal paths or credentials`）
+- 单元测试：79 项全部通过（`Ran 79 tests in 4.266s, OK`）。注意本机 node 由 `~/.workbuddy/binaries` 提供，`playwright` 仅安装于全局 `npm root -g`，运行实播与浏览器测试前必须设置 `NODE_PATH="$(npm root -g)"`，否则 14 项 node 相关测试会报 `MODULE_NOT_FOUND`。
+- 浏览器测试：`node --check web/app.js` 通过；`NODE_PATH=... node tests/browser.cjs` 16 项桌面/手机场景全部通过（`status: pass, originals: 2160, unverified: 4294, page_errors: []`）。
+- 实播回归：`reports/playback-r30-smoke.json` 6/6 通过（`[SMOKE CHECK PASSED] All 6 checks passed`），覆盖官方中文、中文字幕、原语、中文配音、短片与合集会集；本轮无新增版本，故未新增逐条实播，也未做逐帧比较（`frame_by_frame_comparison: False`）。
+- 发布内容不变：`data.json` 中 `videos` 2,160 条、`versions` 2,623 个、`unverified` 4,294 条与 Round 29 一致；本轮仅统计数字（`processed` 6,438 → 6,454）与 43 条待审条目的搜索元数据发生变化。

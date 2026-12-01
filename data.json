@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-29T21:21:46.190796+00:00",
+  "built_at": "2026-12-01T14:07:32.465268+00:00",
   "stats": {
     "corpus": 6454,
-    "processed": 6438,
+    "processed": 6454,
     "confirmed": 2160,
     "coverage": 0.33467616981716763,
-    "processed_match_rate": 0.33504193849021435
+    "processed_match_rate": 0.33467616981716763
   },
   "areas": [
     {
@@ -141123,7 +141123,44 @@
         "social-issues-culture",
         "evolution-genetics"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1EX4y1C7BS",
+          "page": 1,
+          "cid": 1133050084,
+          "title": "The Body Keeps the Score - Bessel van der Kolk - 01",
+          "up": "Elio-Eliot",
+          "duration": 18995,
+          "kind": "original",
+          "views": 2756,
+          "pic": "https://i0.hdslb.com/bfs/archive/5b3c951a2ef21ac5f56275f93a5d151d8c78a666.jpg",
+          "checked_at": "2026-12-01T13:27:23.823203+00:00"
+        },
+        {
+          "bvid": "BV19K41137i4",
+          "page": 1,
+          "cid": 264819304,
+          "title": "Stephen King - The Jaunt - Full Audiobook",
+          "up": "学习快乐药",
+          "duration": 3262,
+          "kind": "original",
+          "views": 689,
+          "pic": "https://i0.hdslb.com/bfs/archive/f22e53e23ae661d11508983740562484cce053f3.png",
+          "checked_at": "2026-12-01T13:27:17.852185+00:00"
+        },
+        {
+          "bvid": "BV1BZ4y1T7s4",
+          "page": 1,
+          "cid": 219205915,
+          "title": "威廉布莱克 Urizen第一书（全本有声书） The First Book of Urizen (William Blake)",
+          "up": "米砚-张惠铭",
+          "duration": 2317,
+          "kind": "original",
+          "views": 460,
+          "pic": "https://i1.hdslb.com/bfs/archive/c960ed4d92b838b59fb9d49e6bd09a123dac43f0.jpg",
+          "checked_at": "2026-12-01T13:27:35.798663+00:00"
+        }
+      ]
     },
     {
       "id": "dPK6t7echuA",
@@ -142116,16 +142153,16 @@
           "checked_at": "2026-11-29T18:43:38.531313+00:00"
         },
         {
-          "bvid": "BV1W5xY6AEvk",
+          "bvid": "BV1v44y1D77A",
           "page": 1,
-          "cid": 43173807985,
-          "title": "【财经/CNA 附文稿】BINANCE币安称遭攻击被盗稳定币约63亿美元已停止交易 创加密货币迄今最大损失记录 [中英-英-生肉]",
-          "up": "纯正英语原声30秒",
-          "duration": 328,
+          "cid": 1246936230,
+          "title": "【中英字幕】【Lex Fridman 播客】John Carmack-毁灭战士，雷神之锤，虚拟现实，AGI，编程，视频游戏和火箭|#309",
+          "up": "Dr括号",
+          "duration": 18891,
           "kind": "sub_zh",
-          "views": 4115,
-          "pic": "https://i2.hdslb.com/bfs/archive/9679fe97dba32cf9b996cd537ddfebf78a43e8ce.jpg",
-          "checked_at": "2026-11-29T18:43:46.699267+00:00"
+          "views": 6530,
+          "pic": "https://i0.hdslb.com/bfs/archive/321b3f96a6a30c55eecfe5b4d237a158c243049e.jpg",
+          "checked_at": "2026-12-01T13:23:41.560695+00:00"
         }
       ]
     },
@@ -142208,7 +142245,44 @@
         "us-politics",
         "world-history"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1oY4y1G7uG",
+          "page": 1,
+          "cid": 735366046,
+          "title": "【生肉高清】特朗普：侮辱的艺术 Trump: The Art of the Insult (2018)",
+          "up": "红发果实",
+          "duration": 5766,
+          "kind": "original",
+          "views": 9524,
+          "pic": "https://i0.hdslb.com/bfs/archive/4d5b2cab6e83a435e2343f32bcbef2a6bd415625.jpg",
+          "checked_at": "2026-12-01T13:28:06.082895+00:00"
+        },
+        {
+          "bvid": "BV188411q7ip",
+          "page": 1,
+          "cid": 1270762377,
+          "title": "Full Trump Interview: I don’t consider us to have much of a democracy right now",
+          "up": "十住心人",
+          "duration": 4701,
+          "kind": "original",
+          "views": 3638,
+          "pic": "https://i0.hdslb.com/bfs/archive/70fcbdbd339d7e7362d94a1877329ba52f876593.jpg",
+          "checked_at": "2026-12-01T13:28:23.922997+00:00"
+        },
+        {
+          "bvid": "BV1254y1e7nQ",
+          "page": 1,
+          "cid": 225575591,
+          "title": "【英文有声书】 Trump Never Give Up《永不放弃》| 畅销文学",
+          "up": "Emma英文阅读",
+          "duration": 14686,
+          "kind": "original",
+          "views": 3276,
+          "pic": "https://i1.hdslb.com/bfs/archive/47a27af013daddecf3c2170f43d9ee38089b6bd3.jpg",
+          "checked_at": "2026-12-01T13:28:17.936393+00:00"
+        }
+      ]
     },
     {
       "id": "hk-0qJXyido",
@@ -144650,7 +144724,44 @@
         "history-of-computing",
         "consumer-devices"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1M5411Z7UW",
+          "page": 1,
+          "cid": 510385256,
+          "title": "通用魔术 General Magic（@JJ Ying 中文字幕）",
+          "up": "zklmoooo",
+          "duration": 5614,
+          "kind": "sub_zh",
+          "views": 9790,
+          "pic": "https://i1.hdslb.com/bfs/archive/b212d279dd989fdcd3a859bf2c729d2f9c287ad6.jpg",
+          "checked_at": "2026-12-01T13:28:54.432773+00:00"
+        },
+        {
+          "bvid": "BV1tz1RzPEp8",
+          "page": 1,
+          "cid": 44056119404,
+          "title": "Playahitty - The Summer Is Magic  (Official Video 4K )【中英字幕】",
+          "up": "欧美怀旧金曲",
+          "duration": 200,
+          "kind": "sub_zh",
+          "views": 364,
+          "pic": "https://i2.hdslb.com/bfs/archive/7086af80c2082fa1405bcbe192ef21c8701667ef.jpg",
+          "checked_at": "2026-12-01T13:29:24.457021+00:00"
+        },
+        {
+          "bvid": "BV1Px411a7Mf",
+          "page": 1,
+          "cid": 18308806,
+          "title": "【埃尔默·伯恩斯坦】豪勇七蛟龙 The Magnificent Seven",
+          "up": "OriginLab",
+          "duration": 373,
+          "kind": "original",
+          "views": 269147,
+          "pic": "https://i2.hdslb.com/bfs/archive/1d8dd503544cd1e7ff3df7215176cfc5d42c6707.jpg",
+          "checked_at": "2026-12-01T13:31:04.640288+00:00"
+        }
+      ]
     },
     {
       "id": "uXdtafGdIVM",
@@ -158188,7 +158299,44 @@
         "game-history-retro",
         "demoscene-retrocomputing"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1f2zAY2Ew3",
+          "page": 1,
+          "cid": 27004110038,
+          "title": "【CATO 黄油猫】全关卡全收集通关攻略（隐藏房间+成就）",
+          "up": "沙罗丶梦魇",
+          "duration": 165,
+          "kind": "original",
+          "views": 397360,
+          "pic": "https://i1.hdslb.com/bfs/archive/6745fe4cad8211f6e1283418cf4e5af3ad2f4eff.jpg",
+          "checked_at": "2026-12-01T13:32:14.797958+00:00"
+        },
+        {
+          "bvid": "BV12PPMz4EtF",
+          "page": 1,
+          "cid": 36371170690,
+          "title": "猫咪吃播合集",
+          "up": "bili_47247225326",
+          "duration": 1336,
+          "kind": "original",
+          "views": 83169,
+          "pic": "https://i0.hdslb.com/bfs/archive/9c40f1d64eddf42a48c06a454031d0e13e36558d.jpg",
+          "checked_at": "2026-12-01T13:32:09.703809+00:00"
+        },
+        {
+          "bvid": "BV1Uq4y1f7mk",
+          "page": 1,
+          "cid": 337620391,
+          "title": "CAT GAME（猫咪游戏）",
+          "up": "黑坨坨猫猫",
+          "duration": 897,
+          "kind": "original",
+          "views": 50678,
+          "pic": "https://i2.hdslb.com/bfs/archive/2a4998b5eb65420977012edef7342000908f689c.jpg",
+          "checked_at": "2026-12-01T13:31:44.687613+00:00"
+        }
+      ]
     },
     {
       "id": "MO8hZlgK5zc",
@@ -158498,7 +158646,44 @@
         "cryptography",
         "distributed-systems"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1Eb4y1y7cX",
+          "page": 1,
+          "cid": 361352986,
+          "title": "【Arcaea锁屏练习/Lightning Screw】加速练习",
+          "up": "Byron_F",
+          "duration": 214,
+          "kind": "original",
+          "views": 18560,
+          "pic": "https://i0.hdslb.com/bfs/archive/019c706348a6f1a73e90bf972f942ecdeba9bfa5.jpg",
+          "checked_at": "2026-12-01T13:33:40.315885+00:00"
+        },
+        {
+          "bvid": "BV1yT4y1P7Vd",
+          "page": 1,
+          "cid": 290095497,
+          "title": "Talking Heads - Remain In Light",
+          "up": "吐司机器人",
+          "duration": 350,
+          "kind": "original",
+          "views": 14018,
+          "pic": "https://i0.hdslb.com/bfs/archive/9dcfa1ff18a1a6d346c7cc3cf490ec7fe4c3c9d5.jpg",
+          "checked_at": "2026-12-01T13:33:19.938786+00:00"
+        },
+        {
+          "bvid": "BV1Ct4y1Y7wg",
+          "page": 1,
+          "cid": 262895315,
+          "title": "【认识曝光三角：（1）光圈  \\ What is Aperture & the Exposure Triangle Explained】",
+          "up": "电影传送门主页妹",
+          "duration": 485,
+          "kind": "original",
+          "views": 10429,
+          "pic": "https://i0.hdslb.com/bfs/archive/49253143fba9e7f473f5345a2d194ceecb955a35.jpg",
+          "checked_at": "2026-12-01T13:33:04.852768+00:00"
+        }
+      ]
     },
     {
       "id": "Mx-AllVZ1VY",
@@ -162410,7 +162595,44 @@
         "music-performance",
         "language-linguistics"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1LT411o7Ex",
+          "page": 1,
+          "cid": 980971156,
+          "title": "[MV] Jake Miller - Click [中英字幕]",
+          "up": "王小皓",
+          "duration": 211,
+          "kind": "sub_zh",
+          "views": 2866,
+          "pic": "https://i2.hdslb.com/bfs/archive/2cc5dd490d9a7bfeba5ec1fbaf11a88a979e789a.jpg",
+          "checked_at": "2026-12-01T13:34:44.934908+00:00"
+        },
+        {
+          "bvid": "BV1Fx411j7Um",
+          "page": 1,
+          "cid": 26925602,
+          "title": "【尤克里里】jake大神演奏， Blue Roses Falling（湖边版）",
+          "up": "陶笛顺顺",
+          "duration": 265,
+          "kind": "original",
+          "views": 34479,
+          "pic": "https://i1.hdslb.com/bfs/archive/1c59f84b4178b602ff7124be942cfb178862ba60.jpg",
+          "checked_at": "2026-12-01T13:35:00.007103+00:00"
+        },
+        {
+          "bvid": "BV1ab421n7tw",
+          "page": 1,
+          "cid": 1611972571,
+          "title": "【刻薄通讯录】jake jonez 新歌cc:DISPLAY (Jake's Version) | (Official Audio)",
+          "up": "brit99",
+          "duration": 220,
+          "kind": "original",
+          "views": 11721,
+          "pic": "https://i1.hdslb.com/bfs/archive/c67e33ca3d3c61b4d073cc108e468ce7c8a43015.jpg",
+          "checked_at": "2026-12-01T13:35:10.031706+00:00"
+        }
+      ]
     },
     {
       "id": "TlinocVHpzk",
@@ -162959,40 +163181,40 @@
       ],
       "versions": [
         {
-          "bvid": "BV1XW411E78j",
+          "bvid": "BV1jx411A7yK",
           "page": 1,
-          "cid": 31919289,
-          "title": "The Script - If You Could See Me Now中英双语字幕MV",
-          "up": "RoninClint",
-          "duration": 230,
+          "cid": 5248716,
+          "title": "PBS：NOVA：《宇宙的构造》（全四集）（中英双语字幕）",
+          "up": "tentaclepro",
+          "duration": 3342,
           "kind": "sub_zh",
-          "views": 10264,
-          "pic": "https://i1.hdslb.com/bfs/archive/e1ac93bb754119e2f8c80e7150dfdf9acbfc52d5.jpg",
-          "checked_at": "2026-11-29T17:58:24.986388+00:00"
+          "views": 1392753,
+          "pic": "https://i0.hdslb.com/bfs/archive/6a6209303fc21b79094e1a5af1bbd8ee063feb0a.jpg",
+          "checked_at": "2026-12-01T13:24:36.063843+00:00"
         },
         {
-          "bvid": "BV1Bw411C7N5",
+          "bvid": "BV1zV411n7Nz",
           "page": 1,
-          "cid": 1304767169,
-          "title": "“永远让人热泪盈眶！”—《Something Just Like This(Megamix)》",
-          "up": "云端音乐铺",
-          "duration": 250,
-          "kind": "original",
-          "views": 668441,
-          "pic": "https://i2.hdslb.com/bfs/archive/07db43699fa3092a547e5049aab0f98095c4b3f4.jpg",
-          "checked_at": "2026-11-29T17:58:33.252562+00:00"
+          "cid": 319969614,
+          "title": "同步之秘【官方双语】【Veritasium真理元素】",
+          "up": "Veritasium真理元素",
+          "duration": 1257,
+          "kind": "sub_zh",
+          "views": 88682,
+          "pic": "https://i1.hdslb.com/bfs/archive/143cffe8773b0d2c52e4a464bc0b6d030270f068.jpg",
+          "checked_at": "2026-12-01T13:24:29.610344+00:00"
         },
         {
-          "bvid": "BV1j44y1Y7No",
+          "bvid": "BV11W411S7Kj",
           "page": 1,
-          "cid": 445637279,
-          "title": "Sting ft. Ray Chen - What Could Have Been｜《英雄联盟：双城之战》｜拳头游戏音乐",
-          "up": "拳头游戏音乐",
-          "duration": 214,
-          "kind": "original",
-          "views": 459459,
-          "pic": "https://i1.hdslb.com/bfs/archive/c9e44e155633e1dcc3bb55d50a1eb225faa83b6f.jpg",
-          "checked_at": "2026-11-29T17:58:40.976990+00:00"
+          "cid": 57304581,
+          "title": "【官方双语】紫外线下的世界（含生肉）【Veritasium真理元素】",
+          "up": "Veritasium真理元素",
+          "duration": 673,
+          "kind": "sub_zh",
+          "views": 11672,
+          "pic": "https://i2.hdslb.com/bfs/archive/625b76090f3ab21ccb8c79c9c29571d217399223.jpg",
+          "checked_at": "2026-12-01T13:23:59.550447+00:00"
         }
       ]
     },
@@ -168022,7 +168244,44 @@
       "categories": [
         "music-performance"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV194411X71d",
+          "page": 1,
+          "cid": 109673716,
+          "title": "JSM & Eric Stehfest - Jamie Berry feat. Octavia Rose - Lost In The Rhythm",
+          "up": "nunuo",
+          "duration": 159,
+          "kind": "original",
+          "views": 89178,
+          "pic": "https://i0.hdslb.com/bfs/archive/5843b0b4fb259d050b0f5af6947fcbe6a4b31f6c.jpg",
+          "checked_at": "2026-12-01T13:37:20.216195+00:00"
+        },
+        {
+          "bvid": "BV1Ss4y1d7gD",
+          "page": 1,
+          "cid": 1104713862,
+          "title": "『歌曲推荐』∥《Peeping Tom》Rosie Harte、Jamie Berry∥英文歌曲推荐",
+          "up": "聆听おんがく",
+          "duration": 209,
+          "kind": "original",
+          "views": 19640,
+          "pic": "https://i0.hdslb.com/bfs/archive/c87f1ac399a407b4ec9d7580fd32dbba909225b4.jpg",
+          "checked_at": "2026-12-01T13:37:40.275148+00:00"
+        },
+        {
+          "bvid": "BV1EV411s7CE",
+          "page": 1,
+          "cid": 354157367,
+          "title": "RPM RR（Double R）后避震调整教程",
+          "up": "韭菜小墨",
+          "duration": 199,
+          "kind": "original",
+          "views": 12358,
+          "pic": "https://i2.hdslb.com/bfs/archive/1ae0c0aee8da308d26d42e05f44d7999a426d30f.jpg",
+          "checked_at": "2026-12-01T13:36:50.158133+00:00"
+        }
+      ]
     },
     {
       "id": "e0elNU0iOMY",
@@ -169998,7 +170257,44 @@
         "networking-internet",
         "electronics-circuits"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1LYti6eEg6",
+          "page": 1,
+          "cid": 41575253047,
+          "title": "【彼岸无新事】美国人是怎么打男拳的？｜从Simp、红药丸到Andrew Tate",
+          "up": "修路研究所",
+          "duration": 1840,
+          "kind": "original",
+          "views": 50852,
+          "pic": "https://i1.hdslb.com/bfs/archive/86fed551f9c2db2942160a23d37490bf46366b49.jpg",
+          "checked_at": "2026-12-01T13:39:05.415532+00:00"
+        },
+        {
+          "bvid": "BV1UM411871D",
+          "page": 1,
+          "cid": 958700835,
+          "title": "STM32 LoRa开发板LORAWAN模块433M远距离SX1268数传WIFI物联网APP和微信小程序控制",
+          "up": "创思通信",
+          "duration": 1085,
+          "kind": "original",
+          "views": 22738,
+          "pic": "https://i1.hdslb.com/bfs/archive/4f22752ee8f0d0db5f182f133b5f1e90a44784e0.jpg",
+          "checked_at": "2026-12-01T13:38:15.333694+00:00"
+        },
+        {
+          "bvid": "BV1NzKTzaEtA",
+          "page": 1,
+          "cid": 30610425843,
+          "title": "Andrew Tate & Bonnie Blue 揭穿了你老婆的真相",
+          "up": "账号已注销",
+          "duration": 8937,
+          "kind": "original",
+          "views": 13802,
+          "pic": "https://i1.hdslb.com/bfs/archive/225693467fcb963540c4ee71f11168de9737654b.jpg",
+          "checked_at": "2026-12-01T13:39:00.367875+00:00"
+        }
+      ]
     },
     {
       "id": "hSrGfElyfVE",
@@ -170347,7 +170643,44 @@
         "environment-agriculture",
         "media-journalism"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1UW1vzkEc3",
+          "page": 1,
+          "cid": 44072307588,
+          "title": "[双语]Roblox Horror Stories首章实测：第一人称视角全程高能，这恐怖氛围绝了 kdtHKwcH0XI",
+          "up": "二次元Games",
+          "duration": 1295,
+          "kind": "sub_zh",
+          "views": 47,
+          "pic": "https://i2.hdslb.com/bfs/archive/45bd36905a3c133cc3f7dd4efa4d2a4a7d5d3b45.jpg",
+          "checked_at": "2026-12-01T13:39:50.432917+00:00"
+        },
+        {
+          "bvid": "BV18WLi64E6a",
+          "page": 1,
+          "cid": 38519440068,
+          "title": "【循环歌单】《奶蛙の小曲》《Rolling in the Deep》",
+          "up": "RED音乐库",
+          "duration": 3614,
+          "kind": "original",
+          "views": 91189,
+          "pic": "https://i2.hdslb.com/bfs/archive/7638c24a9c06cbe290f00ef56be32d00e8d1584f.jpg",
+          "checked_at": "2026-12-01T13:39:35.585949+00:00"
+        },
+        {
+          "bvid": "BV1k2KEzxEcg",
+          "page": 1,
+          "cid": 30689395706,
+          "title": "【循环歌单】“或许这就是开口沦陷的感觉吧！” |《Deep Blue》",
+          "up": "Yuki_可依",
+          "duration": 3631,
+          "kind": "original",
+          "views": 58813,
+          "pic": "https://i2.hdslb.com/bfs/archive/1ed3a28101502afea929cfecdcd401f2339e2f75.jpg",
+          "checked_at": "2026-12-01T13:39:40.893398+00:00"
+        }
+      ]
     },
     {
       "id": "i9MHigUZKEM",
@@ -178142,7 +178475,44 @@
         "animation-vfx",
         "music-performance"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1ts411S7Xa",
+          "page": 1,
+          "cid": 4082036,
+          "title": "DISCORD [Kinetic Typography] 中文字幕",
+          "up": "Sariliya",
+          "duration": 195,
+          "kind": "sub_zh",
+          "views": 14878,
+          "pic": "https://i0.hdslb.com/bfs/archive/e7ac29cdd4d9b8515136c9667dcc9e6b6697e8c3.png",
+          "checked_at": "2026-12-01T13:40:15.463541+00:00"
+        },
+        {
+          "bvid": "BV1vW1Rz5Eva",
+          "page": 1,
+          "cid": 44058217068,
+          "title": "[录播] kinetic（无畏契约） 2026-11-30 22点场 【美港国三服赋能TOP5】顶赋排位 | 双语直播",
+          "up": "kinetic直播回放站",
+          "duration": 3060,
+          "kind": "sub_zh",
+          "views": 398,
+          "pic": "https://i1.hdslb.com/bfs/archive/b39f24a8cbd4bfc26446855d69568232d1f6f962.jpg",
+          "checked_at": "2026-12-01T13:41:31.068242+00:00"
+        },
+        {
+          "bvid": "BV12G4y1p7ru",
+          "page": 1,
+          "cid": 861190739,
+          "title": "【音乐分享】Italian Coffee Shop - 3Nacria",
+          "up": "E小懒",
+          "duration": 297,
+          "kind": "original",
+          "views": 276859,
+          "pic": "https://i0.hdslb.com/bfs/archive/bb4fb4259e053dab652af9c58d9a035bb0bfbedc.jpg",
+          "checked_at": "2026-12-01T13:40:30.464393+00:00"
+        }
+      ]
     },
     {
       "id": "yReDbeY7ZMU",
@@ -180592,7 +180962,44 @@
         "music-performance",
         "cryptography"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1r34y1s7eQ",
+          "page": 1,
+          "cid": 566230458,
+          "title": "量子的故事/量子力学揭秘 The Secrets of Quantum Physics",
+          "up": "我是全球焦点",
+          "duration": 3568,
+          "kind": "original",
+          "views": 43859,
+          "pic": "https://i2.hdslb.com/bfs/archive/0d40eb1d2c49d9afed1908d2dc26319f1a308493.png",
+          "checked_at": "2026-12-01T13:43:05.752531+00:00"
+        },
+        {
+          "bvid": "BV1HL4y177sA",
+          "page": 1,
+          "cid": 556713010,
+          "title": "【MV首播】Lorde最新单曲《Secrets from a Girl》",
+          "up": "duoliming13",
+          "duration": 233,
+          "kind": "original",
+          "views": 32975,
+          "pic": "https://i1.hdslb.com/bfs/archive/1df9ee9595aaded2bc7a26f78692cb5cc38d634b.jpg",
+          "checked_at": "2026-12-01T13:42:55.728609+00:00"
+        },
+        {
+          "bvid": "BV19cWi6DEcT",
+          "page": 1,
+          "cid": 43572923672,
+          "title": "把音乐装进MC！在MC里爽听自己的歌单？！内置音乐播放器模组！——你一定没玩过的模组介绍",
+          "up": "bug君666",
+          "duration": 865,
+          "kind": "original",
+          "views": 13848,
+          "pic": "https://i2.hdslb.com/bfs/archive/58193d5f56000f12d37595e5a3d10bd715786b85.jpg",
+          "checked_at": "2026-12-01T13:43:25.952877+00:00"
+        }
+      ]
     },
     {
       "id": "FaAZAII2x0w",
@@ -181454,7 +181861,44 @@
         "film-tv-clips",
         "military-warfare"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV128411S73v",
+          "page": 1,
+          "cid": 1204639573,
+          "title": "【gerand】VIP音乐合集【无损音质】",
+          "up": "fog______",
+          "duration": 202,
+          "kind": "original",
+          "views": 99969,
+          "pic": "https://i2.hdslb.com/bfs/archive/12d2586bc770f019b135c9c67f2c65078e36969c.jpg",
+          "checked_at": "2026-12-01T13:45:31.504016+00:00"
+        },
+        {
+          "bvid": "BV1ax41117cF",
+          "page": 1,
+          "cid": 13903469,
+          "title": "【This War of Mine】这是我的战争 入门教学",
+          "up": "八云天笑",
+          "duration": 1502,
+          "kind": "original",
+          "views": 72826,
+          "pic": "https://i2.hdslb.com/bfs/archive/67f5fc0d555040944bd7c71dba36b0793c183867.jpg",
+          "checked_at": "2026-12-01T13:44:31.432770+00:00"
+        },
+        {
+          "bvid": "BV1J5UcYAEoz",
+          "page": 1,
+          "cid": 26779059647,
+          "title": "「GLOW」/ シユイ  魔法少女小圆 scene0 魔法纪录 手游主题曲",
+          "up": "镜l像",
+          "duration": 217,
+          "kind": "original",
+          "views": 32395,
+          "pic": "https://i2.hdslb.com/bfs/archive/f0f7cb5283a8680847ddd68a1dfd68379aee85e0.jpg",
+          "checked_at": "2026-12-01T13:44:26.421959+00:00"
+        }
+      ]
     },
     {
       "id": "NJ7M01jV058",
@@ -183930,7 +184374,44 @@
         "game-history-retro",
         "gaming-culture"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1X31yzkE6B",
+          "page": 1,
+          "cid": 44049960870,
+          "title": "『超改：比鲁斯』第8话【中文字幕】",
+          "up": "夏日幻听MCE",
+          "duration": 1738,
+          "kind": "sub_zh",
+          "views": 80402,
+          "pic": "https://i1.hdslb.com/bfs/archive/e4f0618538cfde83a226611bfcdcf3a3d3d42f8b.jpg",
+          "checked_at": "2026-12-01T13:49:11.842302+00:00"
+        },
+        {
+          "bvid": "BV1cv1WziEE2",
+          "page": 1,
+          "cid": 43963975062,
+          "title": "【头戴式耳机推荐】2026年双12合集！头戴式蓝牙耳机/降噪/耳机推荐！含降噪实测/云视听！通勤/办公/游戏多场景覆盖，全程实测！小白选购指南！建议收藏！",
+          "up": "知音剑客",
+          "duration": 1201,
+          "kind": "original",
+          "views": 894502,
+          "pic": "https://i2.hdslb.com/bfs/archive/f8e1917ae80bfdf879c784098a5e961ba47033c9.jpg",
+          "checked_at": "2026-12-01T13:48:46.805593+00:00"
+        },
+        {
+          "bvid": "BV1Av2oBUEGA",
+          "page": 1,
+          "cid": 34557200247,
+          "title": "完整117集全【Alphablocks 字母积木】幼儿英语启蒙动画，英语自然拼读动画",
+          "up": "学习动画课程",
+          "duration": 180,
+          "kind": "original",
+          "views": 164029,
+          "pic": "https://i0.hdslb.com/bfs/archive/398f54f7a317eaa72a3c0c6bddd7229c2bb5ef7f.jpg",
+          "checked_at": "2026-12-01T13:48:51.854045+00:00"
+        }
+      ]
     },
     {
       "id": "ipAnwilMncI",
@@ -189421,7 +189902,44 @@
         "computer-architecture",
         "tech-figures-interviews"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1AV411h74V",
+          "page": 1,
+          "cid": 263473502,
+          "title": "🅚德国汉堡唱片公司 Kontor🅚 60帧/秒 6小时特辑🔥Mike Candys / Darren Crook // Kontor DJ传输服务",
+          "up": "Trance_Chai",
+          "duration": 21661,
+          "kind": "original",
+          "views": 582,
+          "pic": "https://i1.hdslb.com/bfs/archive/cbd244c36e19872960c9c34b441e069274078073.jpg",
+          "checked_at": "2026-12-01T13:49:36.908773+00:00"
+        },
+        {
+          "bvid": "BV1mQyCzaEhm",
+          "page": 1,
+          "cid": 43921705588,
+          "title": "TWOFACEDKIMMY-Saltarus Podcast #25",
+          "up": "AlisonWonderland",
+          "duration": 3641,
+          "kind": "original",
+          "views": 383,
+          "pic": "https://i0.hdslb.com/bfs/archive/fbd548f8eeb6a79c15cb13715a9f80e2a7121744.jpg",
+          "checked_at": "2026-12-01T13:49:41.957759+00:00"
+        },
+        {
+          "bvid": "BV1ys1hzxEn5",
+          "page": 1,
+          "cid": 44064443791,
+          "title": "【生肉】Mike Epps Presents - Live From Club Nokia",
+          "up": "一狂箭岚",
+          "duration": 5725,
+          "kind": "original",
+          "views": 360,
+          "pic": "https://i1.hdslb.com/bfs/archive/a8750984fd8a26277e71c2a160172b73645e1703.jpg",
+          "checked_at": "2026-12-01T13:49:51.955410+00:00"
+        }
+      ]
     },
     {
       "id": "4-oV42OMQoE",
@@ -193327,7 +193845,44 @@
         "everyday-physics-demos",
         "fundamental-physics"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1Se411P7oU",
+          "page": 1,
+          "cid": 922260182,
+          "title": "百万级装备听《Levitating》- Dua Lipa【Hi-Res】",
+          "up": "JLRS日落fm",
+          "duration": 206,
+          "kind": "original",
+          "views": 1730096,
+          "pic": "https://i2.hdslb.com/bfs/archive/7d3d088b34481a736828f4638c485f9088e66dbd.jpg",
+          "checked_at": "2026-12-01T13:50:28.932174+00:00"
+        },
+        {
+          "bvid": "BV14m4y1d7Ka",
+          "page": 1,
+          "cid": 510814955,
+          "title": "最晚美式《Levitating》舞蹈，但是最好看",
+          "up": "Kuma_熊桑",
+          "duration": 209,
+          "kind": "original",
+          "views": 970279,
+          "pic": "https://i2.hdslb.com/bfs/archive/9c0e7bbed347a35338c30e9e2fce810b87931284.jpg",
+          "checked_at": "2026-12-01T13:51:58.465014+00:00"
+        },
+        {
+          "bvid": "BV1mDKBzWEmw",
+          "page": 1,
+          "cid": 30723805070,
+          "title": "循环歌单|“全网超火卡点神曲”|《Frog》",
+          "up": "慵懒の星野",
+          "duration": 2371,
+          "kind": "original",
+          "views": 402279,
+          "pic": "https://i1.hdslb.com/bfs/archive/05c7d1475f9fa77641370890acb8251787c5a21b.jpg",
+          "checked_at": "2026-12-01T13:50:33.275715+00:00"
+        }
+      ]
     },
     {
       "id": "AE1gaNO9nj0",
@@ -193451,7 +194006,44 @@
         "language-linguistics",
         "documentaries-storytelling"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1iQ4y1Z7tm",
+          "page": 1,
+          "cid": 332390553,
+          "title": "【Ted双语】Daria van den Bercken: Why I take the piano on the road and in the air",
+          "up": "阿东拜托了",
+          "duration": 571,
+          "kind": "sub_zh",
+          "views": 6136,
+          "pic": "https://i1.hdslb.com/bfs/archive/afbd38968f684f5a82d0e1b0015b77b46f5183f6.jpg",
+          "checked_at": "2026-12-01T13:55:23.787903+00:00"
+        },
+        {
+          "bvid": "BV1KmbYzhEQB",
+          "page": 1,
+          "cid": 31672371288,
+          "title": "英国群星 | 朗读诗歌《不可征服》（Invictus）【中英字幕】",
+          "up": "陈府公子Childe",
+          "duration": 77,
+          "kind": "sub_zh",
+          "views": 4443,
+          "pic": "https://i1.hdslb.com/bfs/archive/aee1ac27678e17be46f5ce76ce2fed05cc255102.jpg",
+          "checked_at": "2026-12-01T13:55:18.740850+00:00"
+        },
+        {
+          "bvid": "BV1BA411x7wK",
+          "page": 1,
+          "cid": 260840447,
+          "title": "Tribu de Dana（达纳部落）- Manau 法式说唱 法语歌词 & 中文翻译 双字幕",
+          "up": "Tina_Montera",
+          "duration": 227,
+          "kind": "sub_zh",
+          "views": 1216,
+          "pic": "https://i2.hdslb.com/bfs/archive/218ee80f0f62fca407f678f0b6469b9639e72b9c.jpg",
+          "checked_at": "2026-12-01T13:55:08.734393+00:00"
+        }
+      ]
     },
     {
       "id": "AIxY_Y9TGWI",
@@ -193872,7 +194464,44 @@
         "fitness-sleep-longevity",
         "medicine-disease"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1mv411i7ku",
+          "page": 1,
+          "cid": 210505334,
+          "title": "Full Service ED - Hold My Hand (Aruvn) \"全面服务\"结尾曲 - 《携手与我》附首发双语歌词",
+          "up": "A_Jeong",
+          "duration": 439,
+          "kind": "sub_zh",
+          "views": 13828,
+          "pic": "https://i2.hdslb.com/bfs/archive/7fff4252ff4ffaca9718f2d9706b6122fc6d2090.jpg",
+          "checked_at": "2026-12-01T13:57:48.968536+00:00"
+        },
+        {
+          "bvid": "BV1ba3s6mESF",
+          "page": 1,
+          "cid": 40435320226,
+          "title": "【中英双语】Plain Bagel投资基础课：CFA视角讲清理财入门·完整13讲",
+          "up": "名校课程-顶级中配",
+          "duration": 100,
+          "kind": "sub_zh",
+          "views": 2254,
+          "pic": "https://i1.hdslb.com/bfs/archive/2744d4e6a1c3e2063f5c986e2deeba3f77e4ea5d.jpg",
+          "checked_at": "2026-12-01T13:58:25.063950+00:00"
+        },
+        {
+          "bvid": "BV1nK411j7ZD",
+          "page": 1,
+          "cid": 181301228,
+          "title": "A.J.Hoge Effortless English（20集）",
+          "up": "悦格源英语",
+          "duration": 599,
+          "kind": "original",
+          "views": 51255,
+          "pic": "https://i2.hdslb.com/bfs/archive/369eeebff418444c69d59cd303137af112888835.png",
+          "checked_at": "2026-12-01T13:57:39.369237+00:00"
+        }
+      ]
     },
     {
       "id": "AqDdWEiSwMM",
@@ -205143,7 +205772,44 @@
         "microeconomics-behavioral",
         "business-economics-other"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1o94y1V7Aw",
+          "page": 1,
+          "cid": 1313545746,
+          "title": "【泰拉瑞亚】实用模组推荐 The Shop Market 商店市场 【28】",
+          "up": "Yr小鱼儿",
+          "duration": 117,
+          "kind": "original",
+          "views": 74912,
+          "pic": "https://i1.hdslb.com/bfs/archive/6c28769e6c3822391befb6fc3a167e1ea94c7e63.jpg",
+          "checked_at": "2026-12-01T13:59:54.284238+00:00"
+        },
+        {
+          "bvid": "BV1AZmYYFEXc",
+          "page": 1,
+          "cid": 26732466101,
+          "title": "【Zotero7插件】Add-on Market for Zotero（插件市场）",
+          "up": "想给星星取名字",
+          "duration": 332,
+          "kind": "original",
+          "views": 72674,
+          "pic": "https://i1.hdslb.com/bfs/archive/f620001a2677cf23abc846e9572436faab5a95cd.jpg",
+          "checked_at": "2026-12-01T14:00:29.254146+00:00"
+        },
+        {
+          "bvid": "BV1E56dBQEc9",
+          "page": 1,
+          "cid": 35318861148,
+          "title": "【高清修复】剑桥顶级英语教材《Power Up》- 预备级教材《Power Up 0》",
+          "up": "高能君充电站",
+          "duration": 90,
+          "kind": "original",
+          "views": 48638,
+          "pic": "https://i2.hdslb.com/bfs/archive/ad1cdb0b8b0c64d4bb7bfdc74ff9e23fe7d0770c.jpg",
+          "checked_at": "2026-12-01T13:58:49.141679+00:00"
+        }
+      ]
     },
     {
       "id": "RBBiri3CD6w",
@@ -208511,7 +209177,44 @@
       "categories": [
         "security-hacking"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1wY4y1L7aR",
+          "page": 1,
+          "cid": 729335948,
+          "title": "【国家地理Reading Explorer】Foundation 全本精讲-【已完结，免费开放】",
+          "up": "DAVE教原版教材",
+          "duration": 2618,
+          "kind": "original",
+          "views": 192617,
+          "pic": "https://i1.hdslb.com/bfs/archive/3c7b0c83c36c10d51462a329fea17d5cf859e8d2.png",
+          "checked_at": "2026-12-01T14:02:09.393811+00:00"
+        },
+        {
+          "bvid": "BV1TY4y1J7oi",
+          "page": 1,
+          "cid": 768246406,
+          "title": "剑桥《Think》共6册视频全集+配套教材+音频+练习册-经典英音教材",
+          "up": "宝藏徐老师",
+          "duration": 237,
+          "kind": "original",
+          "views": 160644,
+          "pic": "https://i2.hdslb.com/bfs/archive/691e540c072f51902486552d4122b81340c03c94.png",
+          "checked_at": "2026-12-01T14:02:44.485203+00:00"
+        },
+        {
+          "bvid": "BV1ALEc6oEYT",
+          "page": 1,
+          "cid": 38858001100,
+          "title": "Cambridge Interchange 5th Edition Intro Book",
+          "up": "乐只鹿",
+          "duration": 1006,
+          "kind": "original",
+          "views": 2836,
+          "pic": "https://i1.hdslb.com/bfs/archive/96acba31c10d59acc85ba1c0cbe4d46716f5fad5.jpg",
+          "checked_at": "2026-12-01T14:02:04.441424+00:00"
+        }
+      ]
     },
     {
       "id": "W5yVGmfivAk",
@@ -208904,7 +209607,44 @@
         "media-journalism",
         "social-issues-culture"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1Yz4y1z7Nx",
+          "page": 1,
+          "cid": 275086039,
+          "title": "【英音】豆瓣9.8纪录片《我们的星球》| 走遍全球50多个国家地区，每一帧都是壁纸（中英字幕）",
+          "up": "YouTube口语精选",
+          "duration": 2973,
+          "kind": "sub_zh",
+          "views": 3033036,
+          "pic": "https://i0.hdslb.com/bfs/archive/7007a055060adab43295cbd6a3e1a9ca7ded43d6.jpg",
+          "checked_at": "2026-12-01T14:04:05.781873+00:00"
+        },
+        {
+          "bvid": "BV1Wi1xzCEaL",
+          "page": 1,
+          "cid": 43981867491,
+          "title": "Bloomberg The China Show 2026.11.27 完整版｜美国芯片限制奏效 智谱推迟AI大模型发布【中英动态字幕 附文稿】",
+          "up": "纯正英语原声30秒",
+          "duration": 4196,
+          "kind": "sub_zh",
+          "views": 2028,
+          "pic": "https://i2.hdslb.com/bfs/archive/e6dfc97618ed8d701cbd4f749d54834598f87215.jpg",
+          "checked_at": "2026-12-01T14:04:09.778767+00:00"
+        },
+        {
+          "bvid": "BV17CX6YnEQx",
+          "page": 1,
+          "cid": 28987950656,
+          "title": "【官方专辑】BBC News 主题音乐",
+          "up": "Zero-f_",
+          "duration": 98,
+          "kind": "original",
+          "views": 28429,
+          "pic": "https://i1.hdslb.com/bfs/archive/9654050ff8774bae1eee3aa835f3a385dd09210e.jpg",
+          "checked_at": "2026-12-01T14:03:34.491435+00:00"
+        }
+      ]
     },
     {
       "id": "X0VH78ye4yY",
@@ -210338,7 +211078,44 @@
         "creative-coding-generative-art",
         "computer-graphics-rendering"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1aQem6kEB2",
+          "page": 1,
+          "cid": 41998159480,
+          "title": "【Wow!Yellow-第一季】",
+          "up": "英语启蒙分享666",
+          "duration": 103,
+          "kind": "original",
+          "views": 495325,
+          "pic": "https://i2.hdslb.com/bfs/archive/2103691fa63e9fbc1d9679688a030abd0df262a5.jpg",
+          "checked_at": "2026-12-01T14:05:59.668937+00:00"
+        },
+        {
+          "bvid": "BV1nU4y1i7Yw",
+          "page": 1,
+          "cid": 776180420,
+          "title": "音乐分享 | I Love You Baby - Paul Anka",
+          "up": "中午吃饱没",
+          "duration": 228,
+          "kind": "original",
+          "views": 218822,
+          "pic": "https://i0.hdslb.com/bfs/archive/25840789c354b16e713da04f3343a568ec85fbab.jpg",
+          "checked_at": "2026-12-01T14:05:24.619628+00:00"
+        },
+        {
+          "bvid": "BV1VT4y1m7Bz",
+          "page": 1,
+          "cid": 478125076,
+          "title": "【完结】【Reading Explorer 2】国家地理新版精讲教程【全网首发】",
+          "up": "特里精读",
+          "duration": 59,
+          "kind": "original",
+          "views": 193104,
+          "pic": "https://i1.hdslb.com/bfs/archive/8d10fea19f415549ebc3cfb552ed8207e12c20ce.jpg",
+          "checked_at": "2026-12-01T14:06:09.744126+00:00"
+        }
+      ]
     },
     {
       "id": "ZH2wGpEZVgE",
@@ -213744,7 +214521,44 @@
         "history-of-computing",
         "software-architecture-design"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1Cb411S7um",
+          "page": 1,
+          "cid": 75736791,
+          "title": "卡由 第一季",
+          "up": "MrrrrrFu",
+          "duration": 303,
+          "kind": "original",
+          "views": 254710,
+          "pic": "https://i1.hdslb.com/bfs/archive/e7f73f97ee10f307ea1575b0d79a19ef27fc0cb6.jpg",
+          "checked_at": "2026-12-01T14:07:14.837315+00:00"
+        },
+        {
+          "bvid": "BV1Bs411x7DC",
+          "page": 1,
+          "cid": 11540100,
+          "title": "饥饿游戏3：嘲笑鸟(上) OST James Newton Howard - The Hunger Games - Mo",
+          "up": "AetherPower",
+          "duration": 160,
+          "kind": "original",
+          "views": 120986,
+          "pic": "https://i2.hdslb.com/bfs/archive/394ba75c22edfb158df42d1805f1c8454985305f.jpg",
+          "checked_at": "2026-12-01T14:06:54.789357+00:00"
+        },
+        {
+          "bvid": "BV1DuqPBpEuo",
+          "page": 1,
+          "cid": 35230122956,
+          "title": "Yakka Dee雅克迪全7季109集【真正开口说英语】英语启蒙口语必刷动画Yakka Dee雅克迪 掌握基础英语词汇和口语表达 世界排名前三的英语启蒙动画片",
+          "up": "爱学习学院",
+          "duration": 7311,
+          "kind": "original",
+          "views": 91749,
+          "pic": "https://i1.hdslb.com/bfs/archive/47258dbde04a0e161ac942205572d1d97f06be9e.jpg",
+          "checked_at": "2026-12-01T14:07:04.768835+00:00"
+        }
+      ]
     },
     {
       "id": "cfSIC8jwbQs",
@@ -231818,7 +232632,44 @@
         "testing-debugging-tools",
         "gui-hci-history"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1u6hn6sEZN",
+          "page": 1,
+          "cid": 42117435223,
+          "title": "【SVT_ZER·0】SEVENTEEN 崔胜哲S.COUPS The Small Talk Club 殷志源 & EXO SUHO & BND明宰铉 零站中字",
+          "up": "SEVENTEEN_ZER0站",
+          "duration": 5336,
+          "kind": "sub_zh",
+          "views": 604776,
+          "pic": "https://i0.hdslb.com/bfs/archive/10e683ef3802cfd495a59df77a7ef8de4deb46cb.jpg",
+          "checked_at": "2026-12-01T12:33:06.621646+00:00"
+        },
+        {
+          "bvid": "BV1crn26sEJo",
+          "page": 1,
+          "cid": 42957606780,
+          "title": "【SVT_ZER·0】SEVENTEEN 李灿DINO The Small Talk Club SJ曺圭贤 SHINee李泰民 TWS李炅潣 零站中字",
+          "up": "SEVENTEEN_ZER0站",
+          "duration": 4303,
+          "kind": "sub_zh",
+          "views": 119937,
+          "pic": "https://i2.hdslb.com/bfs/archive/831da666e17bbe483d83ceeecf7dd2799170f6c7.jpg",
+          "checked_at": "2026-12-01T12:34:06.740958+00:00"
+        },
+        {
+          "bvid": "BV1rqKg6JEBS",
+          "page": 1,
+          "cid": 39997606171,
+          "title": "【英语听力】全42集日常Small Talk｜高频生活口语对话＋双语精读文稿",
+          "up": "NativeFlow",
+          "duration": 1684,
+          "kind": "sub_zh",
+          "views": 31492,
+          "pic": "https://i1.hdslb.com/bfs/archive/090473c63d0e461a3685a82d3f391d205cea5082.jpg",
+          "checked_at": "2026-12-01T12:32:48.443634+00:00"
+        }
+      ]
     },
     {
       "id": "1miGzTwK28U",
@@ -236956,7 +237807,44 @@
         "music-theory-production",
         "music-performance"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV12T421X74y",
+          "page": 1,
+          "cid": 1531982316,
+          "title": "【中字】喷涌而出的生命力✊🏻TXT《Quarter Life》舞台 240504 ACT:PROMISE 首尔演唱会 Day 2",
+          "up": "Hi_Eclipse",
+          "duration": 177,
+          "kind": "sub_zh",
+          "views": 24437,
+          "pic": "https://i1.hdslb.com/bfs/archive/bce63429dcdee272514e883c401ba342100c21de.jpg",
+          "checked_at": "2026-12-01T12:40:24.694520+00:00"
+        },
+        {
+          "bvid": "BV1N441167SD",
+          "page": 1,
+          "cid": 113435164,
+          "title": "【TED中英字幕】拒绝安逸 - Refusing to Settle The Quarter-Life Crisis",
+          "up": "Be-YOUnique",
+          "duration": 974,
+          "kind": "sub_zh",
+          "views": 1673,
+          "pic": "https://i0.hdslb.com/bfs/archive/c7bf75df655a81714356b5de992c2eb768b42d65.jpg",
+          "checked_at": "2026-12-01T12:39:24.699377+00:00"
+        },
+        {
+          "bvid": "BV1p64y1H7zH",
+          "page": 1,
+          "cid": 1377141754,
+          "title": "音准训练1⃣️唱歌跑调的原因1.耳朵听不出分不出来音的高低 2.没有建立音高概念缺少音律训练 大部分人都是第二种！“每天坚持Run三遍可以吗？”“可以”",
+          "up": "完湄",
+          "duration": 92,
+          "kind": "original",
+          "views": 77255,
+          "pic": "https://i1.hdslb.com/bfs/archive/29dd7670df1b2b7e8bf3f1765038f599c6e75a02.jpg",
+          "checked_at": "2026-12-01T12:37:30.618790+00:00"
+        }
+      ]
     },
     {
       "id": "7MFtl2XXnUc",
@@ -238865,7 +239753,44 @@
         "free-speech-censorship",
         "social-issues-culture"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1k84y1X7pt",
+          "page": 1,
+          "cid": 1315653982,
+          "title": "【双语熟肉|BadFantasy】万圣节🎃你和友人成为了彼此的礼物 | 大恶狼与小猫咪的换装游戏",
+          "up": "吃汉堡不喝可乐女士",
+          "duration": 1084,
+          "kind": "sub_zh",
+          "views": 51288,
+          "pic": "https://i2.hdslb.com/bfs/archive/6df1fe66adc5f49cb80b0a98f04e7ae8164223eb.jpg",
+          "checked_at": "2026-12-01T12:43:24.854399+00:00"
+        },
+        {
+          "bvid": "BV1ERYaewE8D",
+          "page": 1,
+          "cid": 500001643450735,
+          "title": "【中字/MRSANSTHEBLACKADDER】《万圣节之夜》",
+          "up": "报告我是离子炮",
+          "duration": 1455,
+          "kind": "sub_zh",
+          "views": 20284,
+          "pic": "https://i1.hdslb.com/bfs/archive/e0e13fe5327529328e31ddc2febb645aaa4a767b.jpg",
+          "checked_at": "2026-12-01T12:43:12.882008+00:00"
+        },
+        {
+          "bvid": "BV1M4421D7it",
+          "page": 1,
+          "cid": 1603799021,
+          "title": "【双语全熟| Nowhere Eternity】HIDE AND SEEK | NSFW | ⚠️成年向警告，未成年禁止入内",
+          "up": "钮祜禄癫勺",
+          "duration": 907,
+          "kind": "sub_zh",
+          "views": 14195,
+          "pic": "https://i0.hdslb.com/bfs/archive/aaa45c5fdf780d559275026d5ed59ea113f92dbe.jpg",
+          "checked_at": "2026-12-01T12:44:36.960775+00:00"
+        }
+      ]
     },
     {
       "id": "9IvnptQJ__U",
@@ -259943,7 +260868,44 @@
         "medicine-disease",
         "media-journalism"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV11j411f7WM",
+          "page": 1,
+          "cid": 155515565,
+          "title": "Bad History  - TRUMP (Pump Trump)(中文字幕)",
+          "up": "马尔代夫的沙",
+          "duration": 149,
+          "kind": "sub_zh",
+          "views": 665540,
+          "pic": "https://i0.hdslb.com/bfs/archive/c0e3dce40f687b59c2bba7f32fa6d775cfd903a8.jpg",
+          "checked_at": "2026-12-01T12:46:36.938970+00:00"
+        },
+        {
+          "bvid": "BV1sWyizBE6H",
+          "page": 1,
+          "cid": 43899683049,
+          "title": "特朗普为何未能兑现竞选承诺？ - Basic Logic - 中配",
+          "up": "AI译片君",
+          "duration": 495,
+          "kind": "dub_zh",
+          "views": 449,
+          "pic": "https://i1.hdslb.com/bfs/archive/bb359e0c7e29a4a352bf44d2c6d1c76c67e2b0b5.png",
+          "checked_at": "2026-12-01T12:47:01.026469+00:00"
+        },
+        {
+          "bvid": "BV1d5411x7RW",
+          "page": 1,
+          "cid": 182638656,
+          "title": "特朗普建议：肺部注射消毒剂杀死新冠病毒……",
+          "up": "央视新闻",
+          "duration": 47,
+          "kind": "original",
+          "views": 2066587,
+          "pic": "https://i2.hdslb.com/bfs/archive/62a3685991ffad97284e7cac3004dc4db722c3f1.jpg",
+          "checked_at": "2026-12-01T12:45:24.859387+00:00"
+        }
+      ]
     },
     {
       "id": "QxtkvG1JnPk",
@@ -260256,7 +261218,44 @@
         "geopolitics-foreign-policy",
         "us-politics"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1pW411c7xW",
+          "page": 1,
+          "cid": 42409078,
+          "title": "朱莉访问伊拉克：“虽然民众一无所有，但他们有了自由！”",
+          "up": "观察者网",
+          "duration": 84,
+          "kind": "original",
+          "views": 800752,
+          "pic": "https://i0.hdslb.com/bfs/archive/7b390a4b1ec62a3860e6f721f61bdd79a2cb9b2b.jpg",
+          "checked_at": "2026-12-01T12:49:13.061548+00:00"
+        },
+        {
+          "bvid": "BV1TY411H73D",
+          "page": 1,
+          "cid": 557668746,
+          "title": "美国前国务卿奥尔布赖特去世，有网友翻出了这段老视频",
+          "up": "观察者网",
+          "duration": 43,
+          "kind": "original",
+          "views": 748002,
+          "pic": "https://i2.hdslb.com/bfs/archive/b3e16142f80cc6320c049b0cbb97fa68d0fa764a.jpg",
+          "checked_at": "2026-12-01T12:49:25.056593+00:00"
+        },
+        {
+          "bvid": "BV199Tj6dE6p",
+          "page": 1,
+          "cid": 39586627604,
+          "title": "伊拉克反腐行动震惊官员：一女议员家中缴获27公斤黄金、5700万美元现金还有一套黄金内衣",
+          "up": "四川观察",
+          "duration": 25,
+          "kind": "original",
+          "views": 414637,
+          "pic": "https://i2.hdslb.com/bfs/archive/4112e413ac0fbbb9a5662df8c02fb9afa89e1dec.jpg",
+          "checked_at": "2026-12-01T12:49:19.096882+00:00"
+        }
+      ]
     },
     {
       "id": "ROlDmux7Tk4",
@@ -263714,7 +264713,44 @@
       "categories": [
         "transit-urbanism"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1os411s7cL",
+          "page": 1,
+          "cid": 11304569,
+          "title": "【Todrick Hall】AC家Model们客串的迷你短剧 全程骚到睁不开眼",
+          "up": "Sergey的羞羞小站",
+          "duration": 240,
+          "kind": "original",
+          "views": 39694,
+          "pic": "https://i1.hdslb.com/bfs/archive/5f2888cae5551655f252953cac764c0f0ddd49db.jpg",
+          "checked_at": "2026-12-01T12:55:01.206517+00:00"
+        },
+        {
+          "bvid": "BV1kELUzbEVt",
+          "page": 1,
+          "cid": 29665134835,
+          "title": "Marko Abend - 2025 - Als ob sie Bette Davis wär",
+          "up": "Psycho_Mantis",
+          "duration": 214,
+          "kind": "original",
+          "views": 25503,
+          "pic": "https://i1.hdslb.com/bfs/archive/439deaf826efe5e2e7daf70f1e4d8d9c44099830.jpg",
+          "checked_at": "2026-12-01T12:55:49.204367+00:00"
+        },
+        {
+          "bvid": "BV1wg4y1674W",
+          "page": 1,
+          "cid": 183005319,
+          "title": "KramD - Anders Als Ihr",
+          "up": "我只想当个咸鱼",
+          "duration": 200,
+          "kind": "original",
+          "views": 11704,
+          "pic": "https://i2.hdslb.com/bfs/archive/f539869ad00ae5af67ce81697cd32b0ddc759d7a.png",
+          "checked_at": "2026-12-01T12:54:01.163131+00:00"
+        }
+      ]
     },
     {
       "id": "UFcb-XF1RPQ",
@@ -265493,7 +266529,44 @@
         "film-tv-clips",
         "us-politics"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1ME411v72W",
+          "page": 1,
+          "cid": 128341150,
+          "title": "【Undertale手书/双语字幕】Error与Ink 深海与天空",
+          "up": "苏维埃冰棺中的伊利亚",
+          "duration": 302,
+          "kind": "sub_zh",
+          "views": 140903,
+          "pic": "https://i2.hdslb.com/bfs/archive/8c22abf5a70146fb5dcc4fc9ef866b76c6f42d58.jpg",
+          "checked_at": "2026-12-01T12:58:19.380380+00:00"
+        },
+        {
+          "bvid": "BV1XeQnB3Ec6",
+          "page": 1,
+          "cid": 37530177363,
+          "title": "Kanye West -Through The Wire【中英字幕】",
+          "up": "Westwind1969",
+          "duration": 294,
+          "kind": "sub_zh",
+          "views": 4022,
+          "pic": "https://i2.hdslb.com/bfs/archive/ee44a5c03bcef13e1d9bc9806f18908493181655.jpg",
+          "checked_at": "2026-12-01T12:57:13.273302+00:00"
+        },
+        {
+          "bvid": "BV1dd4y1N7cJ",
+          "page": 1,
+          "cid": 797239140,
+          "title": "【shu yamino|鬼制双语全熟】史丹利的寓言The Stanley Parable （重启）",
+          "up": "hees009",
+          "duration": 2079,
+          "kind": "sub_zh",
+          "views": 3593,
+          "pic": "https://i2.hdslb.com/bfs/archive/8b742594e35bd045186b1b2dafaff54dc1e99c3b.jpg",
+          "checked_at": "2026-12-01T12:59:01.335222+00:00"
+        }
+      ]
     },
     {
       "id": "Vk5bxHetL4s",
@@ -267814,7 +268887,44 @@
         "us-politics",
         "social-issues-culture"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1QHtJeqEnA",
+          "page": 1,
+          "cid": 25915755989,
+          "title": "【自制中文字幕】南方公园：泰勒曼的复仇（完结）",
+          "up": "aq1218",
+          "duration": 1017,
+          "kind": "sub_zh",
+          "views": 399851,
+          "pic": "https://i1.hdslb.com/bfs/archive/7e22f5b2020e33564e8e52239f8e6c5c5c5429a0.png",
+          "checked_at": "2026-12-01T13:02:19.522585+00:00"
+        },
+        {
+          "bvid": "BV1L9ycB3EWs",
+          "page": 1,
+          "cid": 34136000851,
+          "title": "Southern Comfort-Larkin Poe-2025现场(中英双语)",
+          "up": "SieHul",
+          "duration": 228,
+          "kind": "sub_zh",
+          "views": 37,
+          "pic": "https://i1.hdslb.com/bfs/archive/89bf4f712aeab07329fe094a0c35df5dd7f39dec.jpg",
+          "checked_at": "2026-12-01T13:00:37.385817+00:00"
+        },
+        {
+          "bvid": "BV1etyDzwEZi",
+          "page": 1,
+          "cid": 43856236315,
+          "title": "【GTA6】超帅军用皮卡位置！打家劫舍必备，这两辆才是游戏最需要入库的车辆选择！| 卡马乔军车 | 迈凯伦塞纳获取攻略",
+          "up": "逍遥小枫",
+          "duration": 435,
+          "kind": "original",
+          "views": 170137,
+          "pic": "https://i1.hdslb.com/bfs/archive/6bbe9ef7c8626ff5c2088b91d3ff4344f3386486.jpg",
+          "checked_at": "2026-12-01T13:04:01.577799+00:00"
+        }
+      ]
     },
     {
       "id": "XaGHcBZjmWA",
@@ -267950,7 +269060,44 @@
         "film-tv-clips",
         "investing-personal-finance"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1PoyGYbEwW",
+          "page": 1,
+          "cid": 26396526818,
+          "title": "Kenny Rogers - The Gambler【1080P中英字幕】",
+          "up": "LEYOCA",
+          "duration": 211,
+          "kind": "sub_zh",
+          "views": 3458,
+          "pic": "https://i2.hdslb.com/bfs/archive/56f21c84d7645863ba9f722c432dca1d953a63ee.jpg",
+          "checked_at": "2026-12-01T13:06:25.661440+00:00"
+        },
+        {
+          "bvid": "BV1LZ4y1u7K5",
+          "page": 1,
+          "cid": 210091826,
+          "title": "双语字幕：《The Gambler（赌徒）》- Kenny Rogers",
+          "up": "读书小胖",
+          "duration": 212,
+          "kind": "sub_zh",
+          "views": 2883,
+          "pic": "https://i0.hdslb.com/bfs/archive/20d22094402d94181074ce4891ebd2926c885aed.jpg",
+          "checked_at": "2026-12-01T13:07:01.707078+00:00"
+        },
+        {
+          "bvid": "BV1AW411Z7kF",
+          "page": 1,
+          "cid": 54225989,
+          "title": "赌徒 The Gambler (2014) 精彩国语配音片段 天赋是神力而非实质",
+          "up": "厄舍府的崩塌",
+          "duration": 475,
+          "kind": "dub_zh",
+          "views": 2320,
+          "pic": "https://i2.hdslb.com/bfs/archive/befa16ef1572291594bebf28583506a4f4d24b52.jpg",
+          "checked_at": "2026-12-01T13:05:13.581748+00:00"
+        }
+      ]
     },
     {
       "id": "XbZ8zDpX2Mg",
@@ -268966,7 +270113,44 @@
       "categories": [
         "military-warfare"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1cz4y1e78B",
+          "page": 1,
+          "cid": 1117707110,
+          "title": "F1全新冲刺赛主题曲 - F1 SPRINT THEME",
+          "up": "Razor_GTR",
+          "duration": 123,
+          "kind": "original",
+          "views": 94045,
+          "pic": "https://i2.hdslb.com/bfs/archive/c89c418c3d559e19d009ab0c43cfe38d834609b8.jpg",
+          "checked_at": "2026-12-01T13:10:01.776802+00:00"
+        },
+        {
+          "bvid": "BV1tmcPenEMn",
+          "page": 1,
+          "cid": 27820165520,
+          "title": "【sprunki同人模组】sillybox spranksters全角色展示",
+          "up": "mikfafa",
+          "duration": 444,
+          "kind": "original",
+          "views": 60330,
+          "pic": "https://i0.hdslb.com/bfs/archive/6838e96cbe4bbeb9a065cc0b27561b7757d97ba4.jpg",
+          "checked_at": "2026-12-01T13:10:19.804437+00:00"
+        },
+        {
+          "bvid": "BV14DrUYtEyG",
+          "page": 1,
+          "cid": 27746895639,
+          "title": "Incredibox Sprunkstard (Sprunki Mustard) - NEW UPDATE (GALLERY) - ModMeme",
+          "up": "BiBiGaming",
+          "duration": 491,
+          "kind": "original",
+          "views": 59690,
+          "pic": "https://i1.hdslb.com/bfs/archive/746ca301b3cc14b73d68330a04dcaaa2a54e1f09.jpg",
+          "checked_at": "2026-12-01T13:11:31.811588+00:00"
+        }
+      ]
     },
     {
       "id": "YcjlhFVTY50",
@@ -274481,7 +275665,44 @@
         "aviation",
         "geology-earth-science"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1rJ411s7s8",
+          "page": 1,
+          "cid": 137400773,
+          "title": "【LiC蓝光中字】EXO FC EVENT 2018 ADVENTURE 合集",
+          "up": "Light_isComing",
+          "duration": 496,
+          "kind": "sub_zh",
+          "views": 328074,
+          "pic": "https://i2.hdslb.com/bfs/archive/2f571b34b41638c407b83d0eef89883ede1d9af7.jpg",
+          "checked_at": "2026-12-01T13:13:43.897553+00:00"
+        },
+        {
+          "bvid": "BV14i4y1g7v5",
+          "page": 1,
+          "cid": 227802121,
+          "title": "【中字】TREASURE YG新男团 线上签售EVENT",
+          "up": "TREASURE盒首",
+          "duration": 133,
+          "kind": "sub_zh",
+          "views": 23568,
+          "pic": "https://i2.hdslb.com/bfs/archive/f5223ee95437e89ae43f77e8f897691ebbe419be.jpg",
+          "checked_at": "2026-12-01T13:15:19.961559+00:00"
+        },
+        {
+          "bvid": "BV1Qw1bzYEQY",
+          "page": 1,
+          "cid": 43973085021,
+          "title": "【机翻中字】FAN SIGN EVENT ROLE-PLAYING SIYOUNG+TOWA ver.",
+          "up": "Myoungis",
+          "duration": 392,
+          "kind": "sub_zh",
+          "views": 344,
+          "pic": "https://i2.hdslb.com/bfs/archive/63dd40505c5066740c806839d73cc562f04b4f22.jpg",
+          "checked_at": "2026-12-01T13:14:37.988925+00:00"
+        }
+      ]
     },
     {
       "id": "bct8stbZafI",
@@ -275008,7 +276229,44 @@
         "llms-generative-ai",
         "media-journalism"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1HE411b7eV",
+          "page": 1,
+          "cid": 127971062,
+          "title": "【官方双语】眼见不一定为实！什么是深度伪造 #电子速谈",
+          "up": "TechQuickie",
+          "duration": 247,
+          "kind": "sub_zh",
+          "views": 39995,
+          "pic": "https://i1.hdslb.com/bfs/archive/2d385e5bfb09ad65440d157e1f281f5faa0d5f2f.jpg",
+          "checked_at": "2026-12-01T13:16:38.071391+00:00"
+        },
+        {
+          "bvid": "BV1tQZuBQEBD",
+          "page": 1,
+          "cid": 36103784124,
+          "title": "【双语音+文稿】（完整版）美国前总统奥巴马2026最新访谈：奥巴马打破沉默，谈特朗普的猿猴视频、外星人、坏兔子和2028年大选",
+          "up": "YouTube访谈实录",
+          "duration": 2786,
+          "kind": "sub_zh",
+          "views": 9881,
+          "pic": "https://i2.hdslb.com/bfs/archive/626982de88bda9ecc4a4e7734074b9d1db7ce1c3.jpg",
+          "checked_at": "2026-12-01T13:18:20.275819+00:00"
+        },
+        {
+          "bvid": "BV1hs411h7po",
+          "page": 1,
+          "cid": 13192004,
+          "title": "【双语】大家心中的“奥巴马”时刻 @阿尔法小分队",
+          "up": "阿尔法小分队字幕组",
+          "duration": 349,
+          "kind": "sub_zh",
+          "views": 4016,
+          "pic": "https://i2.hdslb.com/bfs/archive/43c45fb8091611afa4b16fd374cf8a25459febf0.jpg",
+          "checked_at": "2026-12-01T13:18:26.101640+00:00"
+        }
+      ]
     },
     {
       "id": "cTBx-hHf4BE",
@@ -301097,7 +302355,44 @@
         "gui-hci-history",
         "demoscene-retrocomputing"
       ],
-      "versions": []
+      "versions": [
+        {
+          "bvid": "BV1Tmnp6wEkr",
+          "page": 1,
+          "cid": 42968023345,
+          "title": "[中配]RDR2安装enRAGE Nemesis System教程：切换Vulkan与配置ScriptH… - ModWithMoose Si9xIZsAQ-A",
+          "up": "二次元Games",
+          "duration": 388,
+          "kind": "dub_zh",
+          "views": 745,
+          "pic": "https://i0.hdslb.com/bfs/archive/56d1370a75f9f3ca7e2fe5e10240bfcfb96564ee.jpg",
+          "checked_at": "2026-12-01T13:22:08.433747+00:00"
+        },
+        {
+          "bvid": "BV14t4y1y76F",
+          "page": 1,
+          "cid": 201229916,
+          "title": "Winhex数据恢复：NTFS文件系统",
+          "up": "收敛e",
+          "duration": 1486,
+          "kind": "original",
+          "views": 34449,
+          "pic": "https://i1.hdslb.com/bfs/archive/87f039440fd39cf1f2e7a1707926578e68745415.jpg",
+          "checked_at": "2026-12-01T13:22:26.421498+00:00"
+        },
+        {
+          "bvid": "BV1cL411t7Fz",
+          "page": 1,
+          "cid": 402505269,
+          "title": "加州大学伯克利分校 CS 186 数据库导论 Introduction to Database System (Fall 2020)",
+          "up": "___main___",
+          "duration": 3747,
+          "kind": "original",
+          "views": 26366,
+          "pic": "https://i1.hdslb.com/bfs/archive/a1236de1798119d409544d75949bd5c78f7d92ae.jpg",
+          "checked_at": "2026-12-01T13:21:56.369063+00:00"
+        }
+      ]
     },
     {
       "id": "zaT7thTxyq8",
