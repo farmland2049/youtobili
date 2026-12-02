@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-02T03:48:28.694Z",
+  "passed": true,
+  "checks": [
+    {
+      "sample": "ZxYOEwM6Wbk",
+      "kind": "official_original",
+      "id": "ZxYOEwM6Wbk",
+      "bvid": "BV1ua4y147Xz",
+      "page": 5,
+      "cid": 185857305,
+      "playing": true,
+      "media": {
+        "readyState": 4,
+        "currentTime": 3.957884,
+        "duration": 3075.733,
+        "paused": false
+      },
+      "expected_duration": 3077,
+      "duration_matches_segment": true,
+      "requested_cids": [
+        "185857305"
+      ],
+      "requested_cid_observed": true,
+      "visible_text": "Lockdown math\n3Blue1Brown\n关注\n7302\n877\n分享\n更多\n00:04 / 51:16\n一起去哔哩哔哩发送弹幕吧！\n自动\n倍速\n进入哔哩哔哩，观看更高清",
+      "passed": true,
+      "issues": []
+    }
+  ]
+}

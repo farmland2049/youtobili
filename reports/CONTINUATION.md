@@ -1439,3 +1439,25 @@
 - 浏览器测试：`node --check web/app.js` 通过；`NODE_PATH=... node tests/browser.cjs` 16 项桌面/手机场景全部通过（`status: pass, originals: 2160, unverified: 4294, page_errors: []`）。
 - 实播回归：`reports/playback-r30-smoke.json` 6/6 通过（`[SMOKE CHECK PASSED] All 6 checks passed`），覆盖官方中文、中文字幕、原语、中文配音、短片与合集会集；本轮无新增版本，故未新增逐条实播，也未做逐帧比较（`frame_by_frame_comparison: False`）。
 - 发布内容不变：`data.json` 中 `videos` 2,160 条、`versions` 2,623 个、`unverified` 4,294 条与 Round 29 一致；本轮仅统计数字（`processed` 6,438 → 6,454）与 43 条待审条目的搜索元数据发生变化。
+
+## 2026-12-02 增量推进（Round 31：暂缓候选专项补查、官方来源链人工复核）
+
+### 1. 执行内容
+- 开工检查：`git status` 仅含未跟踪的本机 `.workbuddy/`；无活跃续跑写入进程；`search_health.py` 三组真实查询全部通过。
+- 新增专用脚本 `scripts/recheck_deferred.py`：只复核「主身份确认后暂缓」的候选，跳过 `duration_screened` 切片和已查候选；逐条写回 `data/work/library.json` 作为断点；遇 `Blocked`/`ApiError` 停批且不重试。相比 `match --recheck --vid` 的全量重查，把 72 条原片下的请求量从 2,830 次降到 881 次。
+- 补查进度：先以 `--limit 1` 验证（执行 29 条后因前台命令时限被终止，数据已逐条落盘）；再以 `--limit 5 --delay 4` 完成 146 条。**合计 175 条候选全部落 `review`（其中 1 条 `-404` 转 `invalid`），0 条新增确认**。批次证据见 `reports/recheck-deferred-20261202T033650Z.json`。剩余暂缓候选约 706 条；鉴于 175/175 均无合格版本，本轮停止继续批量补查。
+- 转换方向到人工来源链复核：在未确认原片的候选中筛选「分P级标题与集次精确对应、时长在容差内、无年份/集次/删减/衍生冲突」的条目，逐条读取 B 站完整简介、UP 主数字 ID 与分P元数据。
+
+### 2. 新增确认（1 条，人工复核）
+- `ZxYOEwM6Wbk`（3Blue1Brown《What is Euler's formula actually saying? | Ep. 4 Lockdown live math》）→ `BV1ua4y147Xz` P5，`official_original`，CID `185857305`。
+- 证据链：B 站账号 `3Blue1Brown` 数字 ID `88461692` 与 `data/official-channels.json` 登记一致（创作者官网来源 `https://www.3blue1brown.com/about/`，哈希 `dd6f47e85adfb07f21c8b1347b4e6e91fe0988f71e7d7a5dbf278c46796940b4`）；该官方账号上传的 11P 合集简介给出官方 YouTube 播放列表 `PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev`；P5 分P标题与原片标题及集次 ep.4 精确对应；P5 时长 3,077 秒 vs 原片 3,076 秒（差 1 秒）。完整详情快照 SHA-256 `6060ad05b618d89d7d17e6c3a86c9e87fbf39303a583f7cab4819fe037af0e41`，复核执行者记为 Codex，写入 `reports/manual-identity-reviews.json`。未做逐帧比较（`frame_by_frame_comparison: False`）。
+
+### 3. 指标变化与验收状态
+- 原片总库：6,454（完成处理：6,454，100%）
+- 确认原片：2,160 → **2,161（净增 +1）**
+- 发布版本：2,623 → **2,624（净增 +1）**
+- 全库覆盖率与已处理匹配率：33.47% → **33.48%**
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`PASS: 2161 originals, 2624 verified segments; no internal paths or credentials`）
+- 单元测试：79 项全部通过（`Ran 79 tests in 3.593s, OK`，仍需 `NODE_PATH="$(npm root -g)"`）
+- 浏览器测试：`node --check web/app.js` 通过；16 项桌面/手机场景通过（`status: pass, originals: 2161, unverified: 4293, page_errors: []`）
+- 实播验证：`reports/playback-r31-ZxYOEwM6Wbk.json` **1/1 通过**。播放器实际请求 CID `185857305` 与分P一致，媒体时长 3,075.733 秒，与分P 3,077 秒匹配（`duration_matches_segment: true, passed: true`）。

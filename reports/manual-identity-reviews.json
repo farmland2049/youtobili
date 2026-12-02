@@ -10872,6 +10872,25 @@
       "duration_s": 705,
       "original_duration_s": 702,
       "frame_by_frame_comparison": false
+    },
+    {
+      "id": "ZxYOEwM6Wbk",
+      "bvid": "BV1ua4y147Xz",
+      "page": 5,
+      "cid": 185857305,
+      "decision": "confirmed",
+      "reviewer": "Codex",
+      "evidence_type": "official account + segment-level title/episode/duration cross-reference",
+      "reviewed_at": "2026-12-02T03:47:55.616874+00:00",
+      "evidence": "人工内容身份复核（Codex）：B站账号 3Blue1Brown 的数字ID为 88461692，与 data/official-channels.json 登记的官方账号一致（来源 https://www.3blue1brown.com/about/ ，来源哈希 dd6f47e85adfb07f21c8b1347b4e6e91fe0988f71e7d7a5dbf278c46796940b4，核验日期 2026-11-05）。该官方账号自行上传的 11P 合集 BV1ua4y147Xz 简介给出官方 YouTube 播放列表 https://www.youtube.com/playlist?list=PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev 。P5 分P标题 What is Euler's formula actually saying- - Lockdown math ep. 4 与原片 ZxYOEwM6Wbk《What is Euler's formula actually saying? | Ep. 4 Lockdown live math》的标题与集次 ep.4 对应；P5 CID 185857305，时长 3077 秒，原片 3076 秒，相差 1 秒。分P级标题、集次、官方账号数字ID和时长均核对一致，无年份、集次、删减或跨原片冲突。未做逐帧内容比对。",
+      "sources": [
+        "https://www.3blue1brown.com/about/",
+        "https://space.bilibili.com/88461692/",
+        "https://www.youtube.com/playlist?list=PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1ua4y147Xz"
+      ],
+      "source_snapshot_sha256": "6060ad05b618d89d7d17e6c3a86c9e87fbf39303a583f7cab4819fe037af0e41",
+      "frame_by_frame_comparison": false
     }
   ]
 }

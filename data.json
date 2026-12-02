@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-01T14:07:32.465268+00:00",
+  "built_at": "2026-12-02T03:48:07.349830+00:00",
   "stats": {
     "corpus": 6454,
     "processed": 6454,
-    "confirmed": 2160,
-    "coverage": 0.33467616981716763,
-    "processed_match_rate": 0.33467616981716763
+    "confirmed": 2161,
+    "coverage": 0.3348311124883793,
+    "processed_match_rate": 0.3348311124883793
   },
   "areas": [
     {
@@ -56755,6 +56755,40 @@
           "views": 125,
           "pic": "https://i2.hdslb.com/bfs/archive/c8b11669211379098bcd0799c79564d244730ef4.jpg",
           "checked_at": "2026-11-10T19:14:42.601908+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ZxYOEwM6Wbk",
+      "title": "What is Euler's formula actually saying? | Ep. 4 Lockdown live math",
+      "author": "3Blue1Brown",
+      "source_url": "https://www.youtube.com/watch?v=ZxYOEwM6Wbk",
+      "summary": "A 3Blue1Brown live lockdown math episode asking what Euler's formula e^(pi i) is actually saying. It builds intuition through exponentials, rotation and vectors landing on the unit circle.",
+      "why": "HN recommends it as the explanation that makes complex exponentials click, especially for understanding the Fourier transform.",
+      "score": 1.5,
+      "tags": [
+        "euler",
+        "complex numbers",
+        "exponentials",
+        "3blue1brown",
+        "fourier"
+      ],
+      "categories": [
+        "recreational-math",
+        "pure-mathematics"
+      ],
+      "versions": [
+        {
+          "bvid": "BV1ua4y147Xz",
+          "page": 5,
+          "cid": 185857305,
+          "title": "Lockdown math",
+          "up": "3Blue1Brown",
+          "duration": 3077,
+          "kind": "official_original",
+          "views": 265288,
+          "pic": "https://i0.hdslb.com/bfs/archive/3eeea8bbd8f9d9b076bc5a3e45ff651240f3d9aa.jpg",
+          "checked_at": "2026-12-02T03:47:10.930251+00:00"
         }
       ]
     },
@@ -183383,64 +183417,6 @@
       ]
     },
     {
-      "id": "ZxYOEwM6Wbk",
-      "title": "What is Euler's formula actually saying? | Ep. 4 Lockdown live math",
-      "author": "3Blue1Brown",
-      "source_url": "https://www.youtube.com/watch?v=ZxYOEwM6Wbk",
-      "summary": "A 3Blue1Brown live lockdown math episode asking what Euler's formula e^(pi i) is actually saying. It builds intuition through exponentials, rotation and vectors landing on the unit circle.",
-      "why": "HN recommends it as the explanation that makes complex exponentials click, especially for understanding the Fourier transform.",
-      "score": 1.5,
-      "tags": [
-        "euler",
-        "complex numbers",
-        "exponentials",
-        "3blue1brown",
-        "fourier"
-      ],
-      "categories": [
-        "recreational-math",
-        "pure-mathematics"
-      ],
-      "versions": [
-        {
-          "bvid": "BV1AR4y137uv",
-          "page": 1,
-          "cid": 469497764,
-          "title": "【梅尔德学院】微积分1-中英机翻字幕可自选（宠粉稿件）",
-          "up": "听君一席课",
-          "duration": 2939,
-          "kind": "sub_zh",
-          "views": 1514,
-          "pic": "https://i0.hdslb.com/bfs/archive/74279e06f93c26c3362161890afb62c382165c60.jpg",
-          "checked_at": "2026-11-10T19:14:47.681189+00:00"
-        },
-        {
-          "bvid": "BV1ua4y147Xz",
-          "page": 5,
-          "cid": 185857305,
-          "title": "Lockdown math",
-          "up": "3Blue1Brown",
-          "duration": 3077,
-          "kind": "official_original",
-          "views": 265288,
-          "pic": "https://i0.hdslb.com/bfs/archive/3eeea8bbd8f9d9b076bc5a3e45ff651240f3d9aa.jpg",
-          "checked_at": "2026-11-29T12:34:31.141033+00:00"
-        },
-        {
-          "bvid": "BV1xW411x7ch",
-          "page": 4,
-          "cid": 167541477,
-          "title": "The Music of 3Blue1Brown",
-          "up": "史詩のようにEric",
-          "duration": 269,
-          "kind": "original",
-          "views": 17434,
-          "pic": "https://i2.hdslb.com/bfs/archive/c6022215347e3a38d5a080b21ca7a87b54b11510.jpg",
-          "checked_at": "2026-11-10T19:14:48.377980+00:00"
-        }
-      ]
-    },
-    {
       "id": "_2khAmMTAjI",
       "title": "The CIA is a Terrorist Organization",
       "author": "Second Thought",
@@ -274916,6 +274892,30 @@
           "views": 247,
           "pic": "https://i2.hdslb.com/bfs/archive/d78c978ec90c709ef49406a17d3c51322ce7d8a0.jpg",
           "checked_at": "2026-11-29T12:34:58.598584+00:00"
+        },
+        {
+          "bvid": "BV1bJ411x7mq",
+          "page": 1,
+          "cid": 137676554,
+          "title": "黑马程序员MongoDB基础入门到高级进阶，一套搞定mongodb",
+          "up": "黑马程序员",
+          "duration": 147,
+          "kind": "original",
+          "views": 674680,
+          "pic": "https://i1.hdslb.com/bfs/archive/a83775128144e189797e9a27b2c37216e2534d5d.jpg",
+          "checked_at": "2026-12-02T03:34:36.075983+00:00"
+        },
+        {
+          "bvid": "BV18s411E78K",
+          "page": 1,
+          "cid": 268375912,
+          "title": "尚硅谷MongoDB入门基础教程（一天搞定mongodb）",
+          "up": "尚硅谷",
+          "duration": 619,
+          "kind": "original",
+          "views": 574497,
+          "pic": "https://i0.hdslb.com/bfs/archive/8d080dbe88d6b909bce160896f8669f6a50fa8b0.jpg",
+          "checked_at": "2026-12-02T03:34:38.947215+00:00"
         }
       ]
     },
@@ -305187,6 +305187,7 @@
     "BV1jU4y1q7g3": "XZGiVzIr8Qg",
     "BV17341117sM": "YXehBx0Yc_w",
     "BV1qRiKBiEcJ": "ZHqFrNyLlpA",
+    "BV1ua4y147Xz": "ZxYOEwM6Wbk",
     "BV1EGs1zuELx": "aESqrP3hfi8",
     "BV136m8BsEdZ": "ao2Jfm35XeE",
     "BV1YL41177Pw": "dDsWTyLEgbk",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:07:32.524605+00:00",
+  "updated_at": "2026-12-02T03:48:07.401431+00:00",
   "entries": {
     "zqmOSMAtadc": {
       "vid": "zqmOSMAtadc",
@@ -3456,7 +3456,7 @@
     "tIeHLnjs5U8": {
       "vid": "tIeHLnjs5U8",
       "status": "confirmed",
-      "completed_at": "2026-11-13T14:53:01.884268+00:00",
+      "completed_at": "2026-12-02T03:40:59.392947+00:00",
       "candidates": [
         {
           "bvid": "BV16x411V7Qg",
@@ -95031,9 +95031,42 @@
     },
     "ZxYOEwM6Wbk": {
       "vid": "ZxYOEwM6Wbk",
-      "status": "review",
+      "status": "confirmed",
       "completed_at": "2026-11-10T19:14:51.247831+00:00",
-      "candidates": [],
+      "candidates": [
+        {
+          "bvid": "BV1ua4y147Xz",
+          "page": 5,
+          "locked_page": true,
+          "status": "confirmed",
+          "evidence": [
+            "人工内容身份复核（Codex）：B站账号 3Blue1Brown 的数字ID为 88461692，与 data/official-channels.json 登记的官方账号一致（来源 https://www.3blue1brown.com/about/ ，来源哈希 dd6f47e85adfb07f21c8b1347b4e6e91fe0988f71e7d7a5dbf278c46796940b4，核验日期 2026-11-05）。该官方账号自行上传的 11P 合集 BV1ua4y147Xz 简介给出官方 YouTube 播放列表 https://www.youtube.com/playlist?list=PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev 。P5 分P标题 What is Euler's formula actually saying- - Lockdown math ep. 4 与原片 ZxYOEwM6Wbk《What is Euler's formula actually saying? | Ep. 4 Lockdown live math》的标题与集次 ep.4 对应；P5 CID 185857305，时长 3077 秒，原片 3076 秒，相差 1 秒。分P级标题、集次、官方账号数字ID和时长均核对一致，无年份、集次、删减或跨原片冲突。未做逐帧内容比对。"
+          ],
+          "flags": [
+            "no explicit original URL; manual identity review required",
+            "collection segment identity requires review"
+          ],
+          "reason": "no explicit original URL; manual identity review required; collection segment identity requires review",
+          "title": "Lockdown math",
+          "up": "3Blue1Brown",
+          "duration": 3077,
+          "original_duration": 3076,
+          "cid": 185857305,
+          "aid": 667848323,
+          "segment_title": "What is Euler's formula actually saying- - Lockdown math ep. 4",
+          "page_count": 11,
+          "kind": "official_original",
+          "views": 265288,
+          "pic": "https://i0.hdslb.com/bfs/archive/3eeea8bbd8f9d9b076bc5a3e45ff651240f3d9aa.jpg",
+          "checked_at": "2026-12-02T03:47:10.930251+00:00",
+          "availability": "available",
+          "page_locked": true,
+          "manual_review": {
+            "at": "2026-12-02T03:47:44.761447+00:00",
+            "evidence": "人工内容身份复核（Codex）：B站账号 3Blue1Brown 的数字ID为 88461692，与 data/official-channels.json 登记的官方账号一致（来源 https://www.3blue1brown.com/about/ ，来源哈希 dd6f47e85adfb07f21c8b1347b4e6e91fe0988f71e7d7a5dbf278c46796940b4，核验日期 2026-11-05）。该官方账号自行上传的 11P 合集 BV1ua4y147Xz 简介给出官方 YouTube 播放列表 https://www.youtube.com/playlist?list=PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev 。P5 分P标题 What is Euler's formula actually saying- - Lockdown math ep. 4 与原片 ZxYOEwM6Wbk《What is Euler's formula actually saying? | Ep. 4 Lockdown live math》的标题与集次 ep.4 对应；P5 CID 185857305，时长 3077 秒，原片 3076 秒，相差 1 秒。分P级标题、集次、官方账号数字ID和时长均核对一致，无年份、集次、删减或跨原片冲突。未做逐帧内容比对。"
+          }
+        }
+      ],
       "searched_at": "2026-11-10T19:14:47.680545+00:00",
       "search_session_version": 2,
       "search_queries": [
@@ -126430,7 +126463,7 @@
     "kJQP7kiw5Fk": {
       "vid": "kJQP7kiw5Fk",
       "status": "confirmed",
-      "completed_at": "2026-11-13T14:55:30.391127+00:00",
+      "completed_at": "2026-12-02T03:46:39.827638+00:00",
       "candidates": [
         {
           "bvid": "BV1XbfHYzEqD",
@@ -133153,7 +133186,7 @@
     "bZe5J8SVCYQ": {
       "vid": "bZe5J8SVCYQ",
       "status": "confirmed",
-      "completed_at": "2026-11-13T14:55:27.678230+00:00",
+      "completed_at": "2026-12-02T03:44:43.792743+00:00",
       "candidates": [
         {
           "bvid": "BV1os4y1K7i7",
@@ -133918,7 +133951,7 @@
     "b2F-DItXtZs": {
       "vid": "b2F-DItXtZs",
       "status": "review",
-      "completed_at": "2026-11-12T10:45:07.803866+00:00",
+      "completed_at": "2026-12-02T03:36:23.076134+00:00",
       "candidates": [],
       "searched_at": "2026-11-12T10:45:06.559551+00:00",
       "search_session_version": 2,
@@ -141875,7 +141908,7 @@
     "uASUHbFEhWY": {
       "vid": "uASUHbFEhWY",
       "status": "confirmed",
-      "completed_at": "2026-11-10T13:26:45.037944+00:00",
+      "completed_at": "2026-12-02T03:38:55.314226+00:00",
       "candidates": [
         {
           "bvid": "BV1US4y167Uf",
@@ -143915,7 +143948,7 @@
     "y8OnoxKotPQ": {
       "vid": "y8OnoxKotPQ",
       "status": "confirmed",
-      "completed_at": "2026-11-10T15:06:14.088831+00:00",
+      "completed_at": "2026-12-02T03:42:59.617507+00:00",
       "candidates": [
         {
           "bvid": "BV1iq4y1574e",
