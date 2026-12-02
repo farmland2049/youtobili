@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-02T03:50:00Z",
+  "url": "https://farmland2049.github.io/youtobili/data.json",
+  "http_status": 200,
+  "local_sha256": "40f46517c07dd906b9a82e862d1bfbe692f3a8996405313318723ed9089d8c09",
+  "remote_sha256": "40f46517c07dd906b9a82e862d1bfbe692f3a8996405313318723ed9089d8c09",
+  "match": true,
+  "commit": "e3b84cd",
+  "pages_run": "46805333817",
+  "published": {
+    "videos": 2161,
+    "versions": 2624,
+    "unverified": 4293,
+    "processed": 6454
+  },
+  "new_version_verified": {
+    "vid": "ZxYOEwM6Wbk",
+    "bvid": "BV1ua4y147Xz",
+    "page": 5,
+    "cid": 185857305,
+    "playback_passed": true,
+    "playback_report": "reports/playback-r31-ZxYOEwM6Wbk.json"
+  }
+}
