@@ -1461,3 +1461,28 @@
 - 单元测试：79 项全部通过（`Ran 79 tests in 3.593s, OK`，仍需 `NODE_PATH="$(npm root -g)"`）
 - 浏览器测试：`node --check web/app.js` 通过；16 项桌面/手机场景通过（`status: pass, originals: 2161, unverified: 4293, page_errors: []`）
 - 实播验证：`reports/playback-r31-ZxYOEwM6Wbk.json` **1/1 通过**。播放器实际请求 CID `185857305` 与分P一致，媒体时长 3,075.733 秒，与分P 3,077 秒匹配（`duration_matches_segment: true, passed: true`）。
+
+## 2026-12-02 增量推进（Round 32：新检索词 + 温和批检首版验证）
+
+### 1. 执行内容
+- 开工检查：工作区仅有未跟踪的本机 `.workbuddy/`；无活跃续跑写入进程；`search_health.py` 三组真实查询全部通过。
+- 在 `data/search-queries.json` **新增 3 组检索词**（2,000 → 2,003），目标为原片库中未配置自定义检索词、且较可能有中文版本的条目：
+  - `8Ko3TdPy0TU`：`Minecraft 速通 Dream 作弊` / `How lucky is too lucky Stand-up Maths`
+  - `DOWDNBu9DkU`：`Mark Rober 无人机 发明` / `Amazing Invention Drone Mark Rober`
+  - `zkTf0LmDqKI`：`乔布斯 失败 演讲` / `Steve Jobs on Failure`
+  - 另曾试改 6 组既有零候选条目的检索词；为避免覆盖历史配置，已全部恢复原值，最终 diff 仅含上述 3 组新增。
+- 温和批检：对 3 条原片依次执行 `match --vid <ID> --limit 1 --recheck --delay 8`。**3/3 全部完成，0 请求错误，0 风控停批**，证明当前网络与匿名访客 Cookie 状态下该节律可跑通。
+- 效果：候选数 `8Ko3TdPy0TU` 35 → 75、`DOWDNBu9DkU` 1 → 41、`zkTf0LmDqKI` 41 → 71，**合计新增 110 条候选**；3 条原片状态仍为 `review`，**0 条新增确认**。批次回执见 `data/work/batches/20261202T064028Z.json`、`20261202T065016Z.json`、`20261202T065603Z.json`。
+- 对新增候选做时长容差与冲突项过滤后，未发现可立即人工复核批准的条目：最高播放候选分别为 Dream 速通熟肉（2,537s vs 2,387s，标题指向速通挑战而非作弊争议）、国家地理街头科学实验室（内容不符）、乔布斯励志演讲片段（122s vs 103s，非《On Failure》）。按规则不放行，不凭标题相似批准。
+
+### 2. 指标变化与验收状态
+- 确认原片：2,161（**净增 0**）；发布版本：2,624（**净增 0**）；覆盖率 33.48%（未变）。
+- 已发布数据未受重查影响：`data.json` 的 `videos` 列表新旧 SHA-256 一致（2,161 条、2,624 个版本）；`unverified` 列表仅上述 3 条原片发生变化（总数仍为 4,293）。
+- 数据校验：`python3 scripts/pipeline.py check` 通过（`PASS: 2161 originals, 2624 verified segments; no internal paths or credentials`）。
+- 单元测试：79 项全部通过（`Ran 79 tests in 3.888s, OK`，仍需 `NODE_PATH="$(npm root -g)"`）。
+- 浏览器测试：16 项桌面/手机场景通过（`status: pass, originals: 2161, unverified: 4293, page_errors: []`）。
+- 实播回归：`reports/playback-r32-smoke.json` 6/6 通过（`[SMOKE CHECK PASSED] All 6 checks passed`）；本轮无新增版本，未做逐帧比较。
+
+### 3. 结论
+- **温和批检流程跑通**：`delay=8` + 每批 3 条 + 逐条 `--vid --recheck` 的组合未触发限流或登录墙。
+- **首版收益为零**：新增 110 个候选全部落待审，无自动确认、无可立即人工复核项。继续扩大批次前，建议调整选片策略（优先已有官方账号登记或分P级证据可得的原片），而非单纯增加检索词数量。

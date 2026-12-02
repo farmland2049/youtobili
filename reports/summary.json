@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:48:07.316892+00:00",
+  "updated_at": "2026-12-02T07:06:07.663781+00:00",
   "corpus": 6454,
   "processed": 6454,
   "confirmed": 2161,
@@ -22,42 +22,32 @@
     "stopped": false
   },
   "blocked_searches": [],
-  "candidates": 173427,
+  "candidates": 173537,
   "review_expansion_pending": 1,
   "expanded_reviews": 4283,
   "review_search_metadata_missing": 0,
   "batch": {
-    "id": "20261201T135008Z",
-    "selected": 9,
-    "completed": 9,
+    "id": "20261202T065603Z",
+    "selected": 1,
+    "completed": 1,
     "errors": [],
     "stopped": false,
     "originals": [
-      "A1vyB-O5i6E",
-      "AIZgw09CG9E",
-      "AjSl4n_KdOY",
-      "R5Gppi-O3a8",
-      "W07ZpEv9Sog",
-      "WkxSyv5R1sg",
-      "WmId2ZP3h0c",
-      "Z2ZXW2HBLPM",
-      "ccRtIdlTqlU"
+      "zkTf0LmDqKI"
     ],
     "primary_first": false,
     "deferred_candidates": 0,
-    "excluded_originals": [
-      "7IsMeKl-Sv0"
-    ],
-    "attempted": 9,
+    "excluded_originals": [],
+    "attempted": 1,
     "unattempted": 0,
     "statuses": {
-      "review": 9
+      "review": 1
     },
-    "candidate_count": 344
+    "candidate_count": 71
   },
   "candidate_statuses": {
     "confirmed": 2624,
-    "review": 170730,
+    "review": 170840,
     "invalid": 73
   },
   "review_reasons": {
@@ -66,13 +56,13 @@
     "collection title lead; identity not yet verified": 143,
     "collection segment identity requires review": 103,
     "detail review deferred after primary identity confirmed": 706,
-    "search duration shorter than original beyond tolerance; detail review deferred": 89637,
-    "no explicit original URL; manual identity review required; collection segment identity requires review": 1947,
-    "no explicit original URL; manual identity review required": 14189,
-    "no explicit original URL; manual identity review required; duration outside tolerance": 41248,
+    "search duration shorter than original beyond tolerance; detail review deferred": 89604,
+    "no explicit original URL; manual identity review required; collection segment identity requires review": 1949,
+    "no explicit original URL; manual identity review required": 14193,
+    "no explicit original URL; manual identity review required; duration outside tolerance": 41369,
     "no explicit original URL; manual identity review required; conflicting years; duration outside tolerance; collection segment identity requires review": 571,
     "duration outside tolerance; collection segment identity requires review": 22,
-    "no explicit original URL; manual identity review required; duration outside tolerance; collection segment identity requires review": 18221,
+    "no explicit original URL; manual identity review required; duration outside tolerance; collection segment identity requires review": 18235,
     "no explicit original URL; manual identity review required; conflicting episode; duration outside tolerance; collection segment identity requires review": 55,
     "no explicit original URL; manual identity review required; conflicting episode; duration outside tolerance": 47,
     "no explicit original URL; manual identity review required; conflicting episode": 9,
@@ -90,7 +80,7 @@
     "stream playback verification failed; reverted to review": 1,
     "no explicit original URL; manual identity review required; derivative content requires review": 180,
     "stream playback truncated to guest preview (370.1s vs 3925s); reverted to review": 1,
-    "no explicit original URL; manual identity review required; duration outside tolerance; description links multiple originals": 73,
+    "no explicit original URL; manual identity review required; duration outside tolerance; description links multiple originals": 75,
     "no explicit original URL; manual identity review required; possibly abridged; duration outside tolerance": 113,
     "no explicit original URL; manual identity review required; derivative content requires review; collection segment identity requires review": 8,
     "no explicit original URL; manual identity review required; derivative content requires review; duration outside tolerance": 276,

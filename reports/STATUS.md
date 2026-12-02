@@ -1,6 +1,6 @@
 # 匹配进展
 
-更新时间：2026-12-02T03:48:07.316892+00:00
+更新时间：2026-12-02T07:06:07.663781+00:00
 
 - 原片库：6454
 - 完成处理：6454
@@ -17,33 +17,23 @@
 
 ```json
 {
-  "id": "20261201T135008Z",
-  "selected": 9,
-  "completed": 9,
+  "id": "20261202T065603Z",
+  "selected": 1,
+  "completed": 1,
   "errors": [],
   "stopped": false,
   "originals": [
-    "A1vyB-O5i6E",
-    "AIZgw09CG9E",
-    "AjSl4n_KdOY",
-    "R5Gppi-O3a8",
-    "W07ZpEv9Sog",
-    "WkxSyv5R1sg",
-    "WmId2ZP3h0c",
-    "Z2ZXW2HBLPM",
-    "ccRtIdlTqlU"
+    "zkTf0LmDqKI"
   ],
   "primary_first": false,
   "deferred_candidates": 0,
-  "excluded_originals": [
-    "7IsMeKl-Sv0"
-  ],
-  "attempted": 9,
+  "excluded_originals": [],
+  "attempted": 1,
   "unattempted": 0,
   "statuses": {
-    "review": 9
+    "review": 1
   },
-  "candidate_count": 344
+  "candidate_count": 71
 }
 ```
 
