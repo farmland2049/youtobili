@@ -22,6 +22,13 @@ def write(path, value):
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
     tmp.replace(path)
 
+def write_public(path, value):
+    """Compact JSON for the two public payloads; GitHub Pages serves them uncompressed."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + '.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n')
+    tmp.replace(path)
+
 def corpus():
     rows = [json.loads(s) for s in (SOURCE / 'videos.jsonl').read_text().splitlines() if s.strip()]
     assert len({x['vid'] for x in rows}) == len(rows), 'duplicate source ID'
@@ -462,13 +469,22 @@ def build():
     for v in videos:
         for c in v['versions']:
             legacy.setdefault(c['bvid'],v['id'])
-    public={'schema_version':1,'built_at':now(),'stats':{k:summary[k] for k in ['corpus','processed','confirmed','coverage','processed_match_rate']},'areas':areas,'videos':videos,'unverified':unverified,'legacy':legacy}
-    write(ROOT/'data.json',public)
+    stats={k:summary[k] for k in ['corpus','processed','confirmed','coverage','processed_match_rate']}
+    stats['unverified_count']=len(unverified)
+    # First paint only needs confirmed videos; the larger review shelf is fetched on demand.
+    public={'schema_version':1,'built_at':now(),'stats':stats,'areas':areas,'videos':videos,
+        'unverified':[],'unverified_url':'./unverified.json','legacy':legacy}
+    unverified_public={'schema_version':1,'built_at':public['built_at'],'count':len(unverified),'unverified':unverified}
+    write_public(ROOT/'data.json',public)
+    write_public(ROOT/'unverified.json',unverified_public)
     # Keep a minimal, reproducible approval ledger. HTTP caches and pending candidates remain local.
     ledger = {vid: ledger_entry(e, vid) for vid, e in lib.items()}
     write(ROOT/'data/confirmed.json',{'updated_at':now(),'entries':ledger})
     for filename in ['index.html','app.js','style.css']:(ROOT/filename).write_bytes((ROOT/'web'/filename).read_bytes())
-    write(ROOT/'reports/publication.json',{'built_at':public['built_at'],'source_generated':read(SOURCE/'manifest.json')['generated'],'stats':public['stats'],'conflicting_segments':len(conflicts),'data_sha256':hashlib.sha256((ROOT/'data.json').read_bytes()).hexdigest()})
+    write(ROOT/'reports/publication.json',{'built_at':public['built_at'],'source_generated':read(SOURCE/'manifest.json')['generated'],'stats':public['stats'],'conflicting_segments':len(conflicts),
+        'data_sha256':hashlib.sha256((ROOT/'data.json').read_bytes()).hexdigest(),
+        'unverified_sha256':hashlib.sha256((ROOT/'unverified.json').read_bytes()).hexdigest(),
+        'public_bytes':{'data.json':(ROOT/'data.json').stat().st_size,'unverified.json':(ROOT/'unverified.json').stat().st_size}})
     print(json.dumps(public['stats'],ensure_ascii=False))
 
 def reassess_cached():
@@ -655,8 +671,14 @@ def check():
             assert c['duration']>0 and c['page']>=1 and c['cid']
             assert (c['bvid'],c['page']) not in segments;segments.add((c['bvid'],c['page']))
     assert len(ids)==d['stats']['confirmed']
+    assert d.get('unverified')==[], 'main payload must not embed the review shelf'
+    assert d.get('unverified_url')=='./unverified.json'
+    u=read(ROOT/'unverified.json');assert u['schema_version']==1
+    unverified=u['unverified']
+    assert u['count']==len(unverified) and len(unverified)==d['stats']['unverified_count']
+    assert u['built_at']==d['built_at']
     uids=set()
-    for v in d.get('unverified',[]):
+    for v in unverified:
         assert re.fullmatch(r'[A-Za-z0-9_-]{11}',v['id']) and v['id'] not in ids and v['id'] not in uids;uids.add(v['id'])
         assert set(v['categories'])<=known
         for c in v.get('versions',[]):
@@ -664,10 +686,10 @@ def check():
             assert c['duration']>0 and c['page']>=1 and c['cid']
     published={(c['bvid'],v['id']) for v in d['videos'] for c in v['versions']}
     assert all((bv,vid) in published for bv,vid in d['legacy'].items()), 'legacy map includes unpublished candidates'
-    public=(ROOT/'data.json').read_text()+(ROOT/'index.html').read_text()+(ROOT/'app.js').read_text()
+    public=(ROOT/'data.json').read_text()+(ROOT/'unverified.json').read_text()+(ROOT/'index.html').read_text()+(ROOT/'app.js').read_text()
     for forbidden in ['/Users/','/workspace/','source_file','legacy_confidence','SESSDATA','bili_jct']:assert forbidden not in public
     assert 'no-referrer' in (ROOT/'index.html').read_text()
-    print(f'PASS: {len(ids)} originals, {len(segments)} verified segments; no internal paths or credentials')
+    print(f'PASS: {len(ids)} originals, {len(segments)} verified segments, {len(unverified)} deferred originals in separate payload; no internal paths or credentials')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);subs=parser.add_subparsers(dest='cmd',required=True)

@@ -5,7 +5,7 @@
 - `data/source/videos.jsonl` 是完整原片库，主键 `vid`；原站导出不含时长，匹配时从原站公开视频详情获取核验所需时长，仅存本地缓存。
 - `data/work/library.json` 按原片ID保存候选。每个候选以 `bvid` 识别，并记录定位后的 `page`、`cid`、时长、语言类型、依据、检查时间与状态。
 - 状态为 `confirmed`（已确认）、`review`（待审核）、`unmatched`（未找到）和 `invalid`（已明确失效）。请求失败单独记录错误，不当作失效。
-- 根 `data.json` 是前端接口：`schema_version: 1`，含 `stats`、有内容的 `areas`、`videos` 和旧BV到原片的 `legacy` 映射。该映射仅包含已发布版本；待审候选BV不进入公开数据。视频以 `id` 为主键，`versions` 只包含确认且可用的分P版本；第一项为默认版本。
+- 根 `data.json` 是首屏接口：`schema_version: 1`，含 `stats`（含 `unverified_count`）、有内容的 `areas`、`videos`、空数组占位的 `unverified`、`unverified_url` 和旧BV到原片的 `legacy` 映射。`unverified.json` 单独承载待验证原片（`count` 与 `unverified` 数组，`built_at` 与主文件一致），仅当用户进入待验证区或直达待验证详情时按需加载；两份公开 JSON 均为紧凑序列化，GitHub Pages 不提供压缩。该映射仅包含已发布版本；待审候选BV不进入公开数据。视频以 `id` 为主键，`versions` 只包含确认且可用的分P版本；第一项为默认版本。
 - 一个原片可有多个BV；同一BV可用不同分P对应不同原片。同一BV同一分P若指向多个原片，构建时全部隐藏，等待纠正。
 - `data/confirmed.json` 保存最小确认记录与处理状态用于复现；待审核候选和接口原始内容仅存在本地，不会放入前端数据。
 
@@ -50,9 +50,9 @@ python3 -m unittest discover -s tests -v
 node --check app.js
 ```
 
-从本地候选构建；新克隆没有本地库时使用最小确认清单重建。构建复制 `web/` 中三个页面文件到根目录，公开数据不包含个人凭据、内部路径或待审详情。检查桌面和手机上的分类、搜索、版本切换、分P跳转、收藏及嵌入播放，再核对发布数据统计。
+从本地候选构建；新克隆没有本地库时使用最小确认清单重建。构建复制 `web/` 中三个页面文件到根目录，并同步写出 `data.json` 与 `unverified.json`；公开数据不包含个人凭据、内部路径或待审详情。`check` 同时校验两份文件、`built_at` 一致和待验证条数；浏览器测试须确认首屏不请求 `unverified.json`、切到待验证区后才请求。检查桌面和手机上的分类、搜索、版本切换、分P跳转、收藏及嵌入播放，再核对发布数据统计。
 
-发布采用普通提交与普通推送到 `main`，由 GitHub Pages 自动部署；仅在任务授权覆盖发布时执行。推送前先获取远程状态并确认没有他人新增提交，不强推。发布后核对Actions状态、新网址HTTP状态和 `data.json` 的SHA-256与本地一致。
+发布采用普通提交与普通推送到 `main`，由 GitHub Pages 自动部署；仅在任务授权覆盖发布时执行。推送前先获取远程状态并确认没有他人新增提交，不强推。发布后核对Actions状态、新网址HTTP状态，以及 `data.json`、`unverified.json` 两份文件的SHA-256与本地一致；`reports/publication.json` 同时记录两个哈希和文件字节数。
 
 初始回退基线是 `65dfbd6e285e8f793f369b4107281cdc11ef6a03`。普通 `git revert` 对应发布提交可恢复上一版；不要重写历史。远程HTTPS无登录时可使用已配置的GitHub SSH认证，无需复制令牌。
 

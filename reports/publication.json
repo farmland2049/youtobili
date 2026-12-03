@@ -1,13 +1,19 @@
 {
-  "built_at": "2026-12-02T07:06:07.700969+00:00",
+  "built_at": "2026-12-03T00:15:10.001977+00:00",
   "source_generated": "2026-10-31",
   "stats": {
     "corpus": 6454,
     "processed": 6454,
     "confirmed": 2161,
     "coverage": 0.3348311124883793,
-    "processed_match_rate": 0.3348311124883793
+    "processed_match_rate": 0.3348311124883793,
+    "unverified_count": 4293
   },
   "conflicting_segments": 0,
-  "data_sha256": "a54034d6b83f062a7c4755fac2fb83b062c4818511ce0a13c85b88ff4c2abf3c"
+  "data_sha256": "f13d7ce0f4093173be1822758c47a8950c08d3895a92bdf783cc3c76ec58472d",
+  "unverified_sha256": "b731d85cd72e0f1118153f222fd2dd0c96af5e502629e432a93e72b11ae17f54",
+  "public_bytes": {
+    "data.json": 2383037,
+    "unverified.json": 6471914
+  }
 }

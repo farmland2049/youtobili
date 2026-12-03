@@ -1486,3 +1486,28 @@
 ### 3. 结论
 - **温和批检流程跑通**：`delay=8` + 每批 3 条 + 逐条 `--vid --recheck` 的组合未触发限流或登录墙。
 - **首版收益为零**：新增 110 个候选全部落待审，无自动确认、无可立即人工复核项。继续扩大批次前，建议调整选片策略（优先已有官方账号登记或分P级证据可得的原片），而非单纯增加检索词数量。
+
+## Round 33 · 首屏数据拆分（2026-12-03）
+
+### 1. 背景与范围
+- 国内访问 GitHub Pages 时首屏必须下载单份约 11 MB 的 `data.json`（其中待验证约 6.2 MB），而 Pages 不提供 gzip/Brotli。上一轮评估已说明本机走沙箱代理、不是国内真机实测；本轮只做收益确定且无需备案的静态数据拆分，不做链路实测。
+- 用户授权范围：第 1 项（拆分数据 + 前端按需加载）。不改筛选、匹配与展示规则，不新增服务或账号系统。
+
+### 2. 改动
+- `scripts/pipeline.py`：`build` 同步产出 `data.json`（`videos`/`areas`/`stats`/`legacy`，`unverified` 改为空占位，新增 `stats.unverified_count` 与 `unverified_url`）与 `unverified.json`（`count`/`unverified`/`built_at`，`built_at` 与主文件一致）。新增 `write_public` 用紧凑序列化写两份公开 JSON，规避 Pages 无压缩的问题；`reports/publication.json` 同时记录两个 SHA-256 与文件字节数。
+- `web/app.js`：首屏只 fetch `data.json`；进入待验证区或 hash 直达待验证详情时才 `ensureUnverified()` 异步加载，加载中显示提示、失败可重试，成功后 `reindex()` 重建 `byId`。关于页与待验证页计数改读 `stats.unverified_count`，不依赖按需数据。旧版缓存前端遇到空 `unverified` 只显示空待验证区，不报错。
+- `check` 同时校验两份文件、`built_at`、`count` 一致，并把 `unverified.json` 纳入凭据/内部路径禁用字符串扫描。
+- 测试：`tests/test_pipeline.py` 断言主文件不再内嵌待验证数据、拆分文件条数与 `check()`；`tests/browser.cjs` 新增「首屏不请求 `unverified.json`、切到待验证区才请求」断言，场景 16 → 17。
+- 文档：`AGENTS.md`、`docs/WORKFLOW.md`、`README.md` 同步双文件接口与发布后双哈希核验要求。
+
+### 3. 验证
+- 首屏 `data.json` 约 11 MB → **2,383,037 B（2.3 MB），降约 79%**；`unverified.json` 6,471,914 B（6.2 MB）按需加载。已确认视频内容未变（2,161 原片 / 2,624 版本），仅序列化格式、统计时间与新增字段变化。
+- `check` 通过（`PASS: 2161 originals, 2624 verified segments, 4293 deferred originals in separate payload; no internal paths or credentials`）。
+- 单元测试 79 项通过（仍需 `NODE_PATH="$(npm root -g)"`）；`node --check web/app.js` 与 `node --check tests/browser.cjs` 通过。
+- 浏览器测试 17 项通过（`status: pass, originals: 2161, unverified: 4293, page_errors: []`），含新增懒加载断言。
+- 实播回归 `reports/playback-r33-smoke.json` 6/6 通过；本轮无新增版本，未做逐帧比较。
+
+### 4. 边界
+- 未做国内手机 4G / 家庭宽带真机实测，链路间歇性干扰仍待真机确认；拆分只解决首屏体积，不解决 github.io 本身的连通性。
+- 待验证数据未加载前，详情页「接着探索」只基于已确认库；加载后恢复完整候选池。这是懒加载的必然边界，不改变筛选规则。
+- 若长期需要稳定国内入口，仍建议评估国内镜像或备案域名，本轮不做。

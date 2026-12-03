@@ -234,16 +234,24 @@ class BuildTests(unittest.TestCase):
     lib[rows[0]['vid']]['candidates'][0]['search_hint']={'identity':True}
     lib[rows[0]['vid']]['candidates'][1]['bvid']='BV9999999999'
     lib[rows[2]['vid']]['candidates'][0]['bvid']='BV8888888888'
-    p.write(p.WORK/'library.json',lib);p.build();d=p.read(root/'data.json')
+    p.write(p.WORK/'library.json',lib);p.build();d=p.read(root/'data.json');u=p.read(root/'unverified.json')
     self.assertEqual(len(d['videos']),2);self.assertEqual(len(d['videos'][0]['versions']),1)
-    self.assertEqual([u['id'] for u in d['unverified']],[rows[2]['vid']])
-    self.assertEqual(d['unverified'][0]['versions'][0]['bvid'],'BV8888888888')
+    self.assertEqual(d['unverified'],[])
+    self.assertEqual(d['unverified_url'],'./unverified.json')
+    self.assertEqual(d['stats']['unverified_count'],1)
+    self.assertEqual(u['count'],1);self.assertEqual(u['built_at'],d['built_at'])
+    self.assertEqual([v['id'] for v in u['unverified']],[rows[2]['vid']])
+    self.assertEqual(u['unverified'][0]['versions'][0]['bvid'],'BV8888888888')
     self.assertNotIn('search_hint',(root/'data.json').read_text())
+    self.assertNotIn('search_hint',(root/'unverified.json').read_text())
     self.assertNotIn('search_hint',(root/'data/confirmed.json').read_text())
     self.assertEqual(d['legacy'],{'BV1234567890':rows[0]['vid']})
     lib[rows[1]['vid']]['candidates'][0]['page']=1;p.write(p.WORK/'library.json',lib);p.build()
     self.assertEqual(len(p.read(root/'data.json')['videos']),0)
     self.assertEqual(p.read(root/'data.json')['legacy'],{})
+    self.assertEqual(p.read(root/'unverified.json')['count'],3)
+    (root/'index.html').write_text('<meta name="referrer" content="no-referrer">')
+    p.check()
    finally:p.ROOT,p.SOURCE,p.WORK=old
 
  def test_ledger_preserves_search_metadata_across_rebuild_and_report(self):

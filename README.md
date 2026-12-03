@@ -10,7 +10,7 @@
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-浏览器打开 `http://127.0.0.1:8765/`。页面从相对路径加载 `data.json`，请通过 HTTP 预览。
+浏览器打开 `http://127.0.0.1:8765/`。页面首屏从相对路径加载 `data.json`（已确认版本），切到「待验证」时才加载 `unverified.json`，请通过 HTTP 预览。
 
 ## 更新流程
 
@@ -47,7 +47,7 @@ python3 -m unittest discover -s tests -v
 | `data/confirmed.json` | 可重建的最小确认清单，不含完整接口响应 |
 | `data/work/` | 本地候选、接口缓存、批次断点和待审队列，不进入 Git |
 | `reports/` | 覆盖率、批次进展、发布与验收依据 |
-| 根目录网页与 `data.json` | GitHub Pages 发布产物 |
+| 根目录网页与 `data.json` / `unverified.json` | GitHub Pages 发布产物 |
 
 ## 来源与署名
 
