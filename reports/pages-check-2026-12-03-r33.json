@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-03T00:18:58Z",
+  "commit": "4c639ee",
+  "pages_run": "47002128441",
+  "files": [
+    {
+      "url": "https://farmland2049.github.io/youtobili/data.json",
+      "role": "first_paint",
+      "http_status": 200,
+      "bytes": 2383037,
+      "local_sha256": "f13d7ce0f4093173be1822758c47a8950c08d3895a92bdf783cc3c76ec58472d",
+      "remote_sha256": "f13d7ce0f4093173be1822758c47a8950c08d3895a92bdf783cc3c76ec58472d",
+      "match": true
+    },
+    {
+      "url": "https://farmland2049.github.io/youtobili/unverified.json",
+      "role": "lazy_unverified",
+      "http_status": 200,
+      "bytes": 6471914,
+      "local_sha256": "b731d85cd72e0f1118153f222fd2dd0c96af5e502629e432a93e72b11ae17f54",
+      "remote_sha256": "b731d85cd72e0f1118153f222fd2dd0c96af5e502629e432a93e72b11ae17f54",
+      "match": true
+    }
+  ],
+  "published": {
+    "videos": 2161,
+    "versions": 2624,
+    "unverified": 4293,
+    "processed": 6454,
+    "built_at": "2026-12-03T00:15:10.001977+00:00"
+  },
+  "note": "Round 33 首屏数据拆分：data.json 仅含已确认版本（2.3 MB），unverified.json 6.2 MB 按需加载；两文件 SHA-256 均与本地一致，built_at 与 count 一致。已发布视频内容未变，仅序列化格式、统计时间与新增字段变化。"
+}
